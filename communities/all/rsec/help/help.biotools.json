@@ -28,7 +28,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/HELP_1.70.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/HELP_1.72.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -38,7 +38,7 @@
         {
             "operation": [
                 {
-                    "term": "Gene expression analysis",
+                    "term": "Expression analysis",
                     "uri": "http://edamontology.org/operation_2495"
                 }
             ]
@@ -48,7 +48,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:49:27.396901Z",
+    "lastUpdate": "2026-11-29T03:28:40.817219Z",
     "license": "GPL-2.0-or-later",
     "name": "HELP",
     "operatingSystem": [
@@ -81,6 +81,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.70.0"
+        "1.72.0"
     ]
 }

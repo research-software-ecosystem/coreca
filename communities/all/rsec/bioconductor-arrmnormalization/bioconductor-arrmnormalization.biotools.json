@@ -28,7 +28,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ARRmNormalization_1.52.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ARRmNormalization_1.54.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -38,7 +38,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:14:42.054513Z",
+    "lastUpdate": "2026-11-29T01:38:22.613229Z",
     "license": "Artistic-2.0",
     "name": "ARRmNormalization",
     "operatingSystem": [
@@ -57,6 +57,6 @@
         "Library"
     ],
     "version": [
-        "1.52.0"
+        "1.54.0"
     ]
 }

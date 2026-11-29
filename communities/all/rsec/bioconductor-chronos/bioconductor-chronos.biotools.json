@@ -28,7 +28,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/CHRONOS_1.40.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/CHRONOS_1.42.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -38,7 +38,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T16:05:36.700203Z",
+    "lastUpdate": "2026-11-29T01:43:15.548561Z",
     "license": "GPL-2.0",
     "name": "CHRONOS",
     "operatingSystem": [
@@ -52,6 +52,6 @@
         "Library"
     ],
     "version": [
-        "1.40.0"
+        "1.42.0"
     ]
 }

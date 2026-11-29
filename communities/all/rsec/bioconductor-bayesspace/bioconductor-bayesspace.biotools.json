@@ -55,7 +55,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/BayesSpace_1.22.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/BayesSpace_1.24.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -65,7 +65,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T16:05:27.335689Z",
+    "lastUpdate": "2026-11-29T01:39:41.423766Z",
     "license": "MIT",
     "name": "BayesSpace",
     "operatingSystem": [
@@ -79,6 +79,6 @@
         "Library"
     ],
     "version": [
-        "1.22.0"
+        "1.24.0"
     ]
 }

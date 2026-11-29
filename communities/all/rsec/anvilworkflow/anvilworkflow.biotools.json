@@ -69,7 +69,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-22T21:25:17.471186Z",
+    "lastUpdate": "2026-11-29T01:29:55.670085Z",
     "license": "Artistic-2.0",
     "name": "AnVILWorkflow",
     "owner": "pub2tools2024",
@@ -135,6 +135,6 @@
         }
     ],
     "version": [
-        "1.12.1"
+        "1.14.0"
     ]
 }

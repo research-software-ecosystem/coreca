@@ -27,7 +27,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/basilisk.utils_1.24.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/basilisk.utils_1.26.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:15:01.792621Z",
+    "lastUpdate": "2026-11-29T01:39:21.066434Z",
     "license": "GPL-3.0",
     "name": "basilisk.utils",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.24.0"
+        "1.26.0"
     ]
 }

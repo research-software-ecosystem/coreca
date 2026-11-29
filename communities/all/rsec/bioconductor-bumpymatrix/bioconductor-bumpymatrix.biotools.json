@@ -43,7 +43,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:38:52.148173Z",
+    "lastUpdate": "2026-11-29T01:41:38.850854Z",
     "license": "MIT",
     "name": "BumpyMatrix",
     "operatingSystem": [
@@ -62,6 +62,6 @@
         "Library"
     ],
     "version": [
-        "1.20.0"
+        "1.22.0"
     ]
 }

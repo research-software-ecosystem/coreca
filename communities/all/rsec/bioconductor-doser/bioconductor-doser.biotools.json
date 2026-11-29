@@ -25,7 +25,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/doseR_1.28.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/doseR_1.30.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -35,7 +35,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:18:54.560018Z",
+    "lastUpdate": "2026-11-29T01:49:36.846846Z",
     "license": "GPL-1.0-or-later",
     "name": "doseR",
     "operatingSystem": [
@@ -54,6 +54,6 @@
         "Library"
     ],
     "version": [
-        "1.28.0"
+        "1.30.0"
     ]
 }

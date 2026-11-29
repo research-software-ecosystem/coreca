@@ -25,7 +25,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/GSAR_1.46.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/GSAR_1.48.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -49,11 +49,11 @@
             ],
             "operation": [
                 {
-                    "term": "Differential gene expression analysis",
+                    "term": "Differential gene expression profiling",
                     "uri": "http://edamontology.org/operation_3223"
                 },
                 {
-                    "term": "Gene expression correlation",
+                    "term": "Expression correlation analysis",
                     "uri": "http://edamontology.org/operation_3463"
                 }
             ],
@@ -129,7 +129,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-30T22:18:08.003688Z",
+    "lastUpdate": "2026-11-29T03:27:31.046336Z",
     "license": "GPL-2.0",
     "name": "GSAR",
     "operatingSystem": [
@@ -162,6 +162,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.46.0"
+        "1.48.0"
     ]
 }

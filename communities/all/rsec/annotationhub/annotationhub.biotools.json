@@ -75,7 +75,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/AnnotationHub_4.2.2.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/AnnotationHub_4.4.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -95,7 +95,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:30:48.974445Z",
+    "lastUpdate": "2026-11-29T01:29:27.518403Z",
     "license": "Artistic-2.0",
     "name": "AnnotationHub",
     "operatingSystem": [
@@ -129,6 +129,6 @@
     ],
     "validated": 1,
     "version": [
-        "4.2.2"
+        "4.4.0"
     ]
 }
