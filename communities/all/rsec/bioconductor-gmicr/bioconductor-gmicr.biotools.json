@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/GmicR_1.26.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/GmicR_1.28.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -32,7 +32,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:21:12.307457Z",
+    "lastUpdate": "2026-11-29T01:55:57.135303Z",
     "license": "GPL-2.0",
     "name": "GmicR",
     "operatingSystem": [
@@ -51,6 +51,6 @@
         "Library"
     ],
     "version": [
-        "1.26.0"
+        "1.28.0"
     ]
 }

@@ -94,7 +94,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-22T22:38:15.519509Z",
+    "lastUpdate": "2026-11-29T01:43:03.958469Z",
     "license": "Artistic-2.0",
     "name": "ChIPseeker",
     "operatingSystem": [
@@ -178,6 +178,6 @@
         "Library"
     ],
     "version": [
-        "1.0.0"
+        "1.2.0"
     ]
 }

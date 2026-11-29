@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MEDME_1.72.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MEDME_1.74.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -32,7 +32,7 @@
         {
             "operation": [
                 {
-                    "term": "Differentially-methylated region identification",
+                    "term": "DMR identification",
                     "uri": "http://edamontology.org/operation_3809"
                 }
             ]
@@ -42,7 +42,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-30T22:19:30.210426Z",
+    "lastUpdate": "2026-11-29T03:41:13.189597Z",
     "license": "GPL-2.0-or-later",
     "name": "MEDME",
     "operatingSystem": [
@@ -75,6 +75,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.72.0"
+        "1.74.0"
     ]
 }

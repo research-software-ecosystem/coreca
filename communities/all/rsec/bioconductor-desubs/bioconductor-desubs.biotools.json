@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/DEsubs_1.38.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/DEsubs_1.40.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -32,7 +32,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T16:06:09.004296Z",
+    "lastUpdate": "2026-11-29T01:48:53.812039Z",
     "license": "GPL-3.0",
     "name": "DEsubs",
     "operatingSystem": [
@@ -46,6 +46,6 @@
         "Library"
     ],
     "version": [
-        "1.38.0"
+        "1.40.0"
     ]
 }

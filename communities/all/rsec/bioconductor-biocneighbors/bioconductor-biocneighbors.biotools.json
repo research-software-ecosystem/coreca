@@ -27,7 +27,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/BiocNeighbors_2.6.0.tar.gz"
+            "url": "https://github.com/knncolle/BiocNeighbors"
         }
     ],
     "editPermission": {
@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:15:25.336096Z",
+    "lastUpdate": "2026-11-29T01:40:35.927871Z",
     "license": "GPL-3.0",
     "name": "BiocNeighbors",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "2.6.0"
+        "2.8.0"
     ]
 }

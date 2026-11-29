@@ -76,7 +76,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/betaHMM_1.8.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/betaHMM_1.10.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -86,7 +86,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:15:17.106192Z",
+    "lastUpdate": "2026-11-29T01:40:00.598760Z",
     "license": "GPL-3.0",
     "name": "betaHMM",
     "operatingSystem": [
@@ -105,6 +105,6 @@
         "Library"
     ],
     "version": [
-        "1.8.0"
+        "1.10.0"
     ]
 }

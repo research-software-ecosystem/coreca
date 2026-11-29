@@ -68,7 +68,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-22T22:41:44.273118Z",
+    "lastUpdate": "2026-11-29T03:37:13.300516Z",
     "license": "GPL-3.0-or-later",
     "link": [
         {
@@ -130,6 +130,6 @@
     ],
     "validated": 1,
     "version": [
-        "2.12.0"
+        "2.14.0"
     ]
 }

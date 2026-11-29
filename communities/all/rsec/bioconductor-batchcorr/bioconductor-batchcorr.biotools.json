@@ -91,23 +91,23 @@
             "type": [
                 "User manual"
             ],
-            "url": "https://bioconductor.org/packages/notameViz"
+            "url": "https://bioconductor.org/packages/notameStats"
         }
     ],
     "download": [
         {
             "type": "Source code",
-            "url": "https://github.com/hanhineva-lab/notameViz"
+            "url": "https://github.com/hanhineva-lab/notameStats"
         }
     ],
     "editPermission": {
         "type": "private"
     },
-    "homepage": "https://bioconductor.org/packages/notameViz",
+    "homepage": "https://bioconductor.org/packages/notameStats",
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-22T22:38:08.263622Z",
+    "lastUpdate": "2026-11-29T01:39:24.084232Z",
     "license": "MIT",
     "name": "batchCorr",
     "operatingSystem": [
@@ -171,7 +171,7 @@
                         "name": "Zarei I"
                     }
                 ],
-                "citationCount": 134,
+                "citationCount": 154,
                 "date": "2020-03-01T00:00:00Z",
                 "journal": "Metabolites",
                 "title": "\"notame\": Workflow for Non-Targeted LC-MS Metabolic Profiling."
@@ -185,6 +185,6 @@
         "Library"
     ],
     "version": [
-        "1.2.0"
+        "1.4.0"
     ]
 }
