@@ -43,7 +43,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:16:00.772054Z",
+    "lastUpdate": "2026-11-29T01:41:37.474207Z",
     "name": "BulkSignalR",
     "operatingSystem": [
         "Linux",
@@ -61,6 +61,6 @@
         "Library"
     ],
     "version": [
-        "1.4.0"
+        "1.6.0"
     ]
 }

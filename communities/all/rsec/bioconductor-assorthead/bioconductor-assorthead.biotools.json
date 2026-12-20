@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-11T01:43:25.427642Z",
+    "lastUpdate": "2026-11-29T01:38:26.420037Z",
     "license": "MIT",
     "name": "assorthead",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.6.4"
+        "1.8.0"
     ]
 }

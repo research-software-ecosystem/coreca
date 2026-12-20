@@ -41,7 +41,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:18:10.796198Z",
+    "lastUpdate": "2026-11-29T01:47:15.331232Z",
     "license": "GPL-3.0",
     "name": "dcanr",
     "operatingSystem": [
@@ -60,6 +60,6 @@
         "Library"
     ],
     "version": [
-        "1.28.0"
+        "1.30.0"
     ]
 }

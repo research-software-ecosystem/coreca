@@ -62,7 +62,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:32:04.057231Z",
+    "lastUpdate": "2026-12-06T01:42:21.795424Z",
     "license": "MIT",
     "name": "splicelogic",
     "operatingSystem": [
@@ -73,7 +73,7 @@
     "owner": "gh2biotools",
     "publication": [
         {
-            "doi": "10.18129/B9.bioc.splicelogic"
+            "doi": "10.64898/2026.10.30.762958"
         }
     ],
     "toolType": [
@@ -81,6 +81,6 @@
         "Library"
     ],
     "version": [
-        "1.0.1"
+        "1.2.1"
     ]
 }

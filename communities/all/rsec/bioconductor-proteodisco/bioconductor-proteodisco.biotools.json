@@ -46,7 +46,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:54:59.289906Z",
+    "lastUpdate": "2026-11-29T02:24:45.848070Z",
     "license": "GPL-3.0",
     "name": "ProteoDisco",
     "operatingSystem": [
@@ -65,6 +65,6 @@
         "Library"
     ],
     "version": [
-        "1.18.0"
+        "1.20.0"
     ]
 }

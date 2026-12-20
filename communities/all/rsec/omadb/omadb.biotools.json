@@ -7,7 +7,19 @@
     ],
     "credit": [
         {
-            "name": "Klara Kaleb"
+            "name": "Adrian Altenhoff",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer",
+                "Maintainer"
+            ]
+        },
+        {
+            "name": "Klara Kaleb",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer"
+            ]
         }
     ],
     "description": "A package for the orthology prediction data download from OMA database.",
@@ -23,6 +35,10 @@
         {
             "type": "Source code",
             "url": "https://github.com/DessimozLab/OmaDB"
+        },
+        {
+            "type": "Source code",
+            "url": "https://omabrowser.org"
         }
     ],
     "editPermission": {
@@ -50,7 +66,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:59:49.724305Z",
+    "lastUpdate": "2026-11-29T03:50:57.003184Z",
     "license": "GPL-3.0",
     "link": [
         {
@@ -101,6 +117,6 @@
     ],
     "validated": 1,
     "version": [
-        "2.28.0"
+        "2.30.0"
     ]
 }

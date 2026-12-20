@@ -2,7 +2,7 @@ package: r-bioc-dnacopy
 distribution: debian
 release: sid
 component: main
-version: 1.86.0
+version: 1.88.0
 source: r-bioc-dnacopy
 homepage: https://www.bioconductor.org/packages/DNAcopy/
 license: unknown
@@ -19,6 +19,6 @@ registries:
   name: conda:bioconda
 popcon:
 - insts: 158
-  olde: 111
-  recent: 38
-  vote: 9
+  olde: 115
+  recent: 30
+  vote: 13

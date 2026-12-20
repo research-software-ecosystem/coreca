@@ -52,6 +52,13 @@
             ]
         },
         {
+            "name": "Ellis Patrick",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Contributor"
+            ]
+        },
+        {
             "name": "Hugo Gruson",
             "typeEntity": "Person",
             "typeRole": [
@@ -121,7 +128,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-16T11:25:23.560936Z",
+    "lastUpdate": "2026-11-29T01:37:22.445338Z",
     "license": "MIT",
     "name": "anndataR",
     "operatingSystem": [
@@ -140,6 +147,6 @@
         "Library"
     ],
     "version": [
-        "1.2.3"
+        "1.4.0"
     ]
 }

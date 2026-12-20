@@ -90,7 +90,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:33:00.887336Z",
+    "lastUpdate": "2026-11-29T02:44:55.430290Z",
     "license": "Artistic-2.0",
     "name": "tanggle",
     "operatingSystem": [
@@ -101,6 +101,9 @@
     "owner": "gh2biotools",
     "publication": [
         {
+            "doi": "10.1002/aps3.70060"
+        },
+        {
             "doi": "10.18129/B9.bioc.tanggle"
         }
     ],
@@ -109,6 +112,6 @@
         "Library"
     ],
     "version": [
-        "1.18.0"
+        "1.20.0"
     ]
 }

@@ -85,7 +85,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:25:05.006802Z",
+    "lastUpdate": "2026-11-29T02:11:18.717538Z",
     "license": "GPL-2.0",
     "name": "multicrispr",
     "operatingSystem": [
@@ -104,6 +104,6 @@
         "Library"
     ],
     "version": [
-        "1.22.0"
+        "1.23.0"
     ]
 }

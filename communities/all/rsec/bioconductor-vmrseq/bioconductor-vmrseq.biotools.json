@@ -7,11 +7,18 @@
     ],
     "credit": [
         {
-            "name": "Ning Shen",
+            "name": "Keegan Korthauer",
             "typeEntity": "Person",
             "typeRole": [
                 "Developer",
                 "Maintainer"
+            ]
+        },
+        {
+            "name": "Ning Shen",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer"
             ]
         }
     ],
@@ -37,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:55:09.044803Z",
+    "lastUpdate": "2026-11-29T02:50:15.298254Z",
     "license": "MIT",
     "name": "vmrseq",
     "operatingSystem": [
@@ -56,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.4.0"
+        "1.6.0"
     ]
 }

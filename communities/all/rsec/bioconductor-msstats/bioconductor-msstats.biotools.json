@@ -86,7 +86,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T16:07:18.495808Z",
+    "lastUpdate": "2026-11-29T02:10:43.435378Z",
     "license": "Artistic-2.0",
     "name": "MSstats",
     "operatingSystem": [
@@ -100,6 +100,6 @@
         "Library"
     ],
     "version": [
-        "4.20.0"
+        "4.22.0"
     ]
 }

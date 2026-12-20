@@ -50,7 +50,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/benchdamic_1.18.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/benchdamic_1.20.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -74,7 +74,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:32:36.074296Z",
+    "lastUpdate": "2026-11-29T01:34:19.549133Z",
     "license": "Artistic-2.0",
     "name": "benchdamic",
     "operatingSystem": [
@@ -109,6 +109,6 @@
         }
     ],
     "version": [
-        "1.18.0"
+        "1.20.0"
     ]
 }

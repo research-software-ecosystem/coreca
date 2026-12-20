@@ -41,7 +41,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MSstatsBig_1.10.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MSstatsBig_1.12.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:24:50.657663Z",
+    "lastUpdate": "2026-11-29T02:10:44.622657Z",
     "license": "Artistic-2.0",
     "name": "MSstatsBig",
     "operatingSystem": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.10.0"
+        "1.12.0"
     ]
 }

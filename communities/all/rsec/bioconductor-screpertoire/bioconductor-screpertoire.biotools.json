@@ -58,7 +58,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:55:18.292933Z",
+    "lastUpdate": "2026-11-29T02:35:29.853777Z",
     "license": "MIT",
     "name": "scRepertoire",
     "operatingSystem": [
@@ -80,6 +80,6 @@
         "Library"
     ],
     "version": [
-        "2.8.0"
+        "2.10.0"
     ]
 }

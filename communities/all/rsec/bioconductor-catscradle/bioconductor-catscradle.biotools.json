@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:53:27.643749Z",
+    "lastUpdate": "2026-11-29T01:42:12.487458Z",
     "license": "MIT",
     "name": "CatsCradle",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.6.1"
+        "1.8.0"
     ]
 }

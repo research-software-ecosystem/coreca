@@ -48,7 +48,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/FitHiC_1.38.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/FitHiC_1.40.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -68,7 +68,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:57:55.927645Z",
+    "lastUpdate": "2026-11-29T03:17:16.725654Z",
     "license": "GPL-2.0-or-later",
     "name": "FitHiC",
     "operatingSystem": [
@@ -94,6 +94,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.38.0"
+        "1.40.0"
     ]
 }

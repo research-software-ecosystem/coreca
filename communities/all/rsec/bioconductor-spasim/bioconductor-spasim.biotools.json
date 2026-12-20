@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-18T01:28:55.553049Z",
+    "lastUpdate": "2026-12-06T01:41:58.955144Z",
     "license": "Artistic-2.0",
     "name": "spaSim",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.14.0"
+        "1.16.0"
     ]
 }

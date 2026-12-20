@@ -42,7 +42,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/Rtpca_1.22.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/Rtpca_1.24.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -52,7 +52,7 @@
         {
             "operation": [
                 {
-                    "term": "Differential protein expression analysis",
+                    "term": "Differential protein expression profiling",
                     "uri": "http://edamontology.org/operation_3741"
                 },
                 {
@@ -70,7 +70,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:06:31.487884Z",
+    "lastUpdate": "2026-11-29T04:06:04.098619Z",
     "license": "GPL-3.0",
     "link": [
         {
@@ -114,6 +114,6 @@
         }
     ],
     "version": [
-        "1.22.0"
+        "1.24.0"
     ]
 }

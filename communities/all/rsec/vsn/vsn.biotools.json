@@ -90,6 +90,10 @@
         {
             "type": "Source code",
             "url": "https://github.com/Huber-group-EMBL/vsn"
+        },
+        {
+            "type": "Source code",
+            "url": "https://huber-group-embl.github.io/vsn/"
         }
     ],
     "editPermission": {
@@ -102,7 +106,7 @@
         {
             "operation": [
                 {
-                    "term": "Gene expression analysis",
+                    "term": "Expression analysis",
                     "uri": "http://edamontology.org/operation_2495"
                 },
                 {
@@ -120,7 +124,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:36:19.890652Z",
+    "lastUpdate": "2026-11-29T04:26:41.477294Z",
     "license": "Artistic-2.0",
     "link": [
         {
@@ -168,6 +172,6 @@
     ],
     "validated": 1,
     "version": [
-        "3.80.0"
+        "3.82.0"
     ]
 }

@@ -35,7 +35,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/Dune_1.24.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/Dune_1.26.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -55,7 +55,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:42:36.008129Z",
+    "lastUpdate": "2026-11-29T03:10:24.082176Z",
     "license": "MIT",
     "name": "Dune",
     "owner": "Kigaard",
@@ -82,6 +82,6 @@
         }
     ],
     "version": [
-        "1.24.0"
+        "1.26.0"
     ]
 }

@@ -38,6 +38,7 @@
             "name": "Hugo Gruson",
             "typeEntity": "Person",
             "typeRole": [
+                "Developer",
                 "Maintainer"
             ]
         },
@@ -82,7 +83,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:55:12.726866Z",
+    "lastUpdate": "2026-12-13T01:51:27.644140Z",
     "license": "Artistic-2.0",
     "name": "rhdf5",
     "operatingSystem": [
@@ -101,6 +102,6 @@
         "Library"
     ],
     "version": [
-        "2.56.1"
+        "2.58.1"
     ]
 }

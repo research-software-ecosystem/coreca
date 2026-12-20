@@ -34,7 +34,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/BiocWorkflowTools_1.38.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/BiocWorkflowTools_1.40.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:15:33.047615Z",
+    "lastUpdate": "2026-11-29T01:40:54.882575Z",
     "license": "MIT",
     "name": "BiocWorkflowTools",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.38.0"
+        "1.40.0"
     ]
 }

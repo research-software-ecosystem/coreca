@@ -27,7 +27,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/Site2Target_1.4.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/Site2Target_1.6.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:31:35.487986Z",
+    "lastUpdate": "2026-11-29T02:39:08.509723Z",
     "license": "GPL-2.0",
     "name": "Site2Target",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.4.0"
+        "1.6.0"
     ]
 }

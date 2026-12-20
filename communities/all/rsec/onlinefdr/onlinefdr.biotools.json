@@ -59,6 +59,13 @@
             ]
         },
         {
+            "name": "Nikita Mozgunov",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Contributor"
+            ]
+        },
+        {
             "name": "Tijana Zrnic",
             "typeEntity": "Person",
             "typeRole": [
@@ -76,6 +83,10 @@
         }
     ],
     "download": [
+        {
+            "type": "Source code",
+            "url": "https://dsrobertson.github.io/onlineFDR/"
+        },
         {
             "type": "Source code",
             "url": "https://dsrobertson.github.io/onlineFDR/index.html"
@@ -102,7 +113,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:00:16.621780Z",
+    "lastUpdate": "2026-11-29T03:52:06.638531Z",
     "license": "GPL-3.0",
     "maturity": "Mature",
     "name": "onlineFDR",
@@ -115,6 +126,9 @@
     "publication": [
         {
             "doi": "10.1093/bioinformatics/btz191"
+        },
+        {
+            "doi": "10.18129/B9.bioc.onlineFDR"
         }
     ],
     "toolType": [
@@ -128,6 +142,6 @@
     ],
     "validated": 1,
     "version": [
-        "2.20.0"
+        "2.22.0"
     ]
 }

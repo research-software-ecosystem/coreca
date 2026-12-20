@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:53:55.398261Z",
+    "lastUpdate": "2026-11-29T01:56:01.469717Z",
     "license": "MIT",
     "name": "GNOSIS",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.10.0"
+        "1.12.0"
     ]
 }

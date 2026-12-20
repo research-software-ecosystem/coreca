@@ -24,7 +24,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 267,
+                            "cit_count": 271,
                             "citations": [
                                 {
                                     "count": 1,
@@ -33,10 +33,6 @@
                                 {
                                     "count": 10,
                                     "year": 2016
-                                },
-                                {
-                                    "count": 19,
-                                    "year": 2026
                                 },
                                 {
                                     "count": 20,
@@ -51,7 +47,11 @@
                                     "year": 2023
                                 },
                                 {
-                                    "count": 22,
+                                    "count": 21,
+                                    "year": 2026
+                                },
+                                {
+                                    "count": 23,
                                     "year": 2022
                                 },
                                 {
@@ -67,7 +67,7 @@
                                     "year": 2024
                                 },
                                 {
-                                    "count": 33,
+                                    "count": 34,
                                     "year": 2025
                                 },
                                 {

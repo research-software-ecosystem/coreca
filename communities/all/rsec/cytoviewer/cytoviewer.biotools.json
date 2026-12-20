@@ -65,7 +65,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:39:44.696620Z",
+    "lastUpdate": "2026-11-29T03:04:34.482423Z",
     "license": "GPL-3.0",
     "name": "cytoviewer",
     "owner": "Pub2Tools",
@@ -100,6 +100,6 @@
         }
     ],
     "version": [
-        "1.12.0"
+        "1.14.0"
     ]
 }

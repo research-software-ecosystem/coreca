@@ -115,7 +115,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-16T11:28:02.148288Z",
+    "lastUpdate": "2026-12-13T01:54:17.103187Z",
     "license": "Artistic-2.0",
     "maturity": "Mature",
     "name": "biomaRt",
@@ -166,6 +166,6 @@
     ],
     "validated": 1,
     "version": [
-        "2.68.6"
+        "2.70.7"
     ]
 }

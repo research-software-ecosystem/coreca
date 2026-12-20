@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:54:56.986373Z",
+    "lastUpdate": "2026-11-29T02:49:30.276646Z",
     "license": "GPL-2.0-or-later",
     "name": "VaSP",
     "operatingSystem": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.24.0"
+        "1.26.0"
     ]
 }

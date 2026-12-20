@@ -24,7 +24,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 145,
+                            "cit_count": 146,
                             "citations": [
                                 {
                                     "count": 2,
@@ -32,11 +32,11 @@
                                 },
                                 {
                                     "count": 2,
-                                    "year": 2022
+                                    "year": 2023
                                 },
                                 {
-                                    "count": 2,
-                                    "year": 2023
+                                    "count": 3,
+                                    "year": 2022
                                 },
                                 {
                                     "count": 3,
@@ -161,7 +161,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 145,
+                            "cit_count": 146,
                             "citations": [
                                 {
                                     "count": 2,
@@ -169,11 +169,11 @@
                                 },
                                 {
                                     "count": 2,
-                                    "year": 2022
+                                    "year": 2023
                                 },
                                 {
-                                    "count": 2,
-                                    "year": 2023
+                                    "count": 3,
+                                    "year": 2022
                                 },
                                 {
                                     "count": 3,
@@ -610,6 +610,56 @@
     },
     {
         "@id": "https://openebench.bsc.es/monitor/metrics/biotools:edge:2.44.0/lib/bioconductor.org",
+        "@license": "https://creativecommons.org/licenses/by/4.0/",
+        "@nmsp": "biotools",
+        "@type": "metrics",
+        "project": {
+            "publications": [
+                {
+                    "entries": [
+                        {
+                            "cit_count": 0,
+                            "citations": [],
+                            "doi": "10.18129/B9.bioc.edge",
+                            "pmcid": null,
+                            "pmid": null,
+                            "ref_count": 0,
+                            "refs": [],
+                            "title": null,
+                            "year": null
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "@id": "https://openebench.bsc.es/monitor/metrics/biotools:edge:2.46.0/app/bioconductor.org",
+        "@license": "https://creativecommons.org/licenses/by/4.0/",
+        "@nmsp": "biotools",
+        "@type": "metrics",
+        "project": {
+            "publications": [
+                {
+                    "entries": [
+                        {
+                            "cit_count": 0,
+                            "citations": [],
+                            "doi": "10.18129/B9.bioc.edge",
+                            "pmcid": null,
+                            "pmid": null,
+                            "ref_count": 0,
+                            "refs": [],
+                            "title": null,
+                            "year": null
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "@id": "https://openebench.bsc.es/monitor/metrics/biotools:edge:2.46.0/lib/bioconductor.org",
         "@license": "https://creativecommons.org/licenses/by/4.0/",
         "@nmsp": "biotools",
         "@type": "metrics",

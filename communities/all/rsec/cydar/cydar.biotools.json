@@ -29,7 +29,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/cydar_1.36.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/cydar_1.38.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -56,7 +56,7 @@
             ],
             "operation": [
                 {
-                    "term": "Differential gene expression analysis",
+                    "term": "Differential gene expression profiling",
                     "uri": "http://edamontology.org/operation_3223"
                 },
                 {
@@ -84,7 +84,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:39:28.929567Z",
+    "lastUpdate": "2026-11-29T03:04:09.553268Z",
     "license": "GPL-3.0",
     "maturity": "Mature",
     "name": "cydar",
@@ -114,6 +114,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.36.0"
+        "1.38.0"
     ]
 }

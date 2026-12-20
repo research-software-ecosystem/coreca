@@ -40,7 +40,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/SUITOR_1.14.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/SUITOR_1.16.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -50,7 +50,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:32:34.258219Z",
+    "lastUpdate": "2026-11-29T02:43:38.279821Z",
     "license": "GPL-2.0",
     "name": "SUITOR",
     "operatingSystem": [
@@ -69,6 +69,6 @@
         "Library"
     ],
     "version": [
-        "1.14.0"
+        "1.16.0"
     ]
 }

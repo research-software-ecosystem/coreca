@@ -50,7 +50,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:17:50.585955Z",
+    "lastUpdate": "2026-11-29T01:45:59.873761Z",
     "license": "GPL-3.0",
     "name": "crupR",
     "operatingSystem": [
@@ -69,6 +69,6 @@
         "Library"
     ],
     "version": [
-        "1.4.0"
+        "1.6.0"
     ]
 }

@@ -90,7 +90,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MSstatsLiP_1.18.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MSstatsLiP_1.20.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -100,7 +100,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:24:56.357777Z",
+    "lastUpdate": "2026-11-29T02:10:55.802045Z",
     "license": "Artistic-2.0",
     "name": "MSstatsLiP",
     "operatingSystem": [
@@ -119,6 +119,6 @@
         "Library"
     ],
     "version": [
-        "1.18.0"
+        "1.20.0"
     ]
 }

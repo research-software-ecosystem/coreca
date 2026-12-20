@@ -8,26 +8,10 @@
     "cost": "Free of charge",
     "credit": [
         {
-            "name": "Arnaud Droit",
-            "typeEntity": "Person",
-            "typeRole": [
-                "Developer"
-            ]
+            "name": "Astrid Deschênes and Arnaud Droit"
         },
         {
-            "name": "Astrid Deschênes",
-            "typeEntity": "Person",
-            "typeRole": [
-                "Developer",
-                "Maintainer"
-            ]
-        },
-        {
-            "name": "Pascal Belleau",
-            "typeEntity": "Person",
-            "typeRole": [
-                "Developer"
-            ]
+            "name": "Pascal Belleau"
         }
     ],
     "description": "Permutation analysis, based on Monte Carlo sampling, for testing the hypothesis that the number of conserved differentially methylated elements, between several generations, is associated to an effect inherited from a treatment and that stochastic effect can be dismissed.",
@@ -36,13 +20,13 @@
             "type": [
                 "User manual"
             ],
-            "url": "https://bioconductor.org/packages/methylInheritance"
+            "url": "https://bioconductor.org/packages/methInheritSim"
         }
     ],
     "download": [
         {
             "type": "Source code",
-            "url": "https://github.com/adeschen/methylInheritance"
+            "url": "https://github.com/belleau/methInheritSim"
         }
     ],
     "editPermission": {
@@ -66,11 +50,11 @@
             ]
         }
     ],
-    "homepage": "https://bioconductor.org/packages/methylInheritance",
+    "homepage": "https://bioconductor.org/packages/methInheritSim",
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-16T11:29:48.009021Z",
+    "lastUpdate": "2026-11-29T03:42:22.959825Z",
     "license": "Artistic-2.0",
     "link": [
         {

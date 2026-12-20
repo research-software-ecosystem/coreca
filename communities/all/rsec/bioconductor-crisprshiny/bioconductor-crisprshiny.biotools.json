@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:40:17.106855Z",
+    "lastUpdate": "2026-11-29T01:45:46.771354Z",
     "license": "MIT",
     "name": "crisprShiny",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.8.0"
+        "1.10.0"
     ]
 }

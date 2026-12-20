@@ -62,7 +62,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/SIAMCAT_2.16.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/SIAMCAT_2.18.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -72,7 +72,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:31:13.856537Z",
+    "lastUpdate": "2026-11-29T02:37:55.741527Z",
     "license": "GPL-3.0",
     "name": "SIAMCAT",
     "operatingSystem": [
@@ -91,6 +91,6 @@
         "Library"
     ],
     "version": [
-        "2.16.0"
+        "2.18.0"
     ]
 }

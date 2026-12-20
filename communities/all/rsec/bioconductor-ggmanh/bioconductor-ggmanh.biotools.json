@@ -41,7 +41,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ggmanh_1.16.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ggmanh_1.18.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:20:59.202214Z",
+    "lastUpdate": "2026-11-29T01:55:11.882547Z",
     "license": "MIT",
     "name": "ggmanh",
     "operatingSystem": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.16.0"
+        "1.18.0"
     ]
 }

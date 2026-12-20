@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/sizepower_1.82.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/sizepower_1.84.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -42,7 +42,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:09:14.937035Z",
+    "lastUpdate": "2026-11-29T04:13:16.743410Z",
     "license": "LGPL-2.0-or-later",
     "name": "sizepower",
     "operatingSystem": [
@@ -68,6 +68,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.82.0"
+        "1.84.0"
     ]
 }

@@ -44,7 +44,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ISLET_1.14.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ISLET_1.16.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -72,7 +72,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:51:37.378303Z",
+    "lastUpdate": "2026-11-29T03:34:48.374237Z",
     "license": "GPL-2.0",
     "name": "ISLET",
     "operatingSystem": [
@@ -108,6 +108,6 @@
         }
     ],
     "version": [
-        "1.14.0"
+        "1.16.0"
     ]
 }

@@ -58,7 +58,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/slingshot_2.20.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/slingshot_2.22.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -68,7 +68,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:55:19.892446Z",
+    "lastUpdate": "2026-11-29T02:39:27.218322Z",
     "license": "Artistic-2.0",
     "name": "slingshot",
     "operatingSystem": [
@@ -87,6 +87,6 @@
         "Library"
     ],
     "version": [
-        "2.20.0"
+        "2.22.0"
     ]
 }

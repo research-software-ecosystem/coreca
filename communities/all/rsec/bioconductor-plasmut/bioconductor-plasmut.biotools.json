@@ -34,7 +34,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/plasmut_1.10.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/plasmut_1.12.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:27:12.593162Z",
+    "lastUpdate": "2026-11-29T02:17:23.210586Z",
     "license": "Artistic-2.0",
     "name": "plasmut",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.10.0"
+        "1.12.0"
     ]
 }

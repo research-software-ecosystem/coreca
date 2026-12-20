@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:21:06.051843Z",
+    "lastUpdate": "2026-11-29T01:55:47.477254Z",
     "license": "AGPL-3.0",
     "name": "gINTomics",
     "operatingSystem": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.8.0"
+        "1.10.0"
     ]
 }

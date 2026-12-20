@@ -74,7 +74,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T16:05:04.390978Z",
+    "lastUpdate": "2026-11-29T04:26:36.156511Z",
     "license": "GPL-3.0",
     "name": "ViSEAGO",
     "owner": "Pub2Tools",
@@ -99,6 +99,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.26.0"
+        "1.28.0"
     ]
 }

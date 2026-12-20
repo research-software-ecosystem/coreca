@@ -125,7 +125,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-23T09:15:16.696113Z",
+    "lastUpdate": "2026-12-20T01:28:08.887134Z",
     "license": "Artistic-2.0",
     "name": "QuasR",
     "operatingSystem": [
@@ -182,7 +182,7 @@
                         "name": "Trapnell C"
                     }
                 ],
-                "citationCount": 18167,
+                "citationCount": 18344,
                 "date": "2009-01-01T00:00:00Z",
                 "journal": "Genome biology",
                 "title": "Ultrafast and memory-efficient alignment of short DNA sequences to the human genome."
@@ -223,6 +223,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.52.0"
+        "1.54.0"
     ]
 }

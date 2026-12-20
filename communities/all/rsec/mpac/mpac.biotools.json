@@ -76,7 +76,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:57:27.515094Z",
+    "lastUpdate": "2026-11-29T03:46:26.558413Z",
     "license": "GPL-3.0",
     "name": "MPAC",
     "owner": "pub2tools2024",
@@ -108,6 +108,6 @@
         }
     ],
     "version": [
-        "1.6.0"
+        "1.8.0"
     ]
 }

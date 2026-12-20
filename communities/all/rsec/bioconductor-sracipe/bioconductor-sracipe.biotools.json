@@ -66,7 +66,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:32:16.058086Z",
+    "lastUpdate": "2026-11-29T02:42:24.424415Z",
     "license": "MIT",
     "name": "sRACIPE",
     "operatingSystem": [
@@ -85,6 +85,6 @@
         "Library"
     ],
     "version": [
-        "2.4.0"
+        "2.6.0"
     ]
 }

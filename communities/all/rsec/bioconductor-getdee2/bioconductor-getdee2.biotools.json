@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:20:55.577695Z",
+    "lastUpdate": "2026-11-29T01:54:52.018802Z",
     "license": "GPL-3.0",
     "name": "getDEE2",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.22.0"
+        "1.24.0"
     ]
 }

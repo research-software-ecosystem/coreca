@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/sscu_2.42.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/sscu_2.44.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -42,7 +42,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T16:04:12.789852Z",
+    "lastUpdate": "2026-11-29T04:16:03.377380Z",
     "license": "GPL-2.0-or-later",
     "name": "sscu",
     "operatingSystem": [
@@ -72,6 +72,6 @@
     ],
     "validated": 1,
     "version": [
-        "2.42.0"
+        "2.44.0"
     ]
 }

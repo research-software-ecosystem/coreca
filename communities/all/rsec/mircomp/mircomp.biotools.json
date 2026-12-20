@@ -25,7 +25,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/miRcomp_1.42.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/miRcomp_1.44.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -73,7 +73,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-30T22:20:04.991268Z",
+    "lastUpdate": "2026-11-29T03:44:41.990960Z",
     "license": "GPL-3.0",
     "name": "miRcomp",
     "operatingSystem": [
@@ -106,6 +106,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.42.0"
+        "1.44.0"
     ]
 }

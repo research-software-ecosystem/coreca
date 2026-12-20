@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:29:25.925311Z",
+    "lastUpdate": "2026-11-29T02:30:34.221283Z",
     "license": "GPL-2.0",
     "name": "RNAAgeCalc",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.24.0"
+        "1.26.0"
     ]
 }

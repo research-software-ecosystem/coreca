@@ -44,7 +44,7 @@
         {
             "operation": [
                 {
-                    "term": "Gene expression clustering",
+                    "term": "Expression profile clustering",
                     "uri": "http://edamontology.org/operation_0313"
                 }
             ]
@@ -54,7 +54,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:28:29.398651Z",
+    "lastUpdate": "2026-11-29T03:59:16.426850Z",
     "license": "CC-BY-NC-ND-4.0",
     "link": [
         {
@@ -88,6 +88,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.40.0"
+        "1.42.0"
     ]
 }

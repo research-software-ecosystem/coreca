@@ -17,6 +17,9 @@
     "Homepage": "https://github.com/OpenGene/fastp",
     "Latest_suite_conda_package_version": "1.4.0",
     "Number_of_tools_on_ChemFlow": 0,
+    "Number_of_tools_on_Codon_Harmonizer": 0,
+    "Number_of_tools_on_Galaxy@AuBi": 1,
+    "Number_of_tools_on_Galaxy@Pasteur": 1,
     "Number_of_tools_on_GalaxyTrakr": 1,
     "Number_of_tools_on_HCEMM_Galaxy": 1,
     "Number_of_tools_on_HyPhy_HIV_NGS_Tools": 0,
@@ -24,6 +27,7 @@
     "Number_of_tools_on_ImmPort_Galaxy": 0,
     "Number_of_tools_on_InteractoMIX": 0,
     "Number_of_tools_on_Lebanese_University_Galaxy": 0,
+    "Number_of_tools_on_MISSISSIPPI": 1,
     "Number_of_tools_on_Mandoiu_Lab": 0,
     "Number_of_tools_on_Oqtans": 1,
     "Number_of_tools_on_Palfinder": 0,
@@ -32,7 +36,7 @@
     "Number_of_tools_on_UseGalaxy.ca": 1,
     "Number_of_tools_on_UseGalaxy.cz": 1,
     "Number_of_tools_on_UseGalaxy.eu": 1,
-    "Number_of_tools_on_UseGalaxy.fr": 1,
+    "Number_of_tools_on_UseGalaxy.fr": 0,
     "Number_of_tools_on_UseGalaxy.no": 1,
     "Number_of_tools_on_UseGalaxy.org.au": 1,
     "Number_of_tools_on_UseGalaxy.org_(Main)": 1,
@@ -275,9 +279,9 @@
             "name": "Identification of the micro-organisms in a beer using Nanopore sequencing"
         },
         {
-            "create_time": "2026-11-03",
-            "latest_version": "11",
-            "link": "https://workflowhub.eu/workflows/1272?version=11",
+            "create_time": "2026-11-25",
+            "latest_version": "13",
+            "link": "https://workflowhub.eu/workflows/1272?version=13",
             "name": "mgnify-amplicon-pipeline-v5-quality-control-paired-end/main"
         },
         {
@@ -497,8 +501,62 @@
             "name": "COVID-19: 1- read pre-processing with download"
         },
         {
+            "create_time": "2026-11-28",
+            "latest_version": "3",
+            "link": "https://usegalaxy.eu/published/workflow?id=3b420eef8948fd07",
+            "name": "NGS0001 pipeline \u2013 Bowtie2"
+        },
+        {
+            "create_time": "2026-11-25",
+            "latest_version": "4",
+            "link": "https://usegalaxy.eu/published/workflow?id=f2932c55a236a2ea",
+            "name": "NGS0001 pipeline"
+        },
+        {
+            "create_time": "2026-11-28",
+            "latest_version": "3",
+            "link": "https://usegalaxy.eu/published/workflow?id=1a8e137a01bcddd0",
+            "name": "NGS0001 pipeline \u2013 SnpEff and SnpSift"
+        },
+        {
+            "create_time": "2026-11-26",
+            "latest_version": "1",
+            "link": "https://usegalaxy.eu/published/workflow?id=3cca4ddadb7ddbc6",
+            "name": "Rifabutin Resistance Analysis in Helicobacter pylori"
+        },
+        {
+            "create_time": "2026-11-26",
+            "latest_version": "1",
+            "link": "https://usegalaxy.eu/published/workflow?id=446ea98654559043",
+            "name": "Maize workflow Part1 new"
+        },
+        {
+            "create_time": "2026-11-26",
+            "latest_version": "1",
+            "link": "https://usegalaxy.eu/published/workflow?id=6c40c32fde4259c3",
+            "name": "MGnify's amplicon pipeline v5.0 - Quality control PE (release v0.14)"
+        },
+        {
+            "create_time": "2026-11-26",
+            "latest_version": "1",
+            "link": "https://usegalaxy.eu/published/workflow?id=55b2a3e9b30339ae",
+            "name": "MGnify's amplicon pipeline v5.0 - Quality control PE (release v0.15)"
+        },
+        {
+            "create_time": "2026-11-24",
+            "latest_version": "1",
+            "link": "https://usegalaxy.eu/published/workflow?id=9bb17cda82ea30f0",
+            "name": "Unicycler hybrid assembly"
+        },
+        {
+            "create_time": "2026-10-29",
+            "latest_version": "1",
+            "link": "https://usegalaxy.eu/published/workflow?id=bd79d8ee6188cb17",
+            "name": "RNA-Seq Analysis: Single-End Read Processing and Quantification (release v1.8)"
+        },
+        {
             "create_time": "2025-09-10",
-            "latest_version": "7",
+            "latest_version": "10",
             "link": "https://usegalaxy.eu/published/workflow?id=3b5e682c5b9c92fe",
             "name": "HERA2: Geintegreerde pipeline short reads: assembly"
         },
@@ -567,12 +625,6 @@
             "latest_version": "1",
             "link": "https://usegalaxy.eu/published/workflow?id=a594a316daf74e02",
             "name": "Nanopore Preprocessing (release v0.4)"
-        },
-        {
-            "create_time": "2026-10-29",
-            "latest_version": "1",
-            "link": "https://usegalaxy.eu/published/workflow?id=bd79d8ee6188cb17",
-            "name": "RNA-Seq Analysis: Single-End Read Processing and Quantification (release v1.8)"
         },
         {
             "create_time": "2026-10-22",
@@ -747,12 +799,6 @@
             "latest_version": "1",
             "link": "https://usegalaxy.eu/published/workflow?id=798e0f3903fa6790",
             "name": "MGnify's amplicon pipeline v5.0 - Quality control PE (release v0.6)"
-        },
-        {
-            "create_time": "2026-08-19",
-            "latest_version": "6",
-            "link": "https://usegalaxy.eu/published/workflow?id=214d5b96b029b8de",
-            "name": "V_02 Gen Analysis"
         },
         {
             "create_time": "2026-07-16",
@@ -2117,6 +2163,48 @@
             "name": "COVID-19: read pre-processing without downloading from SRA"
         },
         {
+            "create_time": "2026-11-26",
+            "latest_version": "1",
+            "link": "https://usegalaxy.org/published/workflow?id=aab477b0907f3d0a",
+            "name": "MGnify's amplicon pipeline v5.0 - Quality control PE (release v0.14)"
+        },
+        {
+            "create_time": "2026-11-26",
+            "latest_version": "1",
+            "link": "https://usegalaxy.org/published/workflow?id=8be988cf77e85880",
+            "name": "MGnify's amplicon pipeline v5.0 - Quality control PE (release v0.15)"
+        },
+        {
+            "create_time": "2026-10-22",
+            "latest_version": "1",
+            "link": "https://usegalaxy.org/published/workflow?id=401245f46c4ee23b",
+            "name": "ChIP-seq Analysis: Single-End Read Processing (release v1.4)"
+        },
+        {
+            "create_time": "2026-11-21",
+            "latest_version": "1",
+            "link": "https://usegalaxy.org/published/workflow?id=fb24841f0ce21f94",
+            "name": "Plant_Light_Acclimation_Ephemeral_Pipeline_GCC2027"
+        },
+        {
+            "create_time": "2026-11-12",
+            "latest_version": "1",
+            "link": "https://usegalaxy.org/published/workflow?id=aac60adb8da45f73",
+            "name": "MGnify's amplicon pipeline v5.0 - Quality control PE (release v0.12)"
+        },
+        {
+            "create_time": "2026-11-12",
+            "latest_version": "1",
+            "link": "https://usegalaxy.org/published/workflow?id=da9ac7c9f13a6550",
+            "name": "MGnify's amplicon pipeline v5.0 - Quality control PE (release v0.13)"
+        },
+        {
+            "create_time": "2026-11-12",
+            "latest_version": "1",
+            "link": "https://usegalaxy.org/published/workflow?id=fb3ac6defd41d9ce",
+            "name": "COVID-19: variation analysis on ARTIC PE (release v0.5.8)"
+        },
+        {
             "create_time": "2026-10-22",
             "latest_version": "1",
             "link": "https://usegalaxy.org/published/workflow?id=efcb4d38e1d4cbdc",
@@ -2247,12 +2335,6 @@
             "latest_version": "1",
             "link": "https://usegalaxy.org/published/workflow?id=bc3fdfebbc903be7",
             "name": "RNA-Seq Analysis: Single-End Read Processing and Quantification (release v1.6)"
-        },
-        {
-            "create_time": "2026-10-22",
-            "latest_version": "1",
-            "link": "https://usegalaxy.org/published/workflow?id=401245f46c4ee23b",
-            "name": "ChIP-seq Analysis: Single-End Read Processing (release v1.4)"
         },
         {
             "create_time": "2026-10-22",
@@ -3329,22 +3411,34 @@
             "name": "COVID-19: read pre-processing from SRA data"
         },
         {
-            "create_time": "2026-11-06",
-            "latest_version": "1",
-            "link": "https://usegalaxy.org.au/published/workflow?id=23dcdc2c348a719d",
-            "name": "Genomic Assembly and analysis - RDH version 6"
+            "create_time": "2026-11-24",
+            "latest_version": "4",
+            "link": "https://usegalaxy.org.au/published/workflow?id=1f616397c75a073e",
+            "name": "Genomic Assembly and analysis - RDH version 6.1"
         },
         {
-            "create_time": "2026-04-21",
-            "latest_version": "33",
-            "link": "https://usegalaxy.org.au/published/workflow?id=41331c03339e2b19",
-            "name": "Genomic Assembly and analysis - RDH version 5.2"
+            "create_time": "2026-11-24",
+            "latest_version": "20",
+            "link": "https://usegalaxy.org.au/published/workflow?id=8aa3604e0d28a41f",
+            "name": "Microbial Enrichment Plus - RDH version 1"
+        },
+        {
+            "create_time": "2026-11-06",
+            "latest_version": "3",
+            "link": "https://usegalaxy.org.au/published/workflow?id=23dcdc2c348a719d",
+            "name": "Genomic Assembly and analysis - RDH version 6"
         },
         {
             "create_time": "2026-10-29",
             "latest_version": "1",
             "link": "https://usegalaxy.org.au/published/workflow?id=bbe2a8904a6498ab",
             "name": "RNA-Seq Analysis: Paired-End Read Processing and Quantification (release v1.8)"
+        },
+        {
+            "create_time": "2026-04-21",
+            "latest_version": "33",
+            "link": "https://usegalaxy.org.au/published/workflow?id=41331c03339e2b19",
+            "name": "Genomic Assembly and analysis - RDH version 5.2"
         },
         {
             "create_time": "2026-10-29",
@@ -4054,7 +4148,7 @@
     "Suite_runs_(last_5_years)_(usegalaxy.org.au)": 99990,
     "Suite_runs_(last_5_years)_on_main_servers": 1854961,
     "Suite_runs_(usegalaxy.eu)": 1372687,
-    "Suite_runs_(usegalaxy.eu)_via_API": 1691612,
+    "Suite_runs_(usegalaxy.eu)_via_API": 1712853,
     "Suite_runs_(usegalaxy.fr)": 30747,
     "Suite_runs_(usegalaxy.org)": 537410,
     "Suite_runs_(usegalaxy.org.au)": 109532,

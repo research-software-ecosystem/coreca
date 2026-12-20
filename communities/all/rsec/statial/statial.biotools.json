@@ -60,6 +60,10 @@
         {
             "type": "Source code",
             "url": "https://sydneybiox.github.io/Statial"
+        },
+        {
+            "type": "Source code",
+            "url": "https://sydneybiox.github.io/Statial/"
         }
     ],
     "editPermission": {
@@ -87,7 +91,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:10:32.192976Z",
+    "lastUpdate": "2026-11-29T04:16:37.933401Z",
     "license": "GPL-3.0",
     "name": "Statial",
     "owner": "pub2tools2024",
@@ -119,6 +123,6 @@
         }
     ],
     "version": [
-        "1.14.0"
+        "1.16.0"
     ]
 }

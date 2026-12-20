@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:25:53.395819Z",
+    "lastUpdate": "2026-11-29T02:12:31.257087Z",
     "license": "LGPL-3.0",
     "name": "ngsReports",
     "operatingSystem": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "2.14.0"
+        "2.16.0"
     ]
 }

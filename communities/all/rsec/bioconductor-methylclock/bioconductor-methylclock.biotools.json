@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:46:06.955434Z",
+    "lastUpdate": "2026-11-29T02:05:41.324390Z",
     "license": "MIT",
     "name": "methylclock",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.18.0"
+        "2.0.0"
     ]
 }

@@ -55,7 +55,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/GrafGen_1.8.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/GrafGen_1.10.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -83,7 +83,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:48:19.726022Z",
+    "lastUpdate": "2026-11-29T03:26:52.063536Z",
     "license": "GPL-2.0",
     "name": "GrafGen",
     "owner": "pub2tools2024",
@@ -115,6 +115,6 @@
         }
     ],
     "version": [
-        "1.8.0"
+        "1.10.0"
     ]
 }

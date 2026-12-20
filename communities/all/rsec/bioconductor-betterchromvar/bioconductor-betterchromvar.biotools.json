@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:38:03.001612Z",
+    "lastUpdate": "2026-11-29T01:40:01.929714Z",
     "license": "GPL-3.0-or-later",
     "name": "betterChromVAR",
     "operatingSystem": [
@@ -48,7 +48,7 @@
     "owner": "gh2biotools",
     "publication": [
         {
-            "doi": "10.18129/B9.bioc.betterChromVAR"
+            "doi": "10.64898/2026.08.21.746151"
         }
     ],
     "toolType": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.0.3"
+        "2.0.0"
     ]
 }

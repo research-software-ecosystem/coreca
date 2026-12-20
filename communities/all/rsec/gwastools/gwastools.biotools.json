@@ -159,7 +159,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:59:05.093520Z",
+    "lastUpdate": "2026-11-29T03:27:55.971560Z",
     "license": "Artistic-2.0",
     "name": "GWASTools",
     "operatingSystem": [
@@ -184,6 +184,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.58.0"
+        "1.60.0"
     ]
 }

@@ -43,7 +43,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:16:13.486921Z",
+    "lastUpdate": "2026-11-29T01:42:04.386628Z",
     "license": "GPL-3.0",
     "name": "CARDspa",
     "operatingSystem": [
@@ -62,6 +62,6 @@
         "Library"
     ],
     "version": [
-        "1.4.0"
+        "1.6.0"
     ]
 }

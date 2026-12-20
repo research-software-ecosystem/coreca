@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:19:00.207472Z",
+    "lastUpdate": "2026-11-29T01:49:56.257186Z",
     "license": "GPL-3.0",
     "name": "DuplexDiscovereR",
     "operatingSystem": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.6.0"
+        "1.8.0"
     ]
 }

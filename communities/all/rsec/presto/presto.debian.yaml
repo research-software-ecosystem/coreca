@@ -2,7 +2,7 @@ package: presto
 distribution: debian
 release: sid
 component: main
-version: 0.7.6
+version: 0.7.9
 source: presto
 homepage: https://presto.readthedocs.io
 license: unknown
@@ -22,6 +22,6 @@ bib:
   value: 10.1093/bioinformatics/btu138
 popcon:
 - insts: 125
-  olde: 78
-  recent: 31
-  vote: 16
+  olde: 84
+  recent: 27
+  vote: 14

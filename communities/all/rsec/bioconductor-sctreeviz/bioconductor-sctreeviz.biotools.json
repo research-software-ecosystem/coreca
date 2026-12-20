@@ -48,7 +48,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/scTreeViz_1.18.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/scTreeViz_1.20.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -58,7 +58,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:30:47.442442Z",
+    "lastUpdate": "2026-11-29T02:36:00.579473Z",
     "license": "Artistic-2.0",
     "name": "scTreeViz",
     "operatingSystem": [
@@ -77,6 +77,6 @@
         "Library"
     ],
     "version": [
-        "1.18.0"
+        "1.20.0"
     ]
 }

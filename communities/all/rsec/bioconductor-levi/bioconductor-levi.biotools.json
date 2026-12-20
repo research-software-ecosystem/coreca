@@ -14,13 +14,6 @@
             ]
         },
         {
-            "name": "Isabelle Silva",
-            "typeEntity": "Person",
-            "typeRole": [
-                "Contributor"
-            ]
-        },
-        {
             "name": "Jose Rybarczyk Filho",
             "typeEntity": "Person",
             "typeRole": [
@@ -48,7 +41,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/levi_1.30.0.tar.gz"
+            "url": "https://bioconductor.org/packages/levi"
         }
     ],
     "editPermission": {
@@ -58,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:22:56.421750Z",
+    "lastUpdate": "2026-11-29T02:00:11.717275Z",
     "license": "GPL-2.0-or-later",
     "name": "levi",
     "operatingSystem": [
@@ -77,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.30.0"
+        "2.0.0"
     ]
 }

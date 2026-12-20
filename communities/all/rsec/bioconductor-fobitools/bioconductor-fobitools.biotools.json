@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:20:19.459142Z",
+    "lastUpdate": "2026-11-29T01:53:41.753563Z",
     "license": "GPL-3.0",
     "name": "fobitools",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.20.0"
+        "1.21.0"
     ]
 }

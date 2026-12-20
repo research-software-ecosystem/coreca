@@ -59,7 +59,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:30:26.981270Z",
+    "lastUpdate": "2026-11-29T02:34:17.549941Z",
     "license": "GPL-3.0",
     "name": "scGraphVerse",
     "operatingSystem": [
@@ -70,13 +70,7 @@
     "owner": "gh2biotools",
     "publication": [
         {
-            "doi": "10.1093/bioinformatics/btab293"
-        },
-        {
-            "doi": "10.1093/bioinformatics/btv268"
-        },
-        {
-            "doi": "10.1186/s12859-021-04441-8"
+            "doi": "10.1093/bioadv/vbag208"
         }
     ],
     "toolType": [
@@ -84,6 +78,6 @@
         "Library"
     ],
     "version": [
-        "1.2.0"
+        "1.4.0"
     ]
 }

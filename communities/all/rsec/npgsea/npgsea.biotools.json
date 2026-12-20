@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/npGSEA_1.48.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/npGSEA_1.50.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -42,7 +42,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:59:22.112504Z",
+    "lastUpdate": "2026-11-29T03:49:50.815325Z",
     "license": "Artistic-2.0",
     "name": "npGSEA",
     "operatingSystem": [
@@ -72,6 +72,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.48.0"
+        "1.50.0"
     ]
 }

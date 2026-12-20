@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:30:51.256047Z",
+    "lastUpdate": "2026-11-29T02:36:08.921666Z",
     "license": "GPL-3.0",
     "name": "scTypeEval",
     "operatingSystem": [
@@ -62,7 +62,7 @@
     "owner": "gh2biotools",
     "publication": [
         {
-            "doi": "10.18129/B9.bioc.scTypeEval"
+            "doi": "10.64898/2026.06.10.731285"
         }
     ],
     "toolType": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.0.0"
+        "1.2.0"
     ]
 }

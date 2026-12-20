@@ -34,7 +34,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/Xeva_1.28.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/Xeva_1.30.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:34:30.829706Z",
+    "lastUpdate": "2026-11-29T02:50:48.621965Z",
     "license": "GPL-3.0",
     "name": "Xeva",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.28.0"
+        "1.30.0"
     ]
 }

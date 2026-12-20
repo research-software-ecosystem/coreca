@@ -24,11 +24,15 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1340,
+                            "cit_count": 1350,
                             "citations": [
                                 {
                                     "count": 1,
                                     "year": -1
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2027
                                 },
                                 {
                                     "count": 3,
@@ -75,12 +79,12 @@
                                     "year": 2021
                                 },
                                 {
-                                    "count": 141,
-                                    "year": 2026
-                                },
-                                {
                                     "count": 144,
                                     "year": 2022
+                                },
+                                {
+                                    "count": 150,
+                                    "year": 2026
                                 },
                                 {
                                     "count": 176,
@@ -207,11 +211,15 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1340,
+                            "cit_count": 1350,
                             "citations": [
                                 {
                                     "count": 1,
                                     "year": -1
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2027
                                 },
                                 {
                                     "count": 3,
@@ -258,12 +266,12 @@
                                     "year": 2021
                                 },
                                 {
-                                    "count": 141,
-                                    "year": 2026
-                                },
-                                {
                                     "count": 144,
                                     "year": 2022
+                                },
+                                {
+                                    "count": 150,
+                                    "year": 2026
                                 },
                                 {
                                     "count": 176,

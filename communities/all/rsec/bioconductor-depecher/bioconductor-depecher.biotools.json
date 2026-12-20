@@ -34,7 +34,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/DepecheR_1.28.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/DepecheR_1.30.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T16:06:07.717042Z",
+    "lastUpdate": "2026-11-29T01:48:51.190453Z",
     "license": "MIT",
     "name": "DepecheR",
     "operatingSystem": [
@@ -58,6 +58,6 @@
         "Library"
     ],
     "version": [
-        "1.28.0"
+        "1.30.0"
     ]
 }

@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/CGHregions_1.70.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/CGHregions_1.72.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -42,7 +42,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:36:09.025321Z",
+    "lastUpdate": "2026-11-29T02:57:29.778264Z",
     "license": "GPL-3.0",
     "name": "CGHregions",
     "operatingSystem": [
@@ -68,6 +68,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.70.0"
+        "1.72.0"
     ]
 }

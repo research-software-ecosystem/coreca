@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:26:06.534975Z",
+    "lastUpdate": "2026-11-29T02:13:36.017465Z",
     "license": "GPL-3.0",
     "name": "orthogene",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.18.1"
+        "1.20.0"
     ]
 }

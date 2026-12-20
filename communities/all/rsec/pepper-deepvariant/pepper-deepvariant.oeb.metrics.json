@@ -50,7 +50,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 224,
+                            "cit_count": 230,
                             "citations": [
                                 {
                                     "count": 1,
@@ -61,16 +61,12 @@
                                     "year": 2021
                                 },
                                 {
-                                    "count": 26,
+                                    "count": 27,
                                     "year": 2022
                                 },
                                 {
-                                    "count": 47,
+                                    "count": 48,
                                     "year": 2023
-                                },
-                                {
-                                    "count": 47,
-                                    "year": 2025
                                 },
                                 {
                                     "count": 49,
@@ -78,6 +74,10 @@
                                 },
                                 {
                                     "count": 49,
+                                    "year": 2025
+                                },
+                                {
+                                    "count": 51,
                                     "year": 2026
                                 }
                             ],

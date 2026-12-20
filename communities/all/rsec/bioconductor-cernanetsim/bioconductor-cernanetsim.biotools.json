@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:39:17.494479Z",
+    "lastUpdate": "2026-11-29T01:42:48.398538Z",
     "license": "GPL-3.0-or-later",
     "name": "ceRNAnetsim",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.24.0"
+        "1.26.0"
     ]
 }

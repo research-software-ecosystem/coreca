@@ -2,7 +2,7 @@ package: r-bioc-tximport
 distribution: debian
 release: sid
 component: main
-version: 1.40.0
+version: 1.42.0
 source: r-bioc-tximport
 homepage: https://bioconductor.org/packages/tximport/
 license: unknown
@@ -19,7 +19,7 @@ bib:
 - key: doi
   value: 10.12688/f1000research.7563.1
 popcon:
-- insts: 155
-  olde: 115
-  recent: 34
-  vote: 6
+- insts: 156
+  olde: 118
+  recent: 28
+  vote: 10

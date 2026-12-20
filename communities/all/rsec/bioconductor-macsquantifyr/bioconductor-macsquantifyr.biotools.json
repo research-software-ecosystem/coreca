@@ -47,7 +47,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MACSQuantifyR_1.26.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MACSQuantifyR_1.28.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -57,7 +57,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T16:07:01.048698Z",
+    "lastUpdate": "2026-11-29T02:01:48.060570Z",
     "license": "Artistic-2.0",
     "name": "MACSQuantifyR",
     "operatingSystem": [
@@ -71,6 +71,6 @@
         "Library"
     ],
     "version": [
-        "1.26.0"
+        "1.28.0"
     ]
 }

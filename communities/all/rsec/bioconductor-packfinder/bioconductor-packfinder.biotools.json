@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:26:15.097355Z",
+    "lastUpdate": "2026-11-29T02:13:52.779879Z",
     "license": "GPL-2.0",
     "name": "packFinder",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.24.0"
+        "1.26.0"
     ]
 }

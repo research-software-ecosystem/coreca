@@ -128,7 +128,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:58:38.437781Z",
+    "lastUpdate": "2026-11-29T03:22:46.494287Z",
     "license": "BSD-2-Clause",
     "link": [
         {
@@ -175,6 +175,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.20.0"
+        "1.22.0"
     ]
 }

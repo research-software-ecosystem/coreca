@@ -80,7 +80,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:54:54.957024Z",
+    "lastUpdate": "2026-11-29T02:18:02.791814Z",
     "license": "MIT",
     "name": "plotgardener",
     "operatingSystem": [
@@ -99,6 +99,6 @@
         "Library"
     ],
     "version": [
-        "1.18.0"
+        "1.19.0"
     ]
 }

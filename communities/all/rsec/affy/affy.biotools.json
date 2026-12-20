@@ -85,7 +85,7 @@
             ],
             "operation": [
                 {
-                    "term": "Gene expression analysis",
+                    "term": "Expression analysis",
                     "uri": "http://edamontology.org/operation_2495"
                 }
             ],
@@ -109,7 +109,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:00:34.096551Z",
+    "lastUpdate": "2026-11-29T01:27:42.506184Z",
     "license": "LGPL-2.0-or-later",
     "name": "affy",
     "operatingSystem": [
@@ -143,6 +143,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.90.0"
+        "1.92.0"
     ]
 }

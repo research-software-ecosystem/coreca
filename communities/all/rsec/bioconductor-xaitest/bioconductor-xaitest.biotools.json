@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:55:19.038464Z",
+    "lastUpdate": "2026-11-29T02:50:38.121147Z",
     "license": "MIT",
     "name": "XAItest",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.4.0"
+        "1.6.0"
     ]
 }

@@ -29,7 +29,7 @@ tags:
 - tag: role::program
 - tag: use::analysing
 popcon:
-- insts: 152
-  olde: 107
-  recent: 33
-  vote: 12
+- insts: 151
+  olde: 110
+  recent: 32
+  vote: 9

@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:55:09.638961Z",
+    "lastUpdate": "2026-11-29T02:27:35.779667Z",
     "license": "Artistic-2.0",
     "name": "recount3",
     "operatingSystem": [
@@ -59,6 +59,6 @@
         "Library"
     ],
     "version": [
-        "1.22.0"
+        "1.23.0"
     ]
 }

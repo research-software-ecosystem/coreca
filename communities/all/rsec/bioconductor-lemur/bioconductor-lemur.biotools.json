@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-16T11:26:04.501821Z",
+    "lastUpdate": "2026-11-29T02:00:10.415090Z",
     "license": "MIT",
     "name": "lemur",
     "operatingSystem": [
@@ -48,7 +48,7 @@
     "owner": "gh2biotools",
     "publication": [
         {
-            "doi": "10.1101/2023.03.06.531268"
+            "doi": "10.1038/s41588-024-01996-0"
         }
     ],
     "toolType": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.10.2"
+        "1.12.0"
     ]
 }

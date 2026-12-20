@@ -36,7 +36,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/cellscape_1.36.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/cellscape_1.38.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -86,7 +86,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:35:43.285550Z",
+    "lastUpdate": "2026-11-29T02:55:51.493520Z",
     "license": "GPL-3.0",
     "maturity": "Mature",
     "name": "CellScape",
@@ -120,6 +120,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.36.0"
+        "1.38.0"
     ]
 }

@@ -79,7 +79,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:46:04.827026Z",
+    "lastUpdate": "2026-11-29T02:05:38.747358Z",
     "license": "MIT",
     "name": "methrix",
     "operatingSystem": [
@@ -98,6 +98,6 @@
         "Library"
     ],
     "version": [
-        "1.26.0"
+        "1.28.0"
     ]
 }

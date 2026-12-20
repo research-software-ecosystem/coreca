@@ -72,7 +72,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-16T11:26:49.996069Z",
+    "lastUpdate": "2026-11-29T02:27:40.577166Z",
     "license": "Artistic-2.0",
     "name": "recountmethylation",
     "operatingSystem": [
@@ -94,6 +94,6 @@
         "Library"
     ],
     "version": [
-        "1.22.0"
+        "1.24.0"
     ]
 }

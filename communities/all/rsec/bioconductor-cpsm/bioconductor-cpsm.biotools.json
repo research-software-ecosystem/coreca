@@ -59,7 +59,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:53:39.594514Z",
+    "lastUpdate": "2026-11-29T01:45:28.774125Z",
     "license": "GPL-3.0",
     "name": "CPSM",
     "operatingSystem": [
@@ -78,6 +78,6 @@
         "Library"
     ],
     "version": [
-        "1.4.0"
+        "1.6.0"
     ]
 }

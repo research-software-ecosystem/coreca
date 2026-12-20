@@ -17,12 +17,8 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 31,
+                            "cit_count": 32,
                             "citations": [
-                                {
-                                    "count": 3,
-                                    "year": 2020
-                                },
                                 {
                                     "count": 3,
                                     "year": 2025
@@ -30,6 +26,10 @@
                                 {
                                     "count": 3,
                                     "year": 2026
+                                },
+                                {
+                                    "count": 4,
+                                    "year": 2020
                                 },
                                 {
                                     "count": 5,
@@ -84,6 +84,31 @@
     },
     {
         "@id": "https://openebench.bsc.es/monitor/metrics/biotools:breakpointr:1.30.0/undefined/bioconductor.org",
+        "@license": "https://creativecommons.org/licenses/by/4.0/",
+        "@nmsp": "biotools",
+        "@type": "metrics",
+        "project": {
+            "publications": [
+                {
+                    "entries": [
+                        {
+                            "cit_count": 0,
+                            "citations": [],
+                            "doi": "10.18129/B9.bioc.breakpointR",
+                            "pmcid": null,
+                            "pmid": null,
+                            "ref_count": 0,
+                            "refs": [],
+                            "title": null,
+                            "year": null
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "@id": "https://openebench.bsc.es/monitor/metrics/biotools:breakpointr:1.32.0/undefined/bioconductor.org",
         "@license": "https://creativecommons.org/licenses/by/4.0/",
         "@nmsp": "biotools",
         "@type": "metrics",

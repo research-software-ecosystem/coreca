@@ -69,7 +69,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:34:08.403385Z",
+    "lastUpdate": "2026-11-29T04:15:51.579338Z",
     "license": "MIT",
     "name": "spoon",
     "owner": "pub2tools2024",
@@ -93,6 +93,6 @@
         }
     ],
     "version": [
-        "1.8.0"
+        "1.10.0"
     ]
 }

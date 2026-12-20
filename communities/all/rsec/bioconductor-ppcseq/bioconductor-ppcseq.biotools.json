@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T16:07:51.822032Z",
+    "lastUpdate": "2026-11-29T02:22:44.223828Z",
     "license": "GPL-3.0",
     "name": "ppcseq",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.20.0"
+        "1.22.0"
     ]
 }

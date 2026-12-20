@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:49:23.655665Z",
+    "lastUpdate": "2026-11-29T02:25:59.351281Z",
     "license": "GPL-3.0-or-later",
     "name": "RankMap",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.0.0"
+        "1.2.0"
     ]
 }

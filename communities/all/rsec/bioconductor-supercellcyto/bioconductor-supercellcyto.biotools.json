@@ -65,7 +65,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:32:37.777727Z",
+    "lastUpdate": "2026-11-29T02:43:56.264069Z",
     "license": "GPL-3.0",
     "name": "SuperCellCyto",
     "operatingSystem": [
@@ -84,6 +84,6 @@
         "Library"
     ],
     "version": [
-        "1.2.0"
+        "1.4.0"
     ]
 }

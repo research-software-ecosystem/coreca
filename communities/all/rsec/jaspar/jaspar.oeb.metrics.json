@@ -413,18 +413,131 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 615,
+                            "cit_count": 617,
+                            "citations": [
+                                {
+                                    "count": 1,
+                                    "year": -1
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2015
+                                },
+                                {
+                                    "count": 7,
+                                    "year": 2026
+                                },
+                                {
+                                    "count": 12,
+                                    "year": 2024
+                                },
+                                {
+                                    "count": 12,
+                                    "year": 2025
+                                },
+                                {
+                                    "count": 33,
+                                    "year": 2023
+                                },
+                                {
+                                    "count": 35,
+                                    "year": 2022
+                                },
+                                {
+                                    "count": 48,
+                                    "year": 2016
+                                },
+                                {
+                                    "count": 57,
+                                    "year": 2021
+                                },
+                                {
+                                    "count": 62,
+                                    "year": 2020
+                                },
+                                {
+                                    "count": 75,
+                                    "year": 2019
+                                },
+                                {
+                                    "count": 124,
+                                    "year": 2017
+                                },
+                                {
+                                    "count": 150,
+                                    "year": 2018
+                                }
+                            ],
+                            "doi": "10.1093/nar/gkv1176",
+                            "pmcid": "PMC4702842",
+                            "pmid": "26531826",
+                            "ref_count": 28,
+                            "refs": [
+                                {
+                                    "count": 1,
+                                    "year": 2002
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2006
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2011
+                                },
+                                {
+                                    "count": 2,
+                                    "year": 2001
+                                },
+                                {
+                                    "count": 2,
+                                    "year": 2007
+                                },
+                                {
+                                    "count": 2,
+                                    "year": 2010
+                                },
+                                {
+                                    "count": 2,
+                                    "year": 2012
+                                },
+                                {
+                                    "count": 3,
+                                    "year": 2004
+                                },
+                                {
+                                    "count": 3,
+                                    "year": 2009
+                                },
+                                {
+                                    "count": 5,
+                                    "year": 2013
+                                },
+                                {
+                                    "count": 6,
+                                    "year": 2014
+                                }
+                            ],
+                            "title": "JASPAR 2016: a major expansion and update of the open-access database of transcription factor binding profiles.",
+                            "year": 2015
+                        }
+                    ]
+                },
+                {
+                    "entries": [
+                        {
+                            "cit_count": 617,
                             "citations": [
                                 {
                                     "count": 2,
                                     "year": 2013
                                 },
                                 {
-                                    "count": 8,
+                                    "count": 9,
                                     "year": 2024
                                 },
                                 {
-                                    "count": 9,
+                                    "count": 10,
                                     "year": 2026
                                 },
                                 {
@@ -542,131 +655,18 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 617,
+                            "cit_count": 734,
                             "citations": [
                                 {
                                     "count": 1,
                                     "year": -1
                                 },
                                 {
-                                    "count": 1,
-                                    "year": 2015
-                                },
-                                {
-                                    "count": 7,
+                                    "count": 22,
                                     "year": 2026
                                 },
                                 {
-                                    "count": 12,
-                                    "year": 2024
-                                },
-                                {
-                                    "count": 12,
-                                    "year": 2025
-                                },
-                                {
-                                    "count": 33,
-                                    "year": 2023
-                                },
-                                {
-                                    "count": 35,
-                                    "year": 2022
-                                },
-                                {
-                                    "count": 48,
-                                    "year": 2016
-                                },
-                                {
-                                    "count": 57,
-                                    "year": 2021
-                                },
-                                {
-                                    "count": 62,
-                                    "year": 2020
-                                },
-                                {
-                                    "count": 75,
-                                    "year": 2019
-                                },
-                                {
-                                    "count": 124,
-                                    "year": 2017
-                                },
-                                {
-                                    "count": 150,
-                                    "year": 2018
-                                }
-                            ],
-                            "doi": "10.1093/nar/gkv1176",
-                            "pmcid": "PMC4702842",
-                            "pmid": "26531826",
-                            "ref_count": 28,
-                            "refs": [
-                                {
-                                    "count": 1,
-                                    "year": 2002
-                                },
-                                {
-                                    "count": 1,
-                                    "year": 2006
-                                },
-                                {
-                                    "count": 1,
-                                    "year": 2011
-                                },
-                                {
-                                    "count": 2,
-                                    "year": 2001
-                                },
-                                {
-                                    "count": 2,
-                                    "year": 2007
-                                },
-                                {
-                                    "count": 2,
-                                    "year": 2010
-                                },
-                                {
-                                    "count": 2,
-                                    "year": 2012
-                                },
-                                {
-                                    "count": 3,
-                                    "year": 2004
-                                },
-                                {
-                                    "count": 3,
-                                    "year": 2009
-                                },
-                                {
-                                    "count": 5,
-                                    "year": 2013
-                                },
-                                {
-                                    "count": 6,
-                                    "year": 2014
-                                }
-                            ],
-                            "title": "JASPAR 2016: a major expansion and update of the open-access database of transcription factor binding profiles.",
-                            "year": 2015
-                        }
-                    ]
-                },
-                {
-                    "entries": [
-                        {
-                            "cit_count": 729,
-                            "citations": [
-                                {
-                                    "count": 1,
-                                    "year": -1
-                                },
-                                {
-                                    "count": 20,
-                                    "year": 2026
-                                },
-                                {
-                                    "count": 40,
+                                    "count": 41,
                                     "year": 2025
                                 },
                                 {
@@ -686,11 +686,11 @@
                                     "year": 2022
                                 },
                                 {
-                                    "count": 116,
+                                    "count": 117,
                                     "year": 2021
                                 },
                                 {
-                                    "count": 145,
+                                    "count": 146,
                                     "year": 2019
                                 },
                                 {
@@ -772,7 +772,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 975,
+                            "cit_count": 978,
                             "citations": [
                                 {
                                     "count": 1,
@@ -815,10 +815,6 @@
                                     "year": 2019
                                 },
                                 {
-                                    "count": 40,
-                                    "year": 2026
-                                },
-                                {
                                     "count": 41,
                                     "year": 2014
                                 },
@@ -829,6 +825,10 @@
                                 {
                                     "count": 42,
                                     "year": 2020
+                                },
+                                {
+                                    "count": 42,
+                                    "year": 2026
                                 },
                                 {
                                     "count": 43,
@@ -847,7 +847,7 @@
                                     "year": 2018
                                 },
                                 {
-                                    "count": 47,
+                                    "count": 48,
                                     "year": 2025
                                 },
                                 {
@@ -917,26 +917,26 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1229,
+                            "cit_count": 1246,
                             "citations": [
                                 {
                                     "count": 130,
                                     "year": 2022
                                 },
                                 {
-                                    "count": 176,
+                                    "count": 189,
                                     "year": 2026
                                 },
                                 {
-                                    "count": 258,
+                                    "count": 259,
                                     "year": 2025
                                 },
                                 {
-                                    "count": 309,
+                                    "count": 311,
                                     "year": 2023
                                 },
                                 {
-                                    "count": 356,
+                                    "count": 357,
                                     "year": 2024
                                 }
                             ],
@@ -1030,34 +1030,34 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1304,
+                            "cit_count": 1322,
                             "citations": [
                                 {
                                     "count": 89,
                                     "year": 2020
                                 },
                                 {
-                                    "count": 127,
+                                    "count": 137,
                                     "year": 2026
                                 },
                                 {
-                                    "count": 150,
+                                    "count": 153,
                                     "year": 2025
                                 },
                                 {
-                                    "count": 175,
+                                    "count": 174,
                                     "year": 2024
                                 },
                                 {
-                                    "count": 190,
+                                    "count": 193,
                                     "year": 2023
                                 },
                                 {
-                                    "count": 276,
+                                    "count": 277,
                                     "year": 2021
                                 },
                                 {
-                                    "count": 297,
+                                    "count": 299,
                                     "year": 2022
                                 }
                             ],
@@ -1610,18 +1610,131 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 615,
+                            "cit_count": 617,
+                            "citations": [
+                                {
+                                    "count": 1,
+                                    "year": -1
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2015
+                                },
+                                {
+                                    "count": 7,
+                                    "year": 2026
+                                },
+                                {
+                                    "count": 12,
+                                    "year": 2024
+                                },
+                                {
+                                    "count": 12,
+                                    "year": 2025
+                                },
+                                {
+                                    "count": 33,
+                                    "year": 2023
+                                },
+                                {
+                                    "count": 35,
+                                    "year": 2022
+                                },
+                                {
+                                    "count": 48,
+                                    "year": 2016
+                                },
+                                {
+                                    "count": 57,
+                                    "year": 2021
+                                },
+                                {
+                                    "count": 62,
+                                    "year": 2020
+                                },
+                                {
+                                    "count": 75,
+                                    "year": 2019
+                                },
+                                {
+                                    "count": 124,
+                                    "year": 2017
+                                },
+                                {
+                                    "count": 150,
+                                    "year": 2018
+                                }
+                            ],
+                            "doi": "10.1093/nar/gkv1176",
+                            "pmcid": "PMC4702842",
+                            "pmid": "26531826",
+                            "ref_count": 28,
+                            "refs": [
+                                {
+                                    "count": 1,
+                                    "year": 2002
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2006
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2011
+                                },
+                                {
+                                    "count": 2,
+                                    "year": 2001
+                                },
+                                {
+                                    "count": 2,
+                                    "year": 2007
+                                },
+                                {
+                                    "count": 2,
+                                    "year": 2010
+                                },
+                                {
+                                    "count": 2,
+                                    "year": 2012
+                                },
+                                {
+                                    "count": 3,
+                                    "year": 2004
+                                },
+                                {
+                                    "count": 3,
+                                    "year": 2009
+                                },
+                                {
+                                    "count": 5,
+                                    "year": 2013
+                                },
+                                {
+                                    "count": 6,
+                                    "year": 2014
+                                }
+                            ],
+                            "title": "JASPAR 2016: a major expansion and update of the open-access database of transcription factor binding profiles.",
+                            "year": 2015
+                        }
+                    ]
+                },
+                {
+                    "entries": [
+                        {
+                            "cit_count": 617,
                             "citations": [
                                 {
                                     "count": 2,
                                     "year": 2013
                                 },
                                 {
-                                    "count": 8,
+                                    "count": 9,
                                     "year": 2024
                                 },
                                 {
-                                    "count": 9,
+                                    "count": 10,
                                     "year": 2026
                                 },
                                 {
@@ -1739,131 +1852,18 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 617,
+                            "cit_count": 734,
                             "citations": [
                                 {
                                     "count": 1,
                                     "year": -1
                                 },
                                 {
-                                    "count": 1,
-                                    "year": 2015
-                                },
-                                {
-                                    "count": 7,
+                                    "count": 22,
                                     "year": 2026
                                 },
                                 {
-                                    "count": 12,
-                                    "year": 2024
-                                },
-                                {
-                                    "count": 12,
-                                    "year": 2025
-                                },
-                                {
-                                    "count": 33,
-                                    "year": 2023
-                                },
-                                {
-                                    "count": 35,
-                                    "year": 2022
-                                },
-                                {
-                                    "count": 48,
-                                    "year": 2016
-                                },
-                                {
-                                    "count": 57,
-                                    "year": 2021
-                                },
-                                {
-                                    "count": 62,
-                                    "year": 2020
-                                },
-                                {
-                                    "count": 75,
-                                    "year": 2019
-                                },
-                                {
-                                    "count": 124,
-                                    "year": 2017
-                                },
-                                {
-                                    "count": 150,
-                                    "year": 2018
-                                }
-                            ],
-                            "doi": "10.1093/nar/gkv1176",
-                            "pmcid": "PMC4702842",
-                            "pmid": "26531826",
-                            "ref_count": 28,
-                            "refs": [
-                                {
-                                    "count": 1,
-                                    "year": 2002
-                                },
-                                {
-                                    "count": 1,
-                                    "year": 2006
-                                },
-                                {
-                                    "count": 1,
-                                    "year": 2011
-                                },
-                                {
-                                    "count": 2,
-                                    "year": 2001
-                                },
-                                {
-                                    "count": 2,
-                                    "year": 2007
-                                },
-                                {
-                                    "count": 2,
-                                    "year": 2010
-                                },
-                                {
-                                    "count": 2,
-                                    "year": 2012
-                                },
-                                {
-                                    "count": 3,
-                                    "year": 2004
-                                },
-                                {
-                                    "count": 3,
-                                    "year": 2009
-                                },
-                                {
-                                    "count": 5,
-                                    "year": 2013
-                                },
-                                {
-                                    "count": 6,
-                                    "year": 2014
-                                }
-                            ],
-                            "title": "JASPAR 2016: a major expansion and update of the open-access database of transcription factor binding profiles.",
-                            "year": 2015
-                        }
-                    ]
-                },
-                {
-                    "entries": [
-                        {
-                            "cit_count": 729,
-                            "citations": [
-                                {
-                                    "count": 1,
-                                    "year": -1
-                                },
-                                {
-                                    "count": 20,
-                                    "year": 2026
-                                },
-                                {
-                                    "count": 40,
+                                    "count": 41,
                                     "year": 2025
                                 },
                                 {
@@ -1883,11 +1883,11 @@
                                     "year": 2022
                                 },
                                 {
-                                    "count": 116,
+                                    "count": 117,
                                     "year": 2021
                                 },
                                 {
-                                    "count": 145,
+                                    "count": 146,
                                     "year": 2019
                                 },
                                 {
@@ -1969,7 +1969,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 975,
+                            "cit_count": 978,
                             "citations": [
                                 {
                                     "count": 1,
@@ -2012,10 +2012,6 @@
                                     "year": 2019
                                 },
                                 {
-                                    "count": 40,
-                                    "year": 2026
-                                },
-                                {
                                     "count": 41,
                                     "year": 2014
                                 },
@@ -2026,6 +2022,10 @@
                                 {
                                     "count": 42,
                                     "year": 2020
+                                },
+                                {
+                                    "count": 42,
+                                    "year": 2026
                                 },
                                 {
                                     "count": 43,
@@ -2044,7 +2044,7 @@
                                     "year": 2018
                                 },
                                 {
-                                    "count": 47,
+                                    "count": 48,
                                     "year": 2025
                                 },
                                 {
@@ -2114,26 +2114,26 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1229,
+                            "cit_count": 1246,
                             "citations": [
                                 {
                                     "count": 130,
                                     "year": 2022
                                 },
                                 {
-                                    "count": 176,
+                                    "count": 189,
                                     "year": 2026
                                 },
                                 {
-                                    "count": 258,
+                                    "count": 259,
                                     "year": 2025
                                 },
                                 {
-                                    "count": 309,
+                                    "count": 311,
                                     "year": 2023
                                 },
                                 {
-                                    "count": 356,
+                                    "count": 357,
                                     "year": 2024
                                 }
                             ],
@@ -2227,34 +2227,34 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1304,
+                            "cit_count": 1322,
                             "citations": [
                                 {
                                     "count": 89,
                                     "year": 2020
                                 },
                                 {
-                                    "count": 127,
+                                    "count": 137,
                                     "year": 2026
                                 },
                                 {
-                                    "count": 150,
+                                    "count": 153,
                                     "year": 2025
                                 },
                                 {
-                                    "count": 175,
+                                    "count": 174,
                                     "year": 2024
                                 },
                                 {
-                                    "count": 190,
+                                    "count": 193,
                                     "year": 2023
                                 },
                                 {
-                                    "count": 276,
+                                    "count": 277,
                                     "year": 2021
                                 },
                                 {
-                                    "count": 297,
+                                    "count": 299,
                                     "year": 2022
                                 }
                             ],
@@ -2806,18 +2806,131 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 615,
+                            "cit_count": 617,
+                            "citations": [
+                                {
+                                    "count": 1,
+                                    "year": -1
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2015
+                                },
+                                {
+                                    "count": 7,
+                                    "year": 2026
+                                },
+                                {
+                                    "count": 12,
+                                    "year": 2024
+                                },
+                                {
+                                    "count": 12,
+                                    "year": 2025
+                                },
+                                {
+                                    "count": 33,
+                                    "year": 2023
+                                },
+                                {
+                                    "count": 35,
+                                    "year": 2022
+                                },
+                                {
+                                    "count": 48,
+                                    "year": 2016
+                                },
+                                {
+                                    "count": 57,
+                                    "year": 2021
+                                },
+                                {
+                                    "count": 62,
+                                    "year": 2020
+                                },
+                                {
+                                    "count": 75,
+                                    "year": 2019
+                                },
+                                {
+                                    "count": 124,
+                                    "year": 2017
+                                },
+                                {
+                                    "count": 150,
+                                    "year": 2018
+                                }
+                            ],
+                            "doi": "10.1093/nar/gkv1176",
+                            "pmcid": "PMC4702842",
+                            "pmid": "26531826",
+                            "ref_count": 28,
+                            "refs": [
+                                {
+                                    "count": 1,
+                                    "year": 2002
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2006
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2011
+                                },
+                                {
+                                    "count": 2,
+                                    "year": 2001
+                                },
+                                {
+                                    "count": 2,
+                                    "year": 2007
+                                },
+                                {
+                                    "count": 2,
+                                    "year": 2010
+                                },
+                                {
+                                    "count": 2,
+                                    "year": 2012
+                                },
+                                {
+                                    "count": 3,
+                                    "year": 2004
+                                },
+                                {
+                                    "count": 3,
+                                    "year": 2009
+                                },
+                                {
+                                    "count": 5,
+                                    "year": 2013
+                                },
+                                {
+                                    "count": 6,
+                                    "year": 2014
+                                }
+                            ],
+                            "title": "JASPAR 2016: a major expansion and update of the open-access database of transcription factor binding profiles.",
+                            "year": 2015
+                        }
+                    ]
+                },
+                {
+                    "entries": [
+                        {
+                            "cit_count": 617,
                             "citations": [
                                 {
                                     "count": 2,
                                     "year": 2013
                                 },
                                 {
-                                    "count": 8,
+                                    "count": 9,
                                     "year": 2024
                                 },
                                 {
-                                    "count": 9,
+                                    "count": 10,
                                     "year": 2026
                                 },
                                 {
@@ -2935,131 +3048,18 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 617,
+                            "cit_count": 734,
                             "citations": [
                                 {
                                     "count": 1,
                                     "year": -1
                                 },
                                 {
-                                    "count": 1,
-                                    "year": 2015
-                                },
-                                {
-                                    "count": 7,
+                                    "count": 22,
                                     "year": 2026
                                 },
                                 {
-                                    "count": 12,
-                                    "year": 2024
-                                },
-                                {
-                                    "count": 12,
-                                    "year": 2025
-                                },
-                                {
-                                    "count": 33,
-                                    "year": 2023
-                                },
-                                {
-                                    "count": 35,
-                                    "year": 2022
-                                },
-                                {
-                                    "count": 48,
-                                    "year": 2016
-                                },
-                                {
-                                    "count": 57,
-                                    "year": 2021
-                                },
-                                {
-                                    "count": 62,
-                                    "year": 2020
-                                },
-                                {
-                                    "count": 75,
-                                    "year": 2019
-                                },
-                                {
-                                    "count": 124,
-                                    "year": 2017
-                                },
-                                {
-                                    "count": 150,
-                                    "year": 2018
-                                }
-                            ],
-                            "doi": "10.1093/nar/gkv1176",
-                            "pmcid": "PMC4702842",
-                            "pmid": "26531826",
-                            "ref_count": 28,
-                            "refs": [
-                                {
-                                    "count": 1,
-                                    "year": 2002
-                                },
-                                {
-                                    "count": 1,
-                                    "year": 2006
-                                },
-                                {
-                                    "count": 1,
-                                    "year": 2011
-                                },
-                                {
-                                    "count": 2,
-                                    "year": 2001
-                                },
-                                {
-                                    "count": 2,
-                                    "year": 2007
-                                },
-                                {
-                                    "count": 2,
-                                    "year": 2010
-                                },
-                                {
-                                    "count": 2,
-                                    "year": 2012
-                                },
-                                {
-                                    "count": 3,
-                                    "year": 2004
-                                },
-                                {
-                                    "count": 3,
-                                    "year": 2009
-                                },
-                                {
-                                    "count": 5,
-                                    "year": 2013
-                                },
-                                {
-                                    "count": 6,
-                                    "year": 2014
-                                }
-                            ],
-                            "title": "JASPAR 2016: a major expansion and update of the open-access database of transcription factor binding profiles.",
-                            "year": 2015
-                        }
-                    ]
-                },
-                {
-                    "entries": [
-                        {
-                            "cit_count": 729,
-                            "citations": [
-                                {
-                                    "count": 1,
-                                    "year": -1
-                                },
-                                {
-                                    "count": 20,
-                                    "year": 2026
-                                },
-                                {
-                                    "count": 40,
+                                    "count": 41,
                                     "year": 2025
                                 },
                                 {
@@ -3079,11 +3079,11 @@
                                     "year": 2022
                                 },
                                 {
-                                    "count": 116,
+                                    "count": 117,
                                     "year": 2021
                                 },
                                 {
-                                    "count": 145,
+                                    "count": 146,
                                     "year": 2019
                                 },
                                 {
@@ -3165,7 +3165,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 975,
+                            "cit_count": 978,
                             "citations": [
                                 {
                                     "count": 1,
@@ -3208,10 +3208,6 @@
                                     "year": 2019
                                 },
                                 {
-                                    "count": 40,
-                                    "year": 2026
-                                },
-                                {
                                     "count": 41,
                                     "year": 2014
                                 },
@@ -3222,6 +3218,10 @@
                                 {
                                     "count": 42,
                                     "year": 2020
+                                },
+                                {
+                                    "count": 42,
+                                    "year": 2026
                                 },
                                 {
                                     "count": 43,
@@ -3240,7 +3240,7 @@
                                     "year": 2018
                                 },
                                 {
-                                    "count": 47,
+                                    "count": 48,
                                     "year": 2025
                                 },
                                 {
@@ -3310,26 +3310,26 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1229,
+                            "cit_count": 1246,
                             "citations": [
                                 {
                                     "count": 130,
                                     "year": 2022
                                 },
                                 {
-                                    "count": 176,
+                                    "count": 189,
                                     "year": 2026
                                 },
                                 {
-                                    "count": 258,
+                                    "count": 259,
                                     "year": 2025
                                 },
                                 {
-                                    "count": 309,
+                                    "count": 311,
                                     "year": 2023
                                 },
                                 {
-                                    "count": 356,
+                                    "count": 357,
                                     "year": 2024
                                 }
                             ],
@@ -3423,34 +3423,34 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1304,
+                            "cit_count": 1322,
                             "citations": [
                                 {
                                     "count": 89,
                                     "year": 2020
                                 },
                                 {
-                                    "count": 127,
+                                    "count": 137,
                                     "year": 2026
                                 },
                                 {
-                                    "count": 150,
+                                    "count": 153,
                                     "year": 2025
                                 },
                                 {
-                                    "count": 175,
+                                    "count": 174,
                                     "year": 2024
                                 },
                                 {
-                                    "count": 190,
+                                    "count": 193,
                                     "year": 2023
                                 },
                                 {
-                                    "count": 276,
+                                    "count": 277,
                                     "year": 2021
                                 },
                                 {
-                                    "count": 297,
+                                    "count": 299,
                                     "year": 2022
                                 }
                             ],

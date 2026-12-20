@@ -65,6 +65,13 @@
             ]
         },
         {
+            "name": "Nicholas Eagles",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Contributor"
+            ]
+        },
+        {
             "name": "Shannon E. Ellis",
             "typeEntity": "Person",
             "typeRole": [
@@ -85,6 +92,10 @@
         {
             "type": "Source code",
             "url": "https://github.com/leekgroup/recount"
+        },
+        {
+            "type": "Source code",
+            "url": "https://leekgroup.github.io/recount/"
         }
     ],
     "editPermission": {
@@ -104,7 +115,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T16:02:36.776676Z",
+    "lastUpdate": "2026-11-29T04:01:54.223833Z",
     "license": "Artistic-2.0",
     "link": [
         {
@@ -169,6 +180,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.38.0"
+        "1.40.4"
     ]
 }

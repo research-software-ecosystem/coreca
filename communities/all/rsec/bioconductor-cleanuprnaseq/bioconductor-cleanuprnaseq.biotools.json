@@ -55,7 +55,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/CleanUpRNAseq_1.6.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/CleanUpRNAseq_1.8.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -65,7 +65,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:17:02.210120Z",
+    "lastUpdate": "2026-11-29T01:43:29.094362Z",
     "license": "GPL-3.0",
     "name": "CleanUpRNAseq",
     "operatingSystem": [
@@ -84,6 +84,6 @@
         "Library"
     ],
     "version": [
-        "1.6.0"
+        "1.8.0"
     ]
 }

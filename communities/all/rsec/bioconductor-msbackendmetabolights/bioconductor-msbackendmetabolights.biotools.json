@@ -7,6 +7,16 @@
     ],
     "credit": [
         {
+            "name": "fnd: MetaRbolomics4Galaxy project"
+        },
+        {
+            "name": "Gabriele Tomè",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer"
+            ]
+        },
+        {
             "name": "Johannes Rainer",
             "typeEntity": "Person",
             "typeRole": [
@@ -44,7 +54,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:46:50.230189Z",
+    "lastUpdate": "2026-11-29T02:09:40.426403Z",
     "license": "Artistic-2.0",
     "name": "MsBackendMetaboLights",
     "operatingSystem": [
@@ -63,6 +73,6 @@
         "Library"
     ],
     "version": [
-        "1.6.1"
+        "1.7.7"
     ]
 }

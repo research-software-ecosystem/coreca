@@ -22,6 +22,13 @@
             ]
         },
         {
+            "name": "Farhan Ameen",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Contributor"
+            ]
+        },
+        {
             "name": "Nicholas Robertson",
             "typeEntity": "Person",
             "typeRole": [
@@ -36,7 +43,7 @@
             ]
         },
         {
-            "name": "Shreya shreya.rajeshrao@sydney.edu.au Rao",
+            "name": "Shreya Rao",
             "typeEntity": "Person",
             "typeRole": [
                 "Contributor"
@@ -69,7 +76,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:23:05.592434Z",
+    "lastUpdate": "2026-11-29T02:00:58.665211Z",
     "license": "GPL-2.0",
     "name": "lisaClust",
     "operatingSystem": [
@@ -80,7 +87,7 @@
     "owner": "gh2biotools",
     "publication": [
         {
-            "doi": "10.18129/B9.bioc.lisaClust"
+            "doi": "10.1002/cyto.a.24729"
         }
     ],
     "toolType": [
@@ -88,6 +95,6 @@
         "Library"
     ],
     "version": [
-        "1.20.0"
+        "1.22.0"
     ]
 }

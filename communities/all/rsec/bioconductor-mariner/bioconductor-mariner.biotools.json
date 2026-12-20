@@ -48,7 +48,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:54:23.817979Z",
+    "lastUpdate": "2026-11-29T02:02:20.551780Z",
     "license": "MIT",
     "name": "mariner",
     "operatingSystem": [
@@ -67,6 +67,6 @@
         "Library"
     ],
     "version": [
-        "1.12.0"
+        "1.13.1"
     ]
 }

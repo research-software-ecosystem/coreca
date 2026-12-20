@@ -66,8 +66,8 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:54:49.083150Z",
-    "license": "Artistic-2.0",
+    "lastUpdate": "2026-11-29T02:14:40.863381Z",
+    "license": "GPL-3.0",
     "name": "Pedixplorer",
     "operatingSystem": [
         "Linux",
@@ -85,6 +85,6 @@
         "Library"
     ],
     "version": [
-        "1.8.0"
+        "1.10.0"
     ]
 }

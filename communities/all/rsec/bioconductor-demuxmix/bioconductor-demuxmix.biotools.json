@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:40:59.820496Z",
+    "lastUpdate": "2026-11-29T01:48:38.944395Z",
     "license": "Artistic-2.0",
     "name": "demuxmix",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.14.0"
+        "1.16.0"
     ]
 }

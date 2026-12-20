@@ -28,7 +28,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/EDIRquery_1.12.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/EDIRquery_1.14.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -54,7 +54,7 @@
         "R",
         "Shell"
     ],
-    "lastUpdate": "2026-09-01T06:43:07.935547Z",
+    "lastUpdate": "2026-11-29T03:11:49.500572Z",
     "license": "GPL-3.0",
     "link": [
         {
@@ -101,6 +101,6 @@
         }
     ],
     "version": [
-        "1.12.0"
+        "1.14.0"
     ]
 }

@@ -45,7 +45,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:43:03.062902Z",
+    "lastUpdate": "2026-11-29T01:55:34.021231Z",
     "license": "GPL-3.0-or-later",
     "name": "ggtreeExtra",
     "operatingSystem": [
@@ -64,6 +64,6 @@
         "Library"
     ],
     "version": [
-        "1.22.1"
+        "1.24.0"
     ]
 }

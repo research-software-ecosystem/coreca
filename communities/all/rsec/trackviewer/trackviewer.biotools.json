@@ -34,7 +34,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/trackViewer_1.48.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/trackViewer_1.50.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -65,7 +65,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T16:04:49.533911Z",
+    "lastUpdate": "2026-11-29T04:22:50.467427Z",
     "license": "GPL-2.0-or-later",
     "name": "trackViewer",
     "operatingSystem": [
@@ -99,6 +99,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.48.0"
+        "1.50.0"
     ]
 }

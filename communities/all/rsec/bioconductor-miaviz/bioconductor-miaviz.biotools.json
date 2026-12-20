@@ -119,6 +119,10 @@
         {
             "type": "Source code",
             "url": "https://github.com/microbiome/miaViz"
+        },
+        {
+            "type": "Source code",
+            "url": "https://microbiome.github.io/miaViz/"
         }
     ],
     "editPermission": {
@@ -128,7 +132,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:46:19.333855Z",
+    "lastUpdate": "2026-11-29T02:06:32.807113Z",
     "license": "Artistic-2.0",
     "name": "miaViz",
     "operatingSystem": [
@@ -147,6 +151,6 @@
         "Library"
     ],
     "version": [
-        "1.20.0"
+        "1.22.0"
     ]
 }

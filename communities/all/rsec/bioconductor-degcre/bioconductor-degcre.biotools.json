@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:40:52.342130Z",
+    "lastUpdate": "2026-11-29T01:48:06.638626Z",
     "license": "MIT",
     "name": "DegCre",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.8.0"
+        "1.10.0"
     ]
 }

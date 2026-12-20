@@ -93,7 +93,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:48:30.575838Z",
+    "lastUpdate": "2026-11-29T02:15:06.472031Z",
     "license": "CC0-1.0",
     "name": "PICB",
     "operatingSystem": [
@@ -112,6 +112,6 @@
         "Library"
     ],
     "version": [
-        "1.4.0"
+        "1.6.0"
     ]
 }

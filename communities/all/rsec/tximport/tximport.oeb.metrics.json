@@ -24,7 +24,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 3170,
+                            "cit_count": 3225,
                             "citations": [
                                 {
                                     "count": 1,
@@ -43,40 +43,40 @@
                                     "year": 2017
                                 },
                                 {
-                                    "count": 93,
+                                    "count": 92,
                                     "year": 2018
                                 },
                                 {
-                                    "count": 199,
+                                    "count": 202,
                                     "year": 2019
                                 },
                                 {
-                                    "count": 242,
+                                    "count": 243,
                                     "year": 2020
                                 },
                                 {
-                                    "count": 379,
-                                    "year": 2023
-                                },
-                                {
-                                    "count": 380,
+                                    "count": 381,
                                     "year": 2021
                                 },
                                 {
-                                    "count": 382,
+                                    "count": 381,
+                                    "year": 2023
+                                },
+                                {
+                                    "count": 385,
                                     "year": 2022
                                 },
                                 {
-                                    "count": 449,
+                                    "count": 451,
                                     "year": 2024
                                 },
                                 {
-                                    "count": 491,
-                                    "year": 2026
+                                    "count": 509,
+                                    "year": 2025
                                 },
                                 {
-                                    "count": 503,
-                                    "year": 2025
+                                    "count": 529,
+                                    "year": 2026
                                 }
                             ],
                             "doi": "10.12688/f1000research.7563.2",
@@ -175,7 +175,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 3170,
+                            "cit_count": 3225,
                             "citations": [
                                 {
                                     "count": 1,
@@ -194,40 +194,40 @@
                                     "year": 2017
                                 },
                                 {
-                                    "count": 93,
+                                    "count": 92,
                                     "year": 2018
                                 },
                                 {
-                                    "count": 199,
+                                    "count": 202,
                                     "year": 2019
                                 },
                                 {
-                                    "count": 242,
+                                    "count": 243,
                                     "year": 2020
                                 },
                                 {
-                                    "count": 379,
-                                    "year": 2023
-                                },
-                                {
-                                    "count": 380,
+                                    "count": 381,
                                     "year": 2021
                                 },
                                 {
-                                    "count": 382,
+                                    "count": 381,
+                                    "year": 2023
+                                },
+                                {
+                                    "count": 385,
                                     "year": 2022
                                 },
                                 {
-                                    "count": 449,
+                                    "count": 451,
                                     "year": 2024
                                 },
                                 {
-                                    "count": 491,
-                                    "year": 2026
+                                    "count": 509,
+                                    "year": 2025
                                 },
                                 {
-                                    "count": 503,
-                                    "year": 2025
+                                    "count": 529,
+                                    "year": 2026
                                 }
                             ],
                             "doi": "10.12688/f1000research.7563.2",
@@ -891,6 +891,56 @@
     },
     {
         "@id": "https://openebench.bsc.es/monitor/metrics/biotools:tximport:1.40.0/lib/bioconductor.org",
+        "@license": "https://creativecommons.org/licenses/by/4.0/",
+        "@nmsp": "biotools",
+        "@type": "metrics",
+        "project": {
+            "publications": [
+                {
+                    "entries": [
+                        {
+                            "cit_count": 0,
+                            "citations": [],
+                            "doi": "10.12688/f1000research.7563.1",
+                            "pmcid": null,
+                            "pmid": null,
+                            "ref_count": 0,
+                            "refs": [],
+                            "title": null,
+                            "year": null
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "@id": "https://openebench.bsc.es/monitor/metrics/biotools:tximport:1.42.0/cmd/bioconductor.org",
+        "@license": "https://creativecommons.org/licenses/by/4.0/",
+        "@nmsp": "biotools",
+        "@type": "metrics",
+        "project": {
+            "publications": [
+                {
+                    "entries": [
+                        {
+                            "cit_count": 0,
+                            "citations": [],
+                            "doi": "10.12688/f1000research.7563.1",
+                            "pmcid": null,
+                            "pmid": null,
+                            "ref_count": 0,
+                            "refs": [],
+                            "title": null,
+                            "year": null
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "@id": "https://openebench.bsc.es/monitor/metrics/biotools:tximport:1.42.0/lib/bioconductor.org",
         "@license": "https://creativecommons.org/licenses/by/4.0/",
         "@nmsp": "biotools",
         "@type": "metrics",

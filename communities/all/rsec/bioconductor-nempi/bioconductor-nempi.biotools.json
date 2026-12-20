@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:25:37.195194Z",
+    "lastUpdate": "2026-11-29T02:12:16.525313Z",
     "license": "GPL-3.0",
     "name": "nempi",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.20.0"
+        "1.22.0"
     ]
 }

@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/EnMCB_1.24.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/EnMCB_1.26.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -32,7 +32,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:19:15.372316Z",
+    "lastUpdate": "2026-11-29T01:50:16.334688Z",
     "license": "GPL-2.0",
     "name": "EnMCB",
     "operatingSystem": [
@@ -51,6 +51,6 @@
         "Library"
     ],
     "version": [
-        "1.24.0"
+        "1.26.0"
     ]
 }

@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:55:15.516471Z",
+    "lastUpdate": "2026-11-29T02:32:18.189286Z",
     "license": "GPL-3.0-or-later",
     "name": "SanityR",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.2.0"
+        "1.4.0"
     ]
 }

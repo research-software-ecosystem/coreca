@@ -80,7 +80,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:09:41.165851Z",
+    "lastUpdate": "2026-11-29T04:14:43.807121Z",
     "license": "GPL-3.0",
     "name": "SpatialExperiment",
     "owner": "zsmag19",
@@ -112,6 +112,6 @@
         }
     ],
     "version": [
-        "1.22.0"
+        "1.24.0"
     ]
 }

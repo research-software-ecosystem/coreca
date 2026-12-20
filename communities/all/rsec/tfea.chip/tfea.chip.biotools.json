@@ -61,7 +61,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-16T11:31:31.270887Z",
+    "lastUpdate": "2026-11-29T04:20:23.914758Z",
     "license": "Artistic-2.0",
     "link": [
         {
@@ -86,7 +86,7 @@
     "owner": "shadi.m",
     "publication": [
         {
-            "doi": "10.1101/2025.07.28.667192"
+            "doi": "10.1093/bib/bbaf715"
         }
     ],
     "toolType": [
@@ -120,6 +120,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.32.0"
+        "1.34.0"
     ]
 }

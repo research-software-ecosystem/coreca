@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-16T11:27:19.762498Z",
+    "lastUpdate": "2026-11-29T02:34:24.982719Z",
     "license": "MIT",
     "name": "scLANE",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.2.0"
+        "1.3.0"
     ]
 }

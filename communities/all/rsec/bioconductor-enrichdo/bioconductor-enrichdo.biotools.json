@@ -41,7 +41,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/EnrichDO_1.6.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/EnrichDO_1.8.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:19:17.134963Z",
+    "lastUpdate": "2026-11-29T01:50:17.658042Z",
     "license": "MIT",
     "name": "EnrichDO",
     "operatingSystem": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.6.0"
+        "1.8.0"
     ]
 }

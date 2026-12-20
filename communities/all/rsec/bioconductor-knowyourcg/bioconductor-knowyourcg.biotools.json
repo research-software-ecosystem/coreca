@@ -52,7 +52,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-16T11:26:02.868584Z",
+    "lastUpdate": "2026-11-29T01:59:44.959997Z",
     "license": "AGPL-3.0",
     "name": "knowYourCG",
     "operatingSystem": [
@@ -71,6 +71,6 @@
         "Library"
     ],
     "version": [
-        "1.8.5"
+        "1.10.0"
     ]
 }

@@ -142,7 +142,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:47:28.554173Z",
+    "lastUpdate": "2026-11-29T02:12:02.159127Z",
     "license": "MIT",
     "name": "MutSeqR",
     "operatingSystem": [
@@ -161,6 +161,6 @@
         "Library"
     ],
     "version": [
-        "1.0.0"
+        "1.2.0"
     ]
 }

@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:52:24.776173Z",
+    "lastUpdate": "2026-12-20T01:16:51.474795Z",
     "license": "MIT",
     "name": "SMAD",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.28.0"
+        "1.30.1"
     ]
 }

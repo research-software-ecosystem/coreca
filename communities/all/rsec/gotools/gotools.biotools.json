@@ -26,7 +26,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/goTools_1.86.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/goTools_1.88.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -36,7 +36,7 @@
         {
             "operation": [
                 {
-                    "term": "Gene expression comparison",
+                    "term": "Expression profile comparison",
                     "uri": "http://edamontology.org/operation_0315"
                 },
                 {
@@ -50,7 +50,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:48:15.017031Z",
+    "lastUpdate": "2026-11-29T03:26:36.697654Z",
     "license": "GPL-2.0",
     "name": "goTools",
     "operatingSystem": [
@@ -88,6 +88,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.86.0"
+        "1.88.0"
     ]
 }

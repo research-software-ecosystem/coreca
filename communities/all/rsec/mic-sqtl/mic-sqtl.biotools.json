@@ -80,7 +80,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:56:05.633180Z",
+    "lastUpdate": "2026-11-29T03:43:30.086418Z",
     "license": "GPL-3.0",
     "name": "MIC-SQTL",
     "operatingSystem": [
@@ -120,6 +120,6 @@
         }
     ],
     "version": [
-        "1.10.0"
+        "1.12.0"
     ]
 }

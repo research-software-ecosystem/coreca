@@ -62,7 +62,7 @@
         "type": "public"
     },
     "homepage": "https://bioconductor.org/packages/epimutacions",
-    "lastUpdate": "2026-09-29T12:42:45.365134Z",
+    "lastUpdate": "2026-11-29T03:12:33.003590Z",
     "license": "MIT",
     "link": [
         {
@@ -86,6 +86,6 @@
         }
     ],
     "version": [
-        "1.16.2"
+        "1.18.0"
     ]
 }

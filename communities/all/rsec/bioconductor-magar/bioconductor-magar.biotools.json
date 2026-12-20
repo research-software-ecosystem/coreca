@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:23:15.897986Z",
+    "lastUpdate": "2026-11-29T02:01:50.551192Z",
     "license": "GPL-3.0",
     "name": "MAGAR",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.20.0"
+        "1.22.0"
     ]
 }

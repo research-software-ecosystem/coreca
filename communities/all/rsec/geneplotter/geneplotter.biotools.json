@@ -40,7 +40,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/geneplotter_1.90.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/geneplotter_1.92.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -60,7 +60,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:46:27.690044Z",
+    "lastUpdate": "2026-11-29T03:21:36.453288Z",
     "license": "Artistic-2.0",
     "name": "geneplotter",
     "operatingSystem": [
@@ -86,6 +86,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.90.0"
+        "1.92.0"
     ]
 }

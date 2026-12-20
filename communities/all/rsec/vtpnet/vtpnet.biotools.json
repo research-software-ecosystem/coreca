@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/vtpnet_0.52.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/vtpnet_0.54.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -53,7 +53,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:13:12.696131Z",
+    "lastUpdate": "2026-11-29T04:26:43.656998Z",
     "license": "Artistic-2.0",
     "name": "vtpnet",
     "operatingSystem": [
@@ -87,6 +87,6 @@
     ],
     "validated": 1,
     "version": [
-        "0.52.0"
+        "0.54.0"
     ]
 }

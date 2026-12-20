@@ -48,7 +48,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/mbkmeans_1.28.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/mbkmeans_1.30.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -76,7 +76,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-16T11:29:23.376446Z",
+    "lastUpdate": "2026-11-29T03:40:42.013159Z",
     "license": "MIT",
     "name": "mbkmeans",
     "owner": "Niclaskn",
@@ -103,6 +103,6 @@
         }
     ],
     "version": [
-        "1.28.0"
+        "1.30.0"
     ]
 }

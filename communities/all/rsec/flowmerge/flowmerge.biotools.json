@@ -25,7 +25,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/flowMerge_2.60.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/flowMerge_2.62.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -45,7 +45,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:44:55.879235Z",
+    "lastUpdate": "2026-11-29T03:18:06.521102Z",
     "license": "Artistic-2.0",
     "name": "flowMerge",
     "operatingSystem": [
@@ -71,6 +71,6 @@
     ],
     "validated": 1,
     "version": [
-        "2.60.0"
+        "2.62.0"
     ]
 }

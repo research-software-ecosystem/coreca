@@ -73,7 +73,7 @@
             "note": "Biomarker discovery with protein microarrays PAA imports raw microarray data from files in gpr file format. Experiment description List of selected biomarker candidates (UniProtKB accessions) including all related information (such as their sequences p-values and fold changes). PAA provides several different plots for both data and results inspection.",
             "operation": [
                 {
-                    "term": "Differential protein expression analysis",
+                    "term": "Differential protein expression profiling",
                     "uri": "http://edamontology.org/operation_3741"
                 }
             ],
@@ -114,7 +114,7 @@
         "C++",
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:26:29.297870Z",
+    "lastUpdate": "2026-11-29T03:53:28.453759Z",
     "license": "BSD-3-Clause",
     "link": [
         {
@@ -173,6 +173,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.46.0"
+        "1.48.0"
     ]
 }

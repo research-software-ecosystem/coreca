@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:30:08.910325Z",
+    "lastUpdate": "2026-11-29T02:33:07.387561Z",
     "license": "GPL-3.0",
     "name": "scBubbletree",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.14.0"
+        "1.16.0"
     ]
 }

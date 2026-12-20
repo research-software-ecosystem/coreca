@@ -1,0 +1,68 @@
+{
+    "additionDate": "2026-11-29T04:29:51.074440Z",
+    "biotoolsCURIE": "biotools:bioconductor-ctdr",
+    "biotoolsID": "bioconductor-ctdr",
+    "collectionID": [
+        "BioConductor"
+    ],
+    "credit": [
+        {
+            "name": "Luigi Corsaro",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer",
+                "Maintainer"
+            ]
+        }
+    ],
+    "description": "Identifies chemicals significantly associated with a set of genes using data from the Comparative Toxicogenomics Database (CTD, <https://ctdbase.org>). Supports four enrichment methods through a unified interface: Over-Representation Analysis (ORA) via a hypergeometric test on stats::phyper(), Gene Set Enrichment Analysis (GSEA) via 'fgsea', the competitive gene-set test CAMERA via 'limma', and per-sample Gene Set Variation Analysis (GSVA) via 'GSVA'. Users download the CTD chemical-gene interactions file once, import it with import_CTD(), and then run enrichment_CTD() on either a gene list (ORA, GSEA) or an expression matrix (CAMERA, GSVA). This package does not bundle or redistribute CTD data: its example interaction file is synthetic, and the tables of the replication vignette hold counts and p-values only. Users must download the required data files directly from <https://ctdbase.org> and comply with the CTD data licensing terms (see <https://ctdbase.org/about/legal.jsp>).",
+    "documentation": [
+        {
+            "type": [
+                "User manual"
+            ],
+            "url": "https://bioconductor.org/packages/ctdR"
+        }
+    ],
+    "download": [
+        {
+            "type": "Source code",
+            "url": "https://github.com/drake69/ctdR"
+        },
+        {
+            "type": "Source code",
+            "url": "https://luigicorsaro.com/ctdR/"
+        }
+    ],
+    "editPermission": {
+        "type": "private"
+    },
+    "homepage": "https://bioconductor.org/packages/ctdR",
+    "language": [
+        "R"
+    ],
+    "lastUpdate": "2026-12-06T01:31:52.199716Z",
+    "license": "Apache-2.0",
+    "name": "ctdR",
+    "operatingSystem": [
+        "Linux",
+        "Mac",
+        "Windows"
+    ],
+    "owner": "gh2biotools",
+    "publication": [
+        {
+            "doi": "10.1093/nar/gkac833"
+        },
+        {
+            "doi": "10.5281/zenodo.19344200"
+        }
+    ],
+    "toolType": [
+        "Command-line tool",
+        "Library"
+    ],
+    "version": [
+        "1.0.0"
+    ]
+}

@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:23:40.027089Z",
+    "lastUpdate": "2026-11-29T02:04:17.126318Z",
     "license": "GPL-3.0",
     "name": "MetaboAnnotatoR",
     "operatingSystem": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.0.0"
+        "1.2.0"
     ]
 }

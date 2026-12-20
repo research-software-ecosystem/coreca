@@ -43,7 +43,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/spARI_1.2.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/spARI_1.4.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -53,7 +53,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:31:47.156986Z",
+    "lastUpdate": "2026-11-29T02:40:07.827206Z",
     "license": "GPL-2.0-or-later",
     "name": "spARI",
     "operatingSystem": [
@@ -72,6 +72,6 @@
         "Library"
     ],
     "version": [
-        "1.2.0"
+        "1.4.0"
     ]
 }

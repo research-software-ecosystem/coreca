@@ -58,7 +58,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:31:02.818439Z",
+    "lastUpdate": "2026-11-29T02:36:57.543364Z",
     "license": "GPL-3.0",
     "name": "SEraster",
     "operatingSystem": [
@@ -77,6 +77,6 @@
         "Library"
     ],
     "version": [
-        "1.4.0"
+        "1.6.0"
     ]
 }

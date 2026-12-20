@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/seq2pathway_1.44.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/seq2pathway_1.46.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -86,7 +86,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:08:06.633658Z",
+    "lastUpdate": "2026-11-29T04:10:36.717120Z",
     "license": "GPL-2.0",
     "name": "seq2pathway",
     "operatingSystem": [
@@ -120,6 +120,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.44.0"
+        "1.46.0"
     ]
 }

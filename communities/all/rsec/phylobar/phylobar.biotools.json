@@ -2,7 +2,60 @@
     "additionDate": "2026-02-22T16:36:14.943087Z",
     "biotoolsCURIE": "biotools:phylobar",
     "biotoolsID": "phylobar",
+    "collectionID": [
+        "BioConductor"
+    ],
+    "credit": [
+        {
+            "name": "Jiadong Mao",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer"
+            ]
+        },
+        {
+            "name": "Kris Sankaran",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Contributor",
+                "Developer",
+                "Maintainer"
+            ]
+        },
+        {
+            "name": "Megan Kuo",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer"
+            ]
+        },
+        {
+            "name": "Saritha Kodikara",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer"
+            ]
+        }
+    ],
     "description": "phylobar is an R package that facilitates interactive visualization of microbiome data by linking stacked barplots with taxonomic or phylogenetic hierarchies. It allows users to explore data at different resolutions and identify variations in taxonomic groups.",
+    "documentation": [
+        {
+            "type": [
+                "User manual"
+            ],
+            "url": "https://bioconductor.org/packages/phylobar"
+        }
+    ],
+    "download": [
+        {
+            "type": "Source code",
+            "url": "http://mkdiro-o.github.io/phylobar"
+        },
+        {
+            "type": "Source code",
+            "url": "https://github.com/mkdiro-O/phylobar"
+        }
+    ],
     "editPermission": {
         "type": "private"
     },
@@ -24,25 +77,17 @@
             ]
         }
     ],
-    "homepage": "https://mkdiro-O.github.io/phylobar",
+    "homepage": "https://bioconductor.org/packages/phylobar",
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-12T14:37:56.851886Z",
+    "lastUpdate": "2026-11-29T03:55:09.254463Z",
+    "license": "GPL-3.0-or-later",
     "name": "phylobar",
     "owner": "pub2tools2024",
     "publication": [
         {
-            "doi": "10.1093/bioinformatics/btag151",
-            "type": [
-                "Primary"
-            ]
-        },
-        {
-            "doi": "10.1101/2025.11.05.686662",
-            "type": [
-                "Preprint"
-            ]
+            "doi": "10.1101/2025.11.05.686662"
         }
     ],
     "topic": [
@@ -58,5 +103,8 @@
             "term": "Phylogenetics",
             "uri": "http://edamontology.org/topic_3293"
         }
+    ],
+    "version": [
+        "1.0.0"
     ]
 }

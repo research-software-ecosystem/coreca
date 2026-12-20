@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:39:10.068280Z",
+    "lastUpdate": "2026-11-29T01:42:30.008120Z",
     "license": "Apache-2.0",
     "name": "CellMentor",
     "operatingSystem": [
@@ -48,7 +48,7 @@
     "owner": "gh2biotools",
     "publication": [
         {
-            "doi": "10.18129/B9.bioc.CellMentor"
+            "doi": "10.1038/s41467-025-67088-7"
         }
     ],
     "toolType": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.0.1"
+        "1.2.0"
     ]
 }

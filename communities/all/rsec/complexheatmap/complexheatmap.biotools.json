@@ -86,7 +86,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:38:24.542206Z",
+    "lastUpdate": "2026-11-29T03:02:04.386089Z",
     "license": "MIT",
     "link": [
         {
@@ -123,6 +123,6 @@
     ],
     "validated": 1,
     "version": [
-        "2.28.0"
+        "2.30.0"
     ]
 }

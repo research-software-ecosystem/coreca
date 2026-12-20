@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:25:06.768731Z",
+    "lastUpdate": "2026-11-29T02:11:23.954565Z",
     "license": "GPL-3.0",
     "name": "multiGSEA",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.22.0"
+        "1.24.0"
     ]
 }

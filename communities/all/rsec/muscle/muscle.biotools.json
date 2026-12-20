@@ -142,7 +142,7 @@
         }
     ],
     "homepage": "https://bioconductor.org/packages/muscle",
-    "lastUpdate": "2026-09-06T01:58:00.383887Z",
+    "lastUpdate": "2026-11-29T03:47:54.804140Z",
     "license": "Unlicense",
     "link": [
         {
@@ -183,6 +183,6 @@
     ],
     "validated": 1,
     "version": [
-        "3.54.0"
+        "3.55.0"
     ]
 }

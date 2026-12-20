@@ -55,7 +55,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/marr_1.22.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/marr_1.24.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -65,7 +65,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:23:26.812730Z",
+    "lastUpdate": "2026-11-29T02:02:33.453964Z",
     "license": "GPL-3.0-or-later",
     "name": "marr",
     "operatingSystem": [
@@ -84,6 +84,6 @@
         "Library"
     ],
     "version": [
-        "1.22.0"
+        "1.24.0"
     ]
 }

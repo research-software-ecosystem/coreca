@@ -4,7 +4,7 @@ release: sid
 component: main
 version: 1.0.11
 source: prime-phylo
-homepage: http://prime.sbc.su.se
+homepage: https://web.archive.org/web/20220202153602/http://prime.sbc.su.se/
 license: unknown
 blend: debian-med
 description_md5: d1248884237c1baa3cb1e6264fb39885
@@ -18,6 +18,6 @@ bib:
   value: 10.1073/pnas.0806251106
 popcon:
 - insts: 129
-  olde: 82
-  recent: 32
-  vote: 15
+  olde: 87
+  recent: 30
+  vote: 12

@@ -41,7 +41,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MultiDataSet_1.40.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MultiDataSet_1.42.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -64,7 +64,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:58:04.651237Z",
+    "lastUpdate": "2026-11-29T03:47:33.431038Z",
     "link": [
         {
             "type": [
@@ -111,6 +111,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.40.0"
+        "1.42.0"
     ]
 }

@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-29T12:36:49.033403Z",
+    "lastUpdate": "2026-11-29T01:49:07.270951Z",
     "license": "Artistic-2.0",
     "name": "dmGsea",
     "operatingSystem": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.2.3"
+        "1.4.0"
     ]
 }

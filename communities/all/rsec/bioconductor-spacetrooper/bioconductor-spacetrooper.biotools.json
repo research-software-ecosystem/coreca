@@ -79,7 +79,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:52:36.486979Z",
+    "lastUpdate": "2026-11-29T02:39:52.075273Z",
     "license": "MIT",
     "name": "SpaceTrooper",
     "operatingSystem": [
@@ -90,7 +90,7 @@
     "owner": "gh2biotools",
     "publication": [
         {
-            "doi": "10.18129/B9.bioc.SpaceTrooper"
+            "doi": "10.64898/2025.12.24.696336"
         }
     ],
     "toolType": [
@@ -98,6 +98,6 @@
         "Library"
     ],
     "version": [
-        "1.2.0"
+        "1.4.0"
     ]
 }

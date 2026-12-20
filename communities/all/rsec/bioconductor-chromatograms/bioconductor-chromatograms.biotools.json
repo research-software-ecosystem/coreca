@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T16:05:35.059396Z",
+    "lastUpdate": "2026-12-13T01:45:11.857937Z",
     "license": "Artistic-2.0",
     "name": "Chromatograms",
     "operatingSystem": [
@@ -62,7 +62,7 @@
     "owner": "gh2biotools",
     "publication": [
         {
-            "doi": "10.18129/B9.bioc.Chromatograms"
+            "doi": "10.1021/acs.analchem.6c03926"
         }
     ],
     "toolType": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.2.0"
+        "1.4.1"
     ]
 }

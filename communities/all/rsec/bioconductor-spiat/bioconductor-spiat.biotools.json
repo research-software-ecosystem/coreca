@@ -79,7 +79,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-18T01:29:01.047398Z",
+    "lastUpdate": "2026-12-06T01:42:18.550766Z",
     "license": "Artistic-2.0",
     "name": "SPIAT",
     "operatingSystem": [
@@ -98,6 +98,6 @@
         "Library"
     ],
     "version": [
-        "1.14.0"
+        "1.16.0"
     ]
 }
