@@ -41,7 +41,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/PhosR_1.22.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/PhosR_1.24.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:26:57.942394Z",
+    "lastUpdate": "2026-11-29T02:15:01.946000Z",
     "license": "GPL-3.0",
     "name": "PhosR",
     "operatingSystem": [
@@ -73,6 +73,6 @@
         "Library"
     ],
     "version": [
-        "1.22.0"
+        "1.24.0"
     ]
 }

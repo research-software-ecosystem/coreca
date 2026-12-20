@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:21:29.238244Z",
+    "lastUpdate": "2026-11-29T01:56:18.037157Z",
     "license": "GPL-3.0",
     "name": "gscreend",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.26.0"
+        "1.28.0"
     ]
 }

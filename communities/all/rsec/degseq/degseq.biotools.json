@@ -25,7 +25,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/DEGseq_1.66.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/DEGseq_1.68.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -35,7 +35,7 @@
         {
             "operation": [
                 {
-                    "term": "Differential gene expression analysis",
+                    "term": "Differential gene expression profiling",
                     "uri": "http://edamontology.org/operation_3223"
                 },
                 {
@@ -49,7 +49,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:40:27.065737Z",
+    "lastUpdate": "2026-11-29T03:06:25.416991Z",
     "license": "LGPL-2.0",
     "name": "DEGseq",
     "operatingSystem": [
@@ -79,6 +79,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.66.0"
+        "1.68.0"
     ]
 }

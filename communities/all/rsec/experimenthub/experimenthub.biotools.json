@@ -95,7 +95,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:13:25.786500Z",
+    "lastUpdate": "2026-11-29T03:14:42.015004Z",
     "license": "Artistic-2.0",
     "name": "ExperimentHub",
     "operatingSystem": [
@@ -121,6 +121,6 @@
     ],
     "validated": 1,
     "version": [
-        "3.2.2"
+        "3.4.0"
     ]
 }

@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/AffyRNADegradation_1.58.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/AffyRNADegradation_1.60.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -42,7 +42,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:30:09.022628Z",
+    "lastUpdate": "2026-11-29T01:28:08.946264Z",
     "license": "GPL-2.0",
     "name": "AffyRNADegradation",
     "operatingSystem": [
@@ -76,6 +76,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.58.0"
+        "1.60.0"
     ]
 }

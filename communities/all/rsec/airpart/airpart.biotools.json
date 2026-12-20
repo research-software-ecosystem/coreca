@@ -70,7 +70,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:30:17.849302Z",
+    "lastUpdate": "2026-11-29T01:28:17.431590Z",
     "license": "GPL-2.0",
     "name": "airpart",
     "owner": "Kigaard",
@@ -105,6 +105,6 @@
         }
     ],
     "version": [
-        "1.20.0"
+        "1.22.0"
     ]
 }

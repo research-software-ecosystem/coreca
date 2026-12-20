@@ -187,7 +187,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 284,
+                            "cit_count": 290,
                             "citations": [
                                 {
                                     "count": 2,
@@ -198,7 +198,7 @@
                                     "year": 2022
                                 },
                                 {
-                                    "count": 27,
+                                    "count": 28,
                                     "year": 2023
                                 },
                                 {
@@ -206,11 +206,11 @@
                                     "year": 2024
                                 },
                                 {
-                                    "count": 86,
+                                    "count": 90,
                                     "year": 2026
                                 },
                                 {
-                                    "count": 111,
+                                    "count": 112,
                                     "year": 2025
                                 }
                             ],
@@ -237,7 +237,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 284,
+                            "cit_count": 290,
                             "citations": [
                                 {
                                     "count": 2,
@@ -248,7 +248,7 @@
                                     "year": 2022
                                 },
                                 {
-                                    "count": 27,
+                                    "count": 28,
                                     "year": 2023
                                 },
                                 {
@@ -256,11 +256,111 @@
                                     "year": 2024
                                 },
                                 {
-                                    "count": 86,
+                                    "count": 90,
                                     "year": 2026
                                 },
                                 {
-                                    "count": 111,
+                                    "count": 112,
+                                    "year": 2025
+                                }
+                            ],
+                            "doi": "10.1093/bioinformatics/btab806",
+                            "pmcid": "PMC8826183",
+                            "pmid": "34864868",
+                            "ref_count": 0,
+                            "refs": [],
+                            "title": "Make Interactive Complex Heatmaps in R.",
+                            "year": 2022
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "@id": "https://openebench.bsc.es/monitor/metrics/biotools:bioconductor-interactivecomplexheatmap:1.22.0/cmd/bioconductor.org",
+        "@license": "https://creativecommons.org/licenses/by/4.0/",
+        "@nmsp": "biotools",
+        "@type": "metrics",
+        "project": {
+            "publications": [
+                {
+                    "entries": [
+                        {
+                            "cit_count": 290,
+                            "citations": [
+                                {
+                                    "count": 2,
+                                    "year": 2021
+                                },
+                                {
+                                    "count": 11,
+                                    "year": 2022
+                                },
+                                {
+                                    "count": 28,
+                                    "year": 2023
+                                },
+                                {
+                                    "count": 47,
+                                    "year": 2024
+                                },
+                                {
+                                    "count": 90,
+                                    "year": 2026
+                                },
+                                {
+                                    "count": 112,
+                                    "year": 2025
+                                }
+                            ],
+                            "doi": "10.1093/bioinformatics/btab806",
+                            "pmcid": "PMC8826183",
+                            "pmid": "34864868",
+                            "ref_count": 0,
+                            "refs": [],
+                            "title": "Make Interactive Complex Heatmaps in R.",
+                            "year": 2022
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "@id": "https://openebench.bsc.es/monitor/metrics/biotools:bioconductor-interactivecomplexheatmap:1.22.0/lib/bioconductor.org",
+        "@license": "https://creativecommons.org/licenses/by/4.0/",
+        "@nmsp": "biotools",
+        "@type": "metrics",
+        "project": {
+            "publications": [
+                {
+                    "entries": [
+                        {
+                            "cit_count": 290,
+                            "citations": [
+                                {
+                                    "count": 2,
+                                    "year": 2021
+                                },
+                                {
+                                    "count": 11,
+                                    "year": 2022
+                                },
+                                {
+                                    "count": 28,
+                                    "year": 2023
+                                },
+                                {
+                                    "count": 47,
+                                    "year": 2024
+                                },
+                                {
+                                    "count": 90,
+                                    "year": 2026
+                                },
+                                {
+                                    "count": 112,
                                     "year": 2025
                                 }
                             ],

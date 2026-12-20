@@ -47,7 +47,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:27:05.623860Z",
+    "lastUpdate": "2026-11-29T02:15:48.043371Z",
     "license": "GPL-3.0",
     "name": "plaid",
     "operatingSystem": [
@@ -66,6 +66,6 @@
         "Library"
     ],
     "version": [
-        "1.0.1"
+        "1.2.0"
     ]
 }

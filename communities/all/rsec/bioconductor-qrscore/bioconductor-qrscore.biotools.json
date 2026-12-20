@@ -65,7 +65,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-16T11:26:45.960733Z",
+    "lastUpdate": "2026-11-29T02:25:26.910852Z",
     "license": "GPL-3.0-or-later",
     "name": "QRscore",
     "operatingSystem": [
@@ -84,6 +84,6 @@
         "Library"
     ],
     "version": [
-        "1.4.1"
+        "1.6.0"
     ]
 }

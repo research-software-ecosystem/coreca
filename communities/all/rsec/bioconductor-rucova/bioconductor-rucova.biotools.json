@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-16T11:27:03.797819Z",
+    "lastUpdate": "2026-11-29T02:31:52.088299Z",
     "license": "GPL-3.0",
     "name": "RUCova",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.4.0"
+        "1.6.0"
     ]
 }

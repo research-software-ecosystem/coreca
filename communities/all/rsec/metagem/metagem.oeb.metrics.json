@@ -50,7 +50,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 66,
+                            "cit_count": 69,
                             "citations": [
                                 {
                                     "count": 3,
@@ -65,16 +65,16 @@
                                     "year": 2025
                                 },
                                 {
-                                    "count": 14,
-                                    "year": 2023
-                                },
-                                {
                                     "count": 15,
-                                    "year": 2026
+                                    "year": 2023
                                 },
                                 {
                                     "count": 17,
                                     "year": 2024
+                                },
+                                {
+                                    "count": 17,
+                                    "year": 2026
                                 }
                             ],
                             "doi": "10.1093/nar/gkab815",
@@ -186,7 +186,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 66,
+                            "cit_count": 69,
                             "citations": [
                                 {
                                     "count": 3,
@@ -201,16 +201,16 @@
                                     "year": 2025
                                 },
                                 {
-                                    "count": 14,
-                                    "year": 2023
-                                },
-                                {
                                     "count": 15,
-                                    "year": 2026
+                                    "year": 2023
                                 },
                                 {
                                     "count": 17,
                                     "year": 2024
+                                },
+                                {
+                                    "count": 17,
+                                    "year": 2026
                                 }
                             ],
                             "doi": "10.1093/nar/gkab815",

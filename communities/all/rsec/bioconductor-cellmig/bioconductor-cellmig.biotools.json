@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:16:29.494612Z",
+    "lastUpdate": "2026-11-29T01:42:31.275292Z",
     "license": "GPL-3.0",
     "name": "cellmig",
     "operatingSystem": [
@@ -48,7 +48,7 @@
     "owner": "gh2biotools",
     "publication": [
         {
-            "doi": "10.18129/B9.bioc.cellmig"
+            "doi": "10.1371/journal.pcbi.1014472"
         }
     ],
     "toolType": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.2.0"
+        "1.4.0"
     ]
 }

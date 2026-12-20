@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:37:44.272186Z",
+    "lastUpdate": "2026-11-29T01:39:05.237718Z",
     "license": "MIT",
     "name": "awst",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.20.0"
+        "1.22.0"
     ]
 }

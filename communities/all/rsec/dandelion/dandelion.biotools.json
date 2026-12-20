@@ -72,7 +72,7 @@
     "language": [
         "Python"
     ],
-    "lastUpdate": "2026-08-30T02:09:41.506709Z",
+    "lastUpdate": "2026-11-29T03:05:24.226974Z",
     "license": "MIT",
     "name": "Dandelion",
     "operatingSystem": [
@@ -115,6 +115,6 @@
         }
     ],
     "version": [
-        "1.4.0"
+        "1.6.0"
     ]
 }

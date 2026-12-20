@@ -103,7 +103,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:00:20.905078Z",
+    "lastUpdate": "2026-11-29T01:27:28.361160Z",
     "license": "GPL-3.0-or-later",
     "link": [
         {
@@ -130,12 +130,12 @@
     ],
     "topic": [
         {
-            "term": "DNA structural variation",
+            "term": "Structural variation",
             "uri": "http://edamontology.org/topic_3175"
         }
     ],
     "validated": 1,
     "version": [
-        "2.52.0"
+        "2.54.0"
     ]
 }

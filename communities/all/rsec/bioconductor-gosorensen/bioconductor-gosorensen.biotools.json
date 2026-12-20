@@ -7,6 +7,14 @@
     ],
     "credit": [
         {
+            "name": "Alex Mantilla",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Contributor",
+                "Developer"
+            ]
+        },
+        {
             "name": "Alexandre Sanchez-Pla",
             "typeEntity": "Person",
             "typeRole": [
@@ -49,7 +57,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/goSorensen_1.14.0.tar.gz"
+            "url": "https://github.com/pablof1988/goSorensen"
         }
     ],
     "editPermission": {
@@ -59,7 +67,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-22T21:25:40.471461Z",
+    "lastUpdate": "2026-11-29T01:56:07.592468Z",
     "license": "GPL-3.0",
     "name": "goSorensen",
     "operatingSystem": [
@@ -78,6 +86,6 @@
         "Library"
     ],
     "version": [
-        "1.14.0"
+        "1.16.0"
     ]
 }

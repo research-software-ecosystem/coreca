@@ -41,7 +41,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ribor_1.24.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ribor_1.26.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:29:13.678707Z",
+    "lastUpdate": "2026-11-29T02:29:55.009667Z",
     "license": "GPL-3.0",
     "name": "ribor",
     "operatingSystem": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.24.0"
+        "1.26.0"
     ]
 }

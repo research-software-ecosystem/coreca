@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:31:17.407229Z",
+    "lastUpdate": "2026-11-29T02:38:15.490256Z",
     "license": "AGPL-3.0",
     "name": "signifinder",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.13.0"
+        "1.16.0"
     ]
 }

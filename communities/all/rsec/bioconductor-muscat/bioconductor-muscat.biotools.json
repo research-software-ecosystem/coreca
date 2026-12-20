@@ -87,7 +87,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:25:18.568776Z",
+    "lastUpdate": "2026-11-29T02:11:55.404528Z",
     "license": "GPL-3.0",
     "name": "muscat",
     "operatingSystem": [
@@ -112,6 +112,6 @@
         "Library"
     ],
     "version": [
-        "1.26.0"
+        "1.27.4"
     ]
 }

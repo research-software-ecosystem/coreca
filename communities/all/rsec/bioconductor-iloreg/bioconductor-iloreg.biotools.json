@@ -58,7 +58,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:22:11.894950Z",
+    "lastUpdate": "2026-11-29T01:57:49.110459Z",
     "license": "GPL-3.0",
     "name": "ILoReg",
     "operatingSystem": [
@@ -77,6 +77,6 @@
         "Library"
     ],
     "version": [
-        "1.22.0"
+        "1.24.0"
     ]
 }

@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:54:07.238438Z",
+    "lastUpdate": "2026-11-29T02:45:46.161361Z",
     "license": "MIT",
     "name": "tidyCoverage",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.8.0"
+        "1.10.0"
     ]
 }

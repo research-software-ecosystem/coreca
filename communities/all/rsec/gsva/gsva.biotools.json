@@ -31,6 +31,13 @@
             ]
         },
         {
+            "name": "Gabriele Sales",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Contributor"
+            ]
+        },
+        {
             "name": "Innovation and Universities",
             "typeEntity": "Funding agency",
             "typeRole": [
@@ -92,7 +99,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-16T11:28:57.501101Z",
+    "lastUpdate": "2026-12-13T02:00:38.670857Z",
     "license": "Artistic-2.0",
     "link": [
         {
@@ -129,6 +136,6 @@
     ],
     "validated": 1,
     "version": [
-        "2.6.15"
+        "3.0.10"
     ]
 }

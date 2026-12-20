@@ -79,7 +79,8 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:26:11.006384Z",
+    "lastUpdate": "2026-11-29T02:13:46.708025Z",
+    "license": "MIT",
     "name": "OUTRIDER",
     "operatingSystem": [
         "Linux",
@@ -97,6 +98,6 @@
         "Library"
     ],
     "version": [
-        "1.30.0"
+        "1.32.0"
     ]
 }

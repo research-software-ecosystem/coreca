@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/CoverageView_1.50.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/CoverageView_1.52.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -134,7 +134,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:38:51.092435Z",
+    "lastUpdate": "2026-11-29T03:03:13.170865Z",
     "license": "Artistic-2.0",
     "name": "CoverageView",
     "operatingSystem": [
@@ -172,6 +172,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.50.0"
+        "1.52.0"
     ]
 }

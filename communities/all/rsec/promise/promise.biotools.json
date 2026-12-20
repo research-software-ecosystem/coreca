@@ -25,7 +25,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/PROMISE_1.64.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/PROMISE_1.66.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -45,7 +45,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:02:39.527316Z",
+    "lastUpdate": "2026-11-29T03:57:34.138633Z",
     "license": "GPL-2.0-or-later",
     "name": "PROMISE",
     "operatingSystem": [
@@ -71,6 +71,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.64.0"
+        "1.66.0"
     ]
 }

@@ -16,7 +16,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 3482,
+                            "cit_count": 3540,
                             "citations": [
                                 {
                                     "count": 3,
@@ -39,27 +39,27 @@
                                     "year": 2020
                                 },
                                 {
-                                    "count": 422,
+                                    "count": 425,
                                     "year": 2021
                                 },
                                 {
-                                    "count": 443,
+                                    "count": 447,
                                     "year": 2022
                                 },
                                 {
-                                    "count": 465,
+                                    "count": 472,
                                     "year": 2023
                                 },
                                 {
-                                    "count": 505,
+                                    "count": 533,
                                     "year": 2026
                                 },
                                 {
-                                    "count": 593,
+                                    "count": 601,
                                     "year": 2025
                                 },
                                 {
-                                    "count": 600,
+                                    "count": 608,
                                     "year": 2024
                                 }
                             ],
@@ -165,10 +165,10 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 6180,
+                            "cit_count": 6308,
                             "citations": [
                                 {
-                                    "count": 1,
+                                    "count": 3,
                                     "year": 2027
                                 },
                                 {
@@ -180,28 +180,28 @@
                                     "year": 2020
                                 },
                                 {
-                                    "count": 261,
+                                    "count": 262,
                                     "year": 2021
                                 },
                                 {
-                                    "count": 725,
+                                    "count": 730,
                                     "year": 2022
                                 },
                                 {
-                                    "count": 1187,
+                                    "count": 1196,
                                     "year": 2023
                                 },
                                 {
-                                    "count": 1301,
+                                    "count": 1310,
                                     "year": 2024
                                 },
                                 {
-                                    "count": 1336,
-                                    "year": 2026
+                                    "count": 1376,
+                                    "year": 2025
                                 },
                                 {
-                                    "count": 1359,
-                                    "year": 2025
+                                    "count": 1421,
+                                    "year": 2026
                                 }
                             ],
                             "doi": "10.1002/pro.3943",

@@ -58,7 +58,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:14:54.173056Z",
+    "lastUpdate": "2026-12-13T01:43:56.708761Z",
     "license": "GPL-3.0",
     "name": "bambu",
     "operatingSystem": [
@@ -77,6 +77,6 @@
         "Library"
     ],
     "version": [
-        "3.14.0"
+        "3.16.1"
     ]
 }

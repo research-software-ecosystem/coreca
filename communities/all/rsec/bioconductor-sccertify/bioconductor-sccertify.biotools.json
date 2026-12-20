@@ -1,0 +1,61 @@
+{
+    "additionDate": "2026-11-29T04:37:45.660707Z",
+    "biotoolsCURIE": "biotools:bioconductor-sccertify",
+    "biotoolsID": "bioconductor-sccertify",
+    "collectionID": [
+        "BioConductor"
+    ],
+    "credit": [
+        {
+            "name": "Jaya Surya Doddetipalli",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer",
+                "Maintainer"
+            ]
+        }
+    ],
+    "description": "scCertify provides an explainable framework for assessing the confidence of cell-type annotations in single-cell RNA sequencing data. Confidence scores are computed using marker enrichment, neighborhood agreement, entropy-based uncertainty estimation, and ontology-aware label matching to support transparent interpretation of annotation quality.",
+    "documentation": [
+        {
+            "type": [
+                "User manual"
+            ],
+            "url": "https://bioconductor.org/packages/scCertify"
+        }
+    ],
+    "download": [
+        {
+            "type": "Source code",
+            "url": "https://github.com/Jaya-Surya-dev/scCertify"
+        }
+    ],
+    "editPermission": {
+        "type": "private"
+    },
+    "homepage": "https://bioconductor.org/packages/scCertify",
+    "language": [
+        "R"
+    ],
+    "lastUpdate": "2026-11-29T04:37:45.668714Z",
+    "license": "MIT",
+    "name": "scCertify",
+    "operatingSystem": [
+        "Linux",
+        "Mac",
+        "Windows"
+    ],
+    "owner": "gh2biotools",
+    "publication": [
+        {
+            "doi": "10.18129/B9.bioc.scCertify"
+        }
+    ],
+    "toolType": [
+        "Command-line tool",
+        "Library"
+    ],
+    "version": [
+        "1.0.0"
+    ]
+}

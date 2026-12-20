@@ -2,7 +2,7 @@ package: beast-mcmc
 distribution: debian
 release: sid
 component: main
-version: 1.10.4
+version: 1.10.6.0
 source: beast-mcmc
 homepage: http://beast.bio.ed.ac.uk/
 license: unknown
@@ -22,6 +22,6 @@ bib:
   value: 10.1186/1471-2148-7-214
 popcon:
 - insts: 121
-  olde: 79
-  recent: 32
-  vote: 10
+  olde: 85
+  recent: 27
+  vote: 9

@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:51:55.055493Z",
+    "lastUpdate": "2026-11-29T02:36:50.474557Z",
     "license": "MIT",
     "name": "Seqtometry",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.0.1"
+        "1.2.0"
     ]
 }

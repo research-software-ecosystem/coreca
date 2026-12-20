@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:25:32.340916Z",
+    "lastUpdate": "2026-11-29T02:12:15.048405Z",
     "license": "GPL-3.0",
     "name": "Nebulosa",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.22.0"
+        "1.24.0"
     ]
 }

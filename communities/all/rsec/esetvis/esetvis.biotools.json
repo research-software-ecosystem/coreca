@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/esetVis_1.38.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/esetVis_1.40.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -46,7 +46,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:43:39.964546Z",
+    "lastUpdate": "2026-11-29T03:13:51.419456Z",
     "license": "GPL-3.0",
     "name": "esetVis",
     "operatingSystem": [
@@ -72,6 +72,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.38.0"
+        "1.40.0"
     ]
 }

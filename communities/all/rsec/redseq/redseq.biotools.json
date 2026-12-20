@@ -25,7 +25,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/REDseq_1.58.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/REDseq_1.60.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -35,7 +35,7 @@
         {
             "operation": [
                 {
-                    "term": "Nucleic acid restriction digest",
+                    "term": "Restriction digest",
                     "uri": "http://edamontology.org/operation_0365"
                 }
             ]
@@ -45,7 +45,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:04:28.695174Z",
+    "lastUpdate": "2026-11-29T04:02:40.781659Z",
     "license": "GPL-2.0",
     "name": "REDseq",
     "operatingSystem": [
@@ -75,6 +75,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.58.0"
+        "1.60.0"
     ]
 }

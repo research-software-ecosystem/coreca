@@ -62,7 +62,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ChAMP_2.42.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ChAMP_2.44.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -86,7 +86,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:56:31.730292Z",
+    "lastUpdate": "2026-11-29T02:57:31.785822Z",
     "license": "GPL-3.0",
     "name": "ChAMP",
     "operatingSystem": [
@@ -122,6 +122,6 @@
     ],
     "validated": 1,
     "version": [
-        "2.42.0"
+        "2.44.0"
     ]
 }

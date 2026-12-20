@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/gpls_1.84.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/gpls_1.86.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -42,7 +42,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:48:17.056544Z",
+    "lastUpdate": "2026-11-29T03:26:40.158740Z",
     "license": "Artistic-2.0",
     "name": "gpls",
     "operatingSystem": [
@@ -67,6 +67,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.84.0"
+        "1.86.0"
     ]
 }

@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:47:47.829718Z",
+    "lastUpdate": "2026-11-29T03:25:18.731266Z",
     "license": "GPL-3.0",
     "name": "globalSeq",
     "operatingSystem": [
@@ -81,6 +81,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.40.0"
+        "1.42.0"
     ]
 }

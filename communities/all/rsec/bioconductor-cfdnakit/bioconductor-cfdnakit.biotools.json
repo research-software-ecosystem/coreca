@@ -27,7 +27,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/cfdnakit_1.10.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/cfdnakit_1.12.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:16:40.549811Z",
+    "lastUpdate": "2026-11-29T01:42:49.673995Z",
     "license": "GPL-3.0",
     "name": "cfdnakit",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.10.0"
+        "1.12.0"
     ]
 }

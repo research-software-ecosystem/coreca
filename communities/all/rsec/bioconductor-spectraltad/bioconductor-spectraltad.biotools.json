@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:53:00.240867Z",
+    "lastUpdate": "2026-11-29T02:41:20.516021Z",
     "license": "MIT",
     "name": "SpectralTAD",
     "operatingSystem": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.28.2"
+        "1.30.0"
     ]
 }

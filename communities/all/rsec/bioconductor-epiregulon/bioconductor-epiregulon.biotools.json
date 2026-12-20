@@ -58,7 +58,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:41:46.484604Z",
+    "lastUpdate": "2026-11-29T01:51:03.630831Z",
     "license": "MIT",
     "name": "epiregulon",
     "operatingSystem": [
@@ -77,6 +77,6 @@
         "Library"
     ],
     "version": [
-        "2.2.0"
+        "2.4.0"
     ]
 }

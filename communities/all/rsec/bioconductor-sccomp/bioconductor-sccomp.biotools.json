@@ -91,6 +91,10 @@
         {
             "type": "Source code",
             "url": "https://github.com/MangiolaLaboratory/sccomp"
+        },
+        {
+            "type": "Source code",
+            "url": "https://mangiolalaboratory.github.io/sccomp/"
         }
     ],
     "editPermission": {
@@ -100,7 +104,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:30:14.244658Z",
+    "lastUpdate": "2026-11-29T02:33:20.043732Z",
     "license": "GPL-3.0",
     "name": "sccomp",
     "operatingSystem": [
@@ -119,6 +123,6 @@
         "Library"
     ],
     "version": [
-        "2.4.0"
+        "2.6.0"
     ]
 }

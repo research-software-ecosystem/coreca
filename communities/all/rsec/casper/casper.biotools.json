@@ -55,7 +55,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/casper_2.46.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/casper_2.48.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -65,7 +65,7 @@
         {
             "operation": [
                 {
-                    "term": "Splicing model analysis",
+                    "term": "Splicing analysis",
                     "uri": "http://edamontology.org/operation_2499"
                 }
             ]
@@ -75,7 +75,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-30T22:14:24.695573Z",
+    "lastUpdate": "2026-11-29T02:54:30.553168Z",
     "license": "GPL-2.0",
     "name": "casper",
     "operatingSystem": [
@@ -96,6 +96,6 @@
     ],
     "validated": 1,
     "version": [
-        "2.46.0"
+        "2.48.0"
     ]
 }

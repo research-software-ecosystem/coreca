@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:53:19.495983Z",
+    "lastUpdate": "2026-11-29T02:42:23.057233Z",
     "license": "MIT",
     "name": "squallms",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.6.0"
+        "1.8.0"
     ]
 }

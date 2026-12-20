@@ -50,7 +50,7 @@
                     "uri": "http://edamontology.org/operation_3919"
                 },
                 {
-                    "term": "PTM site prediction",
+                    "term": "Post-translational modification site prediction",
                     "uri": "http://edamontology.org/operation_0417"
                 },
                 {
@@ -68,7 +68,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:58:30.837603Z",
+    "lastUpdate": "2026-11-29T03:48:41.641617Z",
     "license": "Apache-2.0",
     "name": "NanoMethViz",
     "owner": "Niclaskn",
@@ -103,6 +103,6 @@
         }
     ],
     "version": [
-        "3.8.0"
+        "3.10.0"
     ]
 }

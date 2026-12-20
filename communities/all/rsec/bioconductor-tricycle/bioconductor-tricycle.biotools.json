@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:33:49.637818Z",
+    "lastUpdate": "2026-11-29T02:48:24.145628Z",
     "license": "GPL-3.0",
     "name": "tricycle",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.20.0"
+        "1.22.0"
     ]
 }

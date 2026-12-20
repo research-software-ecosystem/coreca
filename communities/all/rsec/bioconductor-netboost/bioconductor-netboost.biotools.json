@@ -7,6 +7,14 @@
     ],
     "credit": [
         {
+            "name": "Alex Waterhölter",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Contributor",
+                "Developer"
+            ]
+        },
+        {
             "name": "Jochen Knaus",
             "typeEntity": "Person",
             "typeRole": [
@@ -20,13 +28,6 @@
             "typeRole": [
                 "Developer",
                 "Maintainer"
-            ]
-        },
-        {
-            "name": "Yaniv Loewenstein",
-            "typeEntity": "Person",
-            "typeRole": [
-                "Developer"
             ]
         }
     ],
@@ -52,7 +53,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:25:38.971263Z",
+    "lastUpdate": "2026-11-29T02:12:20.967371Z",
     "license": "GPL-3.0",
     "name": "netboost",
     "operatingSystem": [
@@ -71,6 +72,6 @@
         "Library"
     ],
     "version": [
-        "2.20.0"
+        "2.22.0"
     ]
 }

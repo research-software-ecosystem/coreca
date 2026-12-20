@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:30:33.538669Z",
+    "lastUpdate": "2026-11-29T02:34:31.529133Z",
     "license": "GPL-3.0",
     "name": "scMerge",
     "operatingSystem": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.28.0"
+        "1.30.0"
     ]
 }

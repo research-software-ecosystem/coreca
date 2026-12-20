@@ -55,7 +55,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T16:03:47.950045Z",
+    "lastUpdate": "2026-11-29T04:13:46.778422Z",
     "license": "MIT",
     "name": "smartid",
     "owner": "pub2tools2024",
@@ -90,6 +90,6 @@
         }
     ],
     "version": [
-        "1.8.0"
+        "1.10.0"
     ]
 }

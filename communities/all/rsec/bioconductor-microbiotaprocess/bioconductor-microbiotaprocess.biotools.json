@@ -45,7 +45,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:46:23.205627Z",
+    "lastUpdate": "2026-11-29T02:06:51.588036Z",
     "license": "GPL-3.0-or-later",
     "name": "MicrobiotaProcess",
     "operatingSystem": [
@@ -64,6 +64,6 @@
         "Library"
     ],
     "version": [
-        "1.24.0"
+        "1.26.0"
     ]
 }

@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T16:06:50.323529Z",
+    "lastUpdate": "2026-11-29T01:59:22.234017Z",
     "license": "GPL-3.0",
     "name": "IsoBayes",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.10.1"
+        "1.12.0"
     ]
 }

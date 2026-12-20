@@ -41,7 +41,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/hummingbird_1.22.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/hummingbird_1.24.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:22:01.487958Z",
+    "lastUpdate": "2026-11-29T01:57:21.697033Z",
     "license": "GPL-2.0",
     "name": "hummingbird",
     "operatingSystem": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.22.0"
+        "1.24.0"
     ]
 }

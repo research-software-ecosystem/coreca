@@ -10,15 +10,15 @@
             "name": "Emmanouil G. Sifakis",
             "typeEntity": "Person",
             "typeRole": [
-                "Developer"
+                "Developer",
+                "Maintainer"
             ]
         },
         {
             "name": "Qiao Yang",
             "typeEntity": "Person",
             "typeRole": [
-                "Developer",
-                "Maintainer"
+                "Developer"
             ]
         }
     ],
@@ -39,10 +39,6 @@
         {
             "type": "Source code",
             "url": "https://github.com/JohanHartmanGroupBioteam/BreastSubtypeR"
-        },
-        {
-            "type": "Source code",
-            "url": "https://github.com/yqkiuo/BreastSubtypeR"
         }
     ],
     "editPermission": {
@@ -52,7 +48,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-16T11:25:32.288355Z",
+    "lastUpdate": "2026-12-06T01:30:13.790093Z",
     "license": "GPL-3.0",
     "name": "BreastSubtypeR",
     "operatingSystem": [
@@ -74,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.4.3"
+        "1.6.2"
     ]
 }

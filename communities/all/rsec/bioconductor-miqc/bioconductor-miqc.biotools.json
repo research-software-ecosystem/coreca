@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:46:26.890934Z",
+    "lastUpdate": "2026-11-29T02:07:09.258911Z",
     "license": "BSD-3-Clause",
     "name": "miQC",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.20.0"
+        "1.22.0"
     ]
 }

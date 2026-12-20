@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:16:44.059069Z",
+    "lastUpdate": "2026-11-29T01:42:52.374594Z",
     "name": "CHETAH",
     "operatingSystem": [
         "Linux",
@@ -62,6 +62,6 @@
         "Library"
     ],
     "version": [
-        "1.28.0"
+        "1.30.0"
     ]
 }

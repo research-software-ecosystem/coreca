@@ -43,7 +43,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:45:07.064327Z",
+    "lastUpdate": "2026-11-29T02:00:43.093986Z",
     "license": "MIT",
     "name": "lionessR",
     "operatingSystem": [
@@ -62,6 +62,6 @@
         "Library"
     ],
     "version": [
-        "1.26.0"
+        "1.28.0"
     ]
 }

@@ -63,7 +63,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-16T11:25:38.127398Z",
+    "lastUpdate": "2026-11-29T01:45:03.955350Z",
     "license": "GPL-3.0",
     "name": "Coralysis",
     "operatingSystem": [
@@ -82,6 +82,6 @@
         "Library"
     ],
     "version": [
-        "1.2.0"
+        "1.4.0"
     ]
 }

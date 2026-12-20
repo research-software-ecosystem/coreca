@@ -48,7 +48,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:21:53.517322Z",
+    "lastUpdate": "2026-11-29T01:57:02.615661Z",
     "license": "GPL-3.0",
     "name": "HiLDA",
     "operatingSystem": [
@@ -67,6 +67,6 @@
         "Library"
     ],
     "version": [
-        "1.26.0"
+        "1.28.0"
     ]
 }

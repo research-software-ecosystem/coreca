@@ -63,7 +63,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-23T09:06:47.146465Z",
+    "lastUpdate": "2026-12-20T01:23:18.479429Z",
     "license": "MIT",
     "name": "geomeTriD",
     "owner": "pub2tools2024",
@@ -80,6 +80,7 @@
                         "name": "Poss KD"
                     }
                 ],
+                "citationCount": 1,
                 "date": "2025-01-01T00:00:00Z",
                 "journal": "Bioinformatics advances",
                 "title": "geomeTriD: a Bioconductor package for interactive and integrative visualization of 3D structural model with multi-omics data."
@@ -138,6 +139,6 @@
         }
     ],
     "version": [
-        "1.6.0"
+        "1.8.0"
     ]
 }

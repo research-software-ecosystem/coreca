@@ -7,11 +7,18 @@
     ],
     "credit": [
         {
-            "name": "Ning Shen",
+            "name": "Keegan Korthauer",
             "typeEntity": "Person",
             "typeRole": [
                 "Developer",
                 "Maintainer"
+            ]
+        },
+        {
+            "name": "Ning Shen",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer"
             ]
         }
     ],
@@ -37,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:40:43.312184Z",
+    "lastUpdate": "2026-11-29T01:47:30.694616Z",
     "license": "MIT",
     "name": "decemedip",
     "operatingSystem": [
@@ -56,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.0.0"
+        "1.2.0"
     ]
 }

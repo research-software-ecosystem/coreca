@@ -39,7 +39,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 207,
+                            "cit_count": 210,
                             "citations": [
                                 {
                                     "count": 2,
@@ -90,11 +90,11 @@
                                     "year": 2025
                                 },
                                 {
-                                    "count": 11,
+                                    "count": 12,
                                     "year": 2026
                                 },
                                 {
-                                    "count": 12,
+                                    "count": 13,
                                     "year": 2022
                                 },
                                 {
@@ -118,7 +118,7 @@
                                     "year": 2020
                                 },
                                 {
-                                    "count": 27,
+                                    "count": 28,
                                     "year": 2021
                                 }
                             ],
@@ -185,10 +185,6 @@
                                     "year": 2017
                                 },
                                 {
-                                    "count": 23,
-                                    "year": 2022
-                                },
-                                {
                                     "count": 24,
                                     "year": 2019
                                 },
@@ -197,7 +193,11 @@
                                     "year": 2020
                                 },
                                 {
-                                    "count": 28,
+                                    "count": 24,
+                                    "year": 2022
+                                },
+                                {
+                                    "count": 27,
                                     "year": 2025
                                 },
                                 {

@@ -36,7 +36,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/messina_1.48.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/messina_1.50.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -112,7 +112,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T16:00:15.539702Z",
+    "lastUpdate": "2026-11-29T03:41:46.419837Z",
     "license": "EPL-1.0",
     "name": "messina",
     "operatingSystem": [
@@ -146,6 +146,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.48.0"
+        "1.50.0"
     ]
 }

@@ -28,6 +28,10 @@
         {
             "type": "Source code",
             "url": "https://github.com/gkanogiannis/jvecfor"
+        },
+        {
+            "type": "Source code",
+            "url": "https://gkanogiannis.github.io/jvecfor"
         }
     ],
     "editPermission": {
@@ -37,7 +41,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-30T22:13:22.949827Z",
+    "lastUpdate": "2026-12-06T01:35:31.464534Z",
     "license": "GPL-3.0",
     "name": "jvecfor",
     "operatingSystem": [
@@ -48,7 +52,7 @@
     "owner": "gh2biotools",
     "publication": [
         {
-            "doi": "10.5281/zenodo.18856296"
+            "doi": "10.18129/B9.bioc.jvecfor"
         }
     ],
     "toolType": [
@@ -56,6 +60,6 @@
         "Library"
     ],
     "version": [
-        "1.0.3"
+        "1.2.1"
     ]
 }

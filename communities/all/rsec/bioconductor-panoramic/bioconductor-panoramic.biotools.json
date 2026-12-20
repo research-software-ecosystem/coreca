@@ -1,0 +1,62 @@
+{
+    "additionDate": "2026-11-29T04:35:50.246372Z",
+    "biotoolsCURIE": "biotools:bioconductor-panoramic",
+    "biotoolsID": "bioconductor-panoramic",
+    "collectionID": [
+        "BioConductor"
+    ],
+    "credit": [
+        {
+            "name": "Jacob Chang",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Contributor",
+                "Developer",
+                "Maintainer"
+            ]
+        }
+    ],
+    "description": "Quantifies and compares cell-type spatial colocalization across samples, patients, and conditions in spatial omics studies. Its primary statistic, edge-corrected local competition enrichment, measures excess or deficit local mixing for ordered cell-type pairs on a percentage-point scale. The package estimates within-sample uncertainty with spatial bootstrap procedures and propagates it through multilevel random-effects meta-analysis for pooled inference and group-level contrasts; classical spatial summary statistics are also supported.",
+    "documentation": [
+        {
+            "type": [
+                "User manual"
+            ],
+            "url": "https://bioconductor.org/packages/panoramic"
+        }
+    ],
+    "download": [
+        {
+            "type": "Source code",
+            "url": "https://github.com/plevritis-lab/panoramic"
+        }
+    ],
+    "editPermission": {
+        "type": "private"
+    },
+    "homepage": "https://bioconductor.org/packages/panoramic",
+    "language": [
+        "R"
+    ],
+    "lastUpdate": "2026-12-06T01:38:35.813460Z",
+    "license": "MIT",
+    "name": "panoramic",
+    "operatingSystem": [
+        "Linux",
+        "Mac",
+        "Windows"
+    ],
+    "owner": "gh2biotools",
+    "publication": [
+        {
+            "doi": "10.1093/bioinformatics/btag546"
+        }
+    ],
+    "toolType": [
+        "Command-line tool",
+        "Library"
+    ],
+    "version": [
+        "1.0.0"
+    ]
+}

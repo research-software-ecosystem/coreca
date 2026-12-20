@@ -59,7 +59,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-16T11:26:09.226484Z",
+    "lastUpdate": "2026-11-29T02:03:25.508954Z",
     "license": "MIT",
     "name": "MeLSI",
     "operatingSystem": [
@@ -81,6 +81,6 @@
         "Library"
     ],
     "version": [
-        "1.0.1"
+        "1.2.0"
     ]
 }

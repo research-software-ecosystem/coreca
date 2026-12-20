@@ -62,7 +62,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-16T11:28:59.528496Z",
+    "lastUpdate": "2026-11-29T03:28:51.750581Z",
     "license": "GPL-3.0-or-later",
     "name": "HERON",
     "owner": "pub2tools2024",
@@ -94,6 +94,6 @@
         }
     ],
     "version": [
-        "1.10.0"
+        "1.12.0"
     ]
 }

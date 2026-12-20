@@ -24,7 +24,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 120,
+                            "cit_count": 122,
                             "citations": [
                                 {
                                     "count": 3,
@@ -56,15 +56,11 @@
                                 },
                                 {
                                     "count": 10,
-                                    "year": 2026
+                                    "year": 2025
                                 },
                                 {
                                     "count": 11,
                                     "year": 2019
-                                },
-                                {
-                                    "count": 11,
-                                    "year": 2025
                                 },
                                 {
                                     "count": 12,
@@ -77,6 +73,10 @@
                                 {
                                     "count": 13,
                                     "year": 2023
+                                },
+                                {
+                                    "count": 13,
+                                    "year": 2026
                                 }
                             ],
                             "doi": "10.1016/j.ajhg.2013.09.014",
@@ -161,7 +161,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 120,
+                            "cit_count": 122,
                             "citations": [
                                 {
                                     "count": 3,
@@ -193,15 +193,11 @@
                                 },
                                 {
                                     "count": 10,
-                                    "year": 2026
+                                    "year": 2025
                                 },
                                 {
                                     "count": 11,
                                     "year": 2019
-                                },
-                                {
-                                    "count": 11,
-                                    "year": 2025
                                 },
                                 {
                                     "count": 12,
@@ -214,6 +210,10 @@
                                 {
                                     "count": 13,
                                     "year": 2023
+                                },
+                                {
+                                    "count": 13,
+                                    "year": 2026
                                 }
                             ],
                             "doi": "10.1016/j.ajhg.2013.09.014",
@@ -293,7 +293,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 120,
+                            "cit_count": 122,
                             "citations": [
                                 {
                                     "count": 3,
@@ -325,15 +325,11 @@
                                 },
                                 {
                                     "count": 10,
-                                    "year": 2026
+                                    "year": 2025
                                 },
                                 {
                                     "count": 11,
                                     "year": 2019
-                                },
-                                {
-                                    "count": 11,
-                                    "year": 2025
                                 },
                                 {
                                     "count": 12,
@@ -346,6 +342,10 @@
                                 {
                                     "count": 13,
                                     "year": 2023
+                                },
+                                {
+                                    "count": 13,
+                                    "year": 2026
                                 }
                             ],
                             "doi": "10.1016/j.ajhg.2013.09.014",

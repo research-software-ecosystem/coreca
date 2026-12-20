@@ -82,7 +82,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:33:07.447408Z",
+    "lastUpdate": "2026-11-29T02:45:22.497488Z",
     "license": "MIT",
     "name": "TBSignatureProfiler",
     "operatingSystem": [
@@ -101,6 +101,6 @@
         "Library"
     ],
     "version": [
-        "1.24.0"
+        "1.26.0"
     ]
 }

@@ -34,7 +34,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ribosomeProfilingQC_1.24.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ribosomeProfilingQC_1.26.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:29:15.372200Z",
+    "lastUpdate": "2026-11-29T02:30:03.327023Z",
     "license": "GPL-3.0",
     "name": "ribosomeProfilingQC",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.24.0"
+        "1.26.0"
     ]
 }

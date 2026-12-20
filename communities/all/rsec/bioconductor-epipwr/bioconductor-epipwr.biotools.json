@@ -58,7 +58,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:41:43.818341Z",
+    "lastUpdate": "2026-11-29T01:50:49.754736Z",
     "license": "Artistic-2.0",
     "name": "EpipwR",
     "operatingSystem": [
@@ -77,6 +77,6 @@
         "Library"
     ],
     "version": [
-        "1.6.0"
+        "1.8.0"
     ]
 }

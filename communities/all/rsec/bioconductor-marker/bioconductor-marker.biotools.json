@@ -46,6 +46,10 @@
         },
         {
             "type": "Source code",
+            "url": "https://doi.org/10.1093/nargab/lqag057"
+        },
+        {
+            "type": "Source code",
             "url": "https://github.com/DiseaseTranscriptomicsLab/markeR"
         }
     ],
@@ -56,7 +60,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:23:25.058341Z",
+    "lastUpdate": "2026-11-29T02:02:25.205184Z",
     "license": "Artistic-2.0",
     "name": "markeR",
     "operatingSystem": [
@@ -67,7 +71,7 @@
     "owner": "gh2biotools",
     "publication": [
         {
-            "doi": "10.18129/B9.bioc.markeR"
+            "doi": "10.1093/nargab/lqag057"
         }
     ],
     "toolType": [
@@ -75,6 +79,6 @@
         "Library"
     ],
     "version": [
-        "1.2.0"
+        "1.4.0"
     ]
 }

@@ -65,7 +65,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:51:14.838501Z",
+    "lastUpdate": "2026-11-29T02:34:21.702101Z",
     "license": "MIT",
     "name": "scifer",
     "operatingSystem": [
@@ -84,6 +84,6 @@
         "Library"
     ],
     "version": [
-        "1.14.0"
+        "1.16.0"
     ]
 }

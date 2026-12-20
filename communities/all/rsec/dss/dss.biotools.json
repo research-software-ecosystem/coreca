@@ -25,7 +25,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/DSS_2.60.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/DSS_2.62.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -49,7 +49,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:57:33.917686Z",
+    "lastUpdate": "2026-11-29T03:10:00.047317Z",
     "license": "GPL-1.0-or-later",
     "name": "DSS",
     "operatingSystem": [
@@ -88,6 +88,6 @@
     ],
     "validated": 1,
     "version": [
-        "2.60.0"
+        "2.62.0"
     ]
 }

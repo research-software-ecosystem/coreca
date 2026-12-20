@@ -85,7 +85,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:16:15.419986Z",
+    "lastUpdate": "2026-11-29T01:42:10.127070Z",
     "license": "GPL-3.0",
     "name": "CARNIVAL",
     "operatingSystem": [
@@ -107,6 +107,6 @@
         "Library"
     ],
     "version": [
-        "2.22.0"
+        "2.24.0"
     ]
 }

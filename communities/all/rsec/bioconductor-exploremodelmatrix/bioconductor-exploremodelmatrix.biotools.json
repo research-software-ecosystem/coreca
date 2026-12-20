@@ -65,7 +65,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:41:55.565563Z",
+    "lastUpdate": "2026-11-29T01:52:00.202523Z",
     "license": "MIT",
     "name": "ExploreModelMatrix",
     "operatingSystem": [
@@ -84,6 +84,6 @@
         "Library"
     ],
     "version": [
-        "1.24.0"
+        "1.26.0"
     ]
 }

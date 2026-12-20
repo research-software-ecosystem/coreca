@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:39:34.010368Z",
+    "lastUpdate": "2026-11-29T01:43:27.652950Z",
     "license": "MIT",
     "name": "CircSeqAlignTk",
     "operatingSystem": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.14.0"
+        "1.16.0"
     ]
 }

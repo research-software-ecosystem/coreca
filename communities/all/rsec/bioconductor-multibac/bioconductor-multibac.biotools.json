@@ -28,7 +28,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MultiBaC_1.22.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MultiBaC_1.24.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -38,7 +38,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:54:41.917682Z",
+    "lastUpdate": "2026-11-29T02:11:14.227331Z",
     "license": "GPL-3.0",
     "name": "MultiBaC",
     "operatingSystem": [
@@ -57,6 +57,6 @@
         "Library"
     ],
     "version": [
-        "1.22.0"
+        "1.24.0"
     ]
 }

@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:45:21.049292Z",
+    "lastUpdate": "2026-11-29T02:01:46.729931Z",
     "license": "MIT",
     "name": "Macarron",
     "operatingSystem": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.16.0"
+        "1.18.0"
     ]
 }

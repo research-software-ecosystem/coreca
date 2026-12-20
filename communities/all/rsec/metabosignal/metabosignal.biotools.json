@@ -40,7 +40,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MetaboSignal_1.42.1.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MetaboSignal_1.44.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -60,7 +60,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:55:05.833878Z",
+    "lastUpdate": "2026-11-29T03:41:53.821823Z",
     "license": "GPL-3.0",
     "name": "MetaboSignal",
     "operatingSystem": [
@@ -94,6 +94,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.42.1"
+        "1.44.0"
     ]
 }

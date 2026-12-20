@@ -65,7 +65,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-16T11:26:44.494473Z",
+    "lastUpdate": "2026-11-29T02:13:18.107719Z",
     "license": "MIT",
     "name": "OmnipathR",
     "operatingSystem": [
@@ -84,6 +84,6 @@
         "Library"
     ],
     "version": [
-        "4.0.4"
+        "4.2.0"
     ]
 }

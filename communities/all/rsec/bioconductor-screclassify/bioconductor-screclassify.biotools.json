@@ -48,7 +48,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:30:39.491401Z",
+    "lastUpdate": "2026-11-29T02:35:05.082988Z",
     "license": "GPL-3.0",
     "name": "scReClassify",
     "operatingSystem": [
@@ -67,6 +67,6 @@
         "Library"
     ],
     "version": [
-        "1.18.0"
+        "1.20.0"
     ]
 }

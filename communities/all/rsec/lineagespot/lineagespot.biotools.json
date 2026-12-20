@@ -197,7 +197,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:21:07.729748Z",
+    "lastUpdate": "2026-11-29T03:37:29.913574Z",
     "license": "MIT",
     "maturity": "Emerging",
     "name": "lineagespot",
@@ -238,6 +238,6 @@
         }
     ],
     "version": [
-        "1.16.1"
+        "1.18.0"
     ]
 }

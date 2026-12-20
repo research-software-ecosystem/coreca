@@ -35,6 +35,10 @@
         {
             "type": "Source code",
             "url": "https://github.com/LieberInstitute/visiumStitched"
+        },
+        {
+            "type": "Source code",
+            "url": "https://research.libd.org/visiumStitched/"
         }
     ],
     "editPermission": {
@@ -44,7 +48,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:55:45.753706Z",
+    "lastUpdate": "2026-11-29T02:49:59.807880Z",
     "license": "Artistic-2.0",
     "name": "visiumStitched",
     "operatingSystem": [
@@ -66,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.4.0"
+        "1.6.1"
     ]
 }

@@ -32,7 +32,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:13:46.583692Z",
+    "lastUpdate": "2026-11-29T01:35:21.443896Z",
     "license": "GPL-2.0",
     "name": "ACE",
     "operatingSystem": [
@@ -51,6 +51,6 @@
         "Library"
     ],
     "version": [
-        "1.30.0"
+        "1.32.0"
     ]
 }

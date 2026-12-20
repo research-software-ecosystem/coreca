@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:53:26.193995Z",
+    "lastUpdate": "2026-11-29T02:42:47.828924Z",
     "license": "MIT",
     "name": "standR",
     "operatingSystem": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.16.0"
+        "1.18.0"
     ]
 }

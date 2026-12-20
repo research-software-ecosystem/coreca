@@ -50,7 +50,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:55:42.513033Z",
+    "lastUpdate": "2026-11-29T02:47:43.938080Z",
     "license": "MIT",
     "name": "transite",
     "operatingSystem": [
@@ -69,6 +69,6 @@
         "Library"
     ],
     "version": [
-        "1.30.0"
+        "1.32.0"
     ]
 }

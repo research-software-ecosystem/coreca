@@ -2,7 +2,41 @@
     "additionDate": "2026-11-05T13:46:50.798973Z",
     "biotoolsCURIE": "biotools:sbivar",
     "biotoolsID": "sbivar",
+    "collectionID": [
+        "BioConductor"
+    ],
+    "credit": [
+        {
+            "name": "Stijn Hawinkel",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer",
+                "Maintainer"
+            ]
+        },
+        {
+            "name": "Wangjun Hu",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer"
+            ]
+        }
+    ],
     "description": "sbivar is an R package designed to detect spatial association between multiple high-dimensional omics modalities, specifically handling data with disjoint coordinates and accounting for spatial autocorrelation.",
+    "documentation": [
+        {
+            "type": [
+                "User manual"
+            ],
+            "url": "https://bioconductor.org/packages/sbivar"
+        }
+    ],
+    "download": [
+        {
+            "type": "Source code",
+            "url": "https://github.com/sthawinke/sbivar"
+        }
+    ],
     "editPermission": {
         "type": "private"
     },
@@ -24,11 +58,12 @@
             ]
         }
     ],
-    "homepage": "http://github.com/sthawinke/sbivar",
+    "homepage": "https://bioconductor.org/packages/sbivar",
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-05T13:46:50.803213Z",
+    "lastUpdate": "2026-11-29T04:07:17.660930Z",
+    "license": "GPL-2.0",
     "name": "sbivar R-package",
     "owner": "pub2tools2024",
     "publication": [
@@ -57,5 +92,8 @@
             "term": "Transcriptomics",
             "uri": "http://edamontology.org/topic_3308"
         }
+    ],
+    "version": [
+        "1.0.0"
     ]
 }

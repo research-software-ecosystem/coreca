@@ -21,23 +21,27 @@
             "type": [
                 "User manual"
             ],
-            "url": "https://bioconductor.org/packages/metabinR"
+            "url": "https://bioconductor.org/packages/fastreeR"
         }
     ],
     "download": [
         {
             "type": "Source code",
-            "url": "https://github.com/gkanogiannis/metabinR"
+            "url": "https://github.com/gkanogiannis/BioInfoJava-Utils"
+        },
+        {
+            "type": "Source code",
+            "url": "https://github.com/gkanogiannis/fastreeR"
         }
     ],
     "editPermission": {
         "type": "private"
     },
-    "homepage": "https://bioconductor.org/packages/metabinR",
+    "homepage": "https://bioconductor.org/packages/fastreeR",
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-18T01:28:06.869327Z",
+    "lastUpdate": "2026-12-13T01:46:46.434163Z",
     "license": "GPL-3.0",
     "name": "fastreeR",
     "operatingSystem": [
@@ -49,6 +53,9 @@
     "publication": [
         {
             "doi": "10.1186/s12859-016-1186-3"
+        },
+        {
+            "doi": "10.18129/B9.bioc.fastreeR"
         }
     ],
     "toolType": [
@@ -56,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "2.0.0"
+        "2.4.1"
     ]
 }

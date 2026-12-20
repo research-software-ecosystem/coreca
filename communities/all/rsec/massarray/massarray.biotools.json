@@ -25,7 +25,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MassArray_1.64.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MassArray_1.66.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -35,7 +35,7 @@
         {
             "operation": [
                 {
-                    "term": "Loading",
+                    "term": "Data parsing",
                     "uri": "http://edamontology.org/operation_1812"
                 },
                 {
@@ -57,7 +57,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:54:03.336844Z",
+    "lastUpdate": "2026-11-29T03:40:03.416395Z",
     "license": "GPL-2.0",
     "name": "MassArray",
     "operatingSystem": [
@@ -87,6 +87,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.64.0"
+        "1.66.0"
     ]
 }

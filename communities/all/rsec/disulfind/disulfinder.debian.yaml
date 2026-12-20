@@ -22,6 +22,6 @@ tags:
 - tag: role::program
 popcon:
 - insts: 134
-  olde: 95
-  recent: 32
+  olde: 101
+  recent: 26
   vote: 7

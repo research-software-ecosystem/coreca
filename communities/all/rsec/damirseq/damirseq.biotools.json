@@ -25,7 +25,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/DaMiRseq_2.24.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/DaMiRseq_2.26.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -57,7 +57,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:39:56.073519Z",
+    "lastUpdate": "2026-11-29T03:05:19.209687Z",
     "license": "GPL-2.0-or-later",
     "link": [
         {
@@ -112,6 +112,6 @@
     ],
     "validated": 1,
     "version": [
-        "2.24.0"
+        "2.26.0"
     ]
 }

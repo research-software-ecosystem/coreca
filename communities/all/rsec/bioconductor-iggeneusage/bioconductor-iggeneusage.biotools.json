@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:44:08.256710Z",
+    "lastUpdate": "2026-11-29T01:57:44.998329Z",
     "license": "MIT",
     "name": "IgGeneUsage",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.26.0"
+        "1.28.0"
     ]
 }

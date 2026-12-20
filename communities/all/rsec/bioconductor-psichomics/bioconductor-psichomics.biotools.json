@@ -93,7 +93,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:27:48.053938Z",
+    "lastUpdate": "2026-11-29T02:25:16.857766Z",
     "license": "MIT",
     "name": "psichomics",
     "operatingSystem": [
@@ -112,6 +112,6 @@
         "Library"
     ],
     "version": [
-        "1.38.1"
+        "1.40.0"
     ]
 }

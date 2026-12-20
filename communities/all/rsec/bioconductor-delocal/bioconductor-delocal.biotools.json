@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:40:56.891223Z",
+    "lastUpdate": "2026-11-29T01:48:19.734790Z",
     "license": "MIT",
     "name": "DELocal",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.12.0"
+        "1.14.0"
     ]
 }

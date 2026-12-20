@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/PROPER_1.44.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/PROPER_1.46.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -32,7 +32,7 @@
         {
             "operation": [
                 {
-                    "term": "Differential gene expression analysis",
+                    "term": "Differential gene expression profiling",
                     "uri": "http://edamontology.org/operation_3223"
                 }
             ]
@@ -42,7 +42,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:02:41.578444Z",
+    "lastUpdate": "2026-11-29T03:57:42.360030Z",
     "license": "GPL-1.0-or-later",
     "name": "PROPER",
     "operatingSystem": [
@@ -68,6 +68,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.44.0"
+        "1.46.0"
     ]
 }

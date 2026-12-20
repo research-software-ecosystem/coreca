@@ -16,7 +16,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 441,
+                            "cit_count": 445,
                             "citations": [
                                 {
                                     "count": 1,
@@ -75,10 +75,6 @@
                                     "year": 2020
                                 },
                                 {
-                                    "count": 25,
-                                    "year": 2026
-                                },
-                                {
                                     "count": 26,
                                     "year": 2017
                                 },
@@ -88,6 +84,10 @@
                                 },
                                 {
                                     "count": 28,
+                                    "year": 2026
+                                },
+                                {
+                                    "count": 29,
                                     "year": 2025
                                 },
                                 {

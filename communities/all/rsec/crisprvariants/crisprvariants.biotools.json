@@ -27,7 +27,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/CrispRVariants_1.40.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/CrispRVariants_1.41.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:39:02.764564Z",
+    "lastUpdate": "2026-11-29T03:03:22.902283Z",
     "license": "GPL-2.0",
     "name": "CrispRVariants",
     "operatingSystem": [
@@ -81,6 +81,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.40.0"
+        "1.41.0"
     ]
 }

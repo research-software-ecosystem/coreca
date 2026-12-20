@@ -76,7 +76,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/RadioGx_2.16.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/RadioGx_2.18.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -86,7 +86,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T16:07:57.243182Z",
+    "lastUpdate": "2026-11-29T02:25:54.111121Z",
     "license": "GPL-3.0",
     "name": "RadioGx",
     "operatingSystem": [
@@ -100,6 +100,6 @@
         "Library"
     ],
     "version": [
-        "2.16.0"
+        "2.18.0"
     ]
 }

@@ -1,0 +1,89 @@
+{
+    "additionDate": "2026-11-29T04:30:08.764162Z",
+    "biotoolsCURIE": "biotools:bioconductor-cyfj11",
+    "biotoolsID": "bioconductor-cyfj11",
+    "collectionID": [
+        "BioConductor"
+    ],
+    "credit": [
+        {
+            "name": "Bernd Jagla",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer",
+                "Maintainer"
+            ]
+        },
+        {
+            "name": "Esma Karkeni",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer"
+            ]
+        },
+        {
+            "name": "Francois Le Guerroue",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer"
+            ]
+        },
+        {
+            "name": "Milena Hasan",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer"
+            ]
+        },
+        {
+            "name": "Slobodan Culina",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer"
+            ]
+        }
+    ],
+    "description": "Provides functions to parse FlowJo v11 workspace files (.flowjo) and extract gating information, populations, and associated FCS files. Includes utilities for exporting data to FlowJo v10 workspace format. The package enables bidirectional data flow between FlowJo and R/Bioconductor, facilitating reproducible analysis workflows.",
+    "documentation": [
+        {
+            "type": [
+                "User manual"
+            ],
+            "url": "https://bioconductor.org/packages/CyFj11"
+        }
+    ],
+    "download": [
+        {
+            "type": "Source code",
+            "url": "https://github.com/C3BI-pasteur-fr/CyFj11"
+        }
+    ],
+    "editPermission": {
+        "type": "private"
+    },
+    "homepage": "https://bioconductor.org/packages/CyFj11",
+    "language": [
+        "R"
+    ],
+    "lastUpdate": "2026-12-06T01:32:08.931208Z",
+    "license": "MIT",
+    "name": "CyFj11",
+    "operatingSystem": [
+        "Linux",
+        "Mac",
+        "Windows"
+    ],
+    "owner": "gh2biotools",
+    "publication": [
+        {
+            "doi": "10.64898/2026.07.28.741192"
+        }
+    ],
+    "toolType": [
+        "Command-line tool",
+        "Library"
+    ],
+    "version": [
+        "1.0.0"
+    ]
+}

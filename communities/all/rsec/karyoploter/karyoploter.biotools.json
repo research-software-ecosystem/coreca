@@ -50,7 +50,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:20:42.169709Z",
+    "lastUpdate": "2026-11-29T03:35:57.067099Z",
     "license": "Artistic-2.0",
     "name": "karyoploteR",
     "operatingSystem": [
@@ -83,6 +83,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.38.0"
+        "1.40.0"
     ]
 }

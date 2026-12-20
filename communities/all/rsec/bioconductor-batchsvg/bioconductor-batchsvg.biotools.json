@@ -63,7 +63,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-16T11:25:29.074731Z",
+    "lastUpdate": "2026-11-29T01:39:38.773475Z",
     "license": "Artistic-2.0",
     "name": "BatchSVG",
     "operatingSystem": [
@@ -82,6 +82,6 @@
         "Library"
     ],
     "version": [
-        "1.4.0"
+        "1.6.0"
     ]
 }

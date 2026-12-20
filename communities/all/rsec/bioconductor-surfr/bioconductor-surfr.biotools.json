@@ -45,7 +45,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:32:41.552402Z",
+    "lastUpdate": "2026-11-29T02:43:57.571005Z",
     "license": "GPL-3.0",
     "name": "SurfR",
     "operatingSystem": [
@@ -64,6 +64,6 @@
         "Library"
     ],
     "version": [
-        "1.8.0"
+        "1.10.0"
     ]
 }

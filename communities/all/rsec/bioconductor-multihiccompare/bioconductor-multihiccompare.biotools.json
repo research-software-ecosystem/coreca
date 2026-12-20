@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:47:19.403356Z",
+    "lastUpdate": "2026-11-29T02:11:31.621493Z",
     "license": "MIT",
     "name": "multiHiCcompare",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.30.0"
+        "1.32.0"
     ]
 }

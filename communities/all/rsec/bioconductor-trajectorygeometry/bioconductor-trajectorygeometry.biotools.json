@@ -27,7 +27,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/TrajectoryGeometry_1.20.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/TrajectoryGeometry_1.22.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:55:41.002837Z",
+    "lastUpdate": "2026-11-29T02:47:39.952392Z",
     "license": "MIT",
     "name": "TrajectoryGeometry",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.20.0"
+        "1.22.0"
     ]
 }

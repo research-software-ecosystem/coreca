@@ -62,7 +62,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:57:21.951996Z",
+    "lastUpdate": "2026-11-29T03:08:07.899910Z",
     "license": "GPL-3.0",
     "name": "DifferentialRegulation",
     "owner": "pub2tools2024",
@@ -94,6 +94,6 @@
         }
     ],
     "version": [
-        "2.10.0"
+        "2.12.0"
     ]
 }

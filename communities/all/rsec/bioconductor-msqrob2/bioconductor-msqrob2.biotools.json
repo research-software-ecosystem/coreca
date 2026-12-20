@@ -79,7 +79,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:54:40.226244Z",
+    "lastUpdate": "2026-11-29T02:10:34.867339Z",
     "license": "Artistic-2.0",
     "name": "msqrob2",
     "operatingSystem": [
@@ -104,6 +104,6 @@
         "Library"
     ],
     "version": [
-        "1.20.0"
+        "1.22.0"
     ]
 }

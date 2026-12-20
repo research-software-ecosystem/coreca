@@ -2,7 +2,7 @@ package: snakemake
 distribution: debian
 release: sid
 component: main
-version: 7.32.4
+version: 9.27.2
 source: snakemake
 homepage: https://snakemake.readthedocs.io/
 license: unknown
@@ -21,7 +21,7 @@ bib:
 - key: doi
   value: 10.1093/bioinformatics/bts480
 popcon:
-- insts: 496
-  olde: 362
-  recent: 78
-  vote: 56
+- insts: 502
+  olde: 370
+  recent: 82
+  vote: 50

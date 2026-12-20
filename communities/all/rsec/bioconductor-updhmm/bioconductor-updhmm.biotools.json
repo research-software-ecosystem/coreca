@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-16T11:27:57.168097Z",
+    "lastUpdate": "2026-11-29T02:49:22.354720Z",
     "license": "MIT",
     "name": "UPDhmm",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.8.1"
+        "1.10.0"
     ]
 }

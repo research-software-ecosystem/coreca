@@ -52,7 +52,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:54:25.224804Z",
+    "lastUpdate": "2026-11-29T02:02:40.351112Z",
     "license": "MIT",
     "name": "mastR",
     "operatingSystem": [
@@ -74,6 +74,6 @@
         "Library"
     ],
     "version": [
-        "1.12.0"
+        "1.14.0"
     ]
 }

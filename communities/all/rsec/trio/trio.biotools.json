@@ -37,7 +37,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/trio_3.50.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/trio_3.52.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -68,7 +68,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:12:17.631577Z",
+    "lastUpdate": "2026-11-29T04:23:27.055282Z",
     "license": "LGPL-2.0",
     "name": "trio",
     "operatingSystem": [
@@ -106,6 +106,6 @@
     ],
     "validated": 1,
     "version": [
-        "3.50.0"
+        "3.52.0"
     ]
 }

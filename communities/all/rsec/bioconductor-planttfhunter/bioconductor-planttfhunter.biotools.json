@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-11T01:43:55.495675Z",
+    "lastUpdate": "2026-11-29T02:16:33.485923Z",
     "license": "GPL-3.0",
     "name": "planttfhunter",
     "operatingSystem": [
@@ -72,6 +72,6 @@
         "Library"
     ],
     "version": [
-        "1.12.1"
+        "1.14.0"
     ]
 }

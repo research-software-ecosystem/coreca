@@ -65,7 +65,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:33:33.261036Z",
+    "lastUpdate": "2026-11-29T02:47:36.029823Z",
     "license": "GPL-3.0",
     "name": "TPP2D",
     "operatingSystem": [
@@ -84,6 +84,6 @@
         "Library"
     ],
     "version": [
-        "1.28.0"
+        "1.30.0"
     ]
 }

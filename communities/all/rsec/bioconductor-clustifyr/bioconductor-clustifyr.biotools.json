@@ -97,7 +97,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:17:10.142859Z",
+    "lastUpdate": "2026-11-29T01:43:51.506771Z",
     "license": "MIT",
     "name": "clustifyr",
     "operatingSystem": [
@@ -116,6 +116,6 @@
         "Library"
     ],
     "version": [
-        "1.24.0"
+        "1.26.0"
     ]
 }

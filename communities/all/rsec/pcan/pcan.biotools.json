@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/PCAN_1.40.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/PCAN_1.42.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -46,7 +46,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:01:25.677381Z",
+    "lastUpdate": "2026-11-29T03:54:31.431357Z",
     "license": "CC-BY-NC-ND-4.0",
     "name": "PCAN",
     "operatingSystem": [
@@ -80,6 +80,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.40.0"
+        "1.42.0"
     ]
 }

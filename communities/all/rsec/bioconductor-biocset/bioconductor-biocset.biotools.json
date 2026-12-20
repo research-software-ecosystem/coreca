@@ -7,11 +7,17 @@
     ],
     "credit": [
         {
+            "name": "Bioconductor Package Maintainer",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Maintainer"
+            ]
+        },
+        {
             "name": "Kayla Morrell",
             "typeEntity": "Person",
             "typeRole": [
-                "Developer",
-                "Maintainer"
+                "Developer"
             ]
         },
         {
@@ -48,7 +54,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/BiocSet_1.25.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/BiocSet_1.28.1.tar.gz"
         }
     ],
     "editPermission": {
@@ -58,7 +64,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:15:27.806274Z",
+    "lastUpdate": "2026-12-13T01:44:25.150073Z",
     "license": "Artistic-2.0",
     "name": "BiocSet",
     "operatingSystem": [
@@ -77,6 +83,6 @@
         "Library"
     ],
     "version": [
-        "1.25.0"
+        "1.28.1"
     ]
 }

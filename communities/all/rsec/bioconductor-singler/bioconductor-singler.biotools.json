@@ -65,7 +65,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-13T07:26:31.793119Z",
+    "lastUpdate": "2026-11-29T02:38:52.262478Z",
     "license": "GPL-3.0",
     "name": "SingleR",
     "operatingSystem": [
@@ -84,6 +84,6 @@
         "Library"
     ],
     "version": [
-        "2.14.2"
+        "2.16.0"
     ]
 }

@@ -41,7 +41,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:31:28.335155Z",
+    "lastUpdate": "2026-11-29T02:38:34.126866Z",
     "license": "MIT",
     "name": "simplifyEnrichment",
     "operatingSystem": [
@@ -60,6 +60,6 @@
         "Library"
     ],
     "version": [
-        "2.6.0"
+        "2.8.0"
     ]
 }

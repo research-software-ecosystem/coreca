@@ -65,7 +65,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:54:17.748928Z",
+    "lastUpdate": "2026-11-29T01:58:44.404003Z",
     "license": "CC-BY-4.0",
     "name": "ISAnalytics",
     "operatingSystem": [
@@ -87,6 +87,6 @@
         "Library"
     ],
     "version": [
-        "1.22.0"
+        "1.24.0"
     ]
 }

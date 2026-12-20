@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:23:21.214991Z",
+    "lastUpdate": "2026-11-29T02:02:06.937235Z",
     "license": "GPL-2.0",
     "name": "MAPFX",
     "operatingSystem": [
@@ -73,6 +73,6 @@
         "Library"
     ],
     "version": [
-        "1.8.0"
+        "1.10.0"
     ]
 }

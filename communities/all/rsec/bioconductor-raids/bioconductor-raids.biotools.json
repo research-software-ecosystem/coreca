@@ -28,6 +28,13 @@
             ]
         },
         {
+            "name": "National Institutes of Health",
+            "typeEntity": "Funding agency",
+            "typeRole": [
+                "Contributor"
+            ]
+        },
+        {
             "name": "Pascal Belleau",
             "typeEntity": "Person",
             "typeRole": [
@@ -58,7 +65,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:55:00.711571Z",
+    "lastUpdate": "2026-11-29T02:25:56.632570Z",
     "license": "Apache-2.0",
     "name": "RAIDS",
     "operatingSystem": [
@@ -77,6 +84,6 @@
         "Library"
     ],
     "version": [
-        "1.10.0"
+        "1.12.0"
     ]
 }

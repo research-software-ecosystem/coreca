@@ -89,7 +89,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:59:02.616633Z",
+    "lastUpdate": "2026-11-29T03:49:19.736659Z",
     "license": "GPL-3.0",
     "name": "nipalsMCIA",
     "owner": "pub2tools2024",
@@ -117,6 +117,6 @@
         }
     ],
     "version": [
-        "1.10.0"
+        "1.12.0"
     ]
 }

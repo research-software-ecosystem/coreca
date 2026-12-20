@@ -24,14 +24,14 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 10,
+                            "cit_count": 11,
                             "citations": [
                                 {
                                     "count": 5,
                                     "year": 2025
                                 },
                                 {
-                                    "count": 5,
+                                    "count": 6,
                                     "year": 2026
                                 }
                             ],
@@ -108,14 +108,14 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 84,
+                            "cit_count": 89,
                             "citations": [
                                 {
                                     "count": 24,
                                     "year": 2025
                                 },
                                 {
-                                    "count": 60,
+                                    "count": 65,
                                     "year": 2026
                                 }
                             ],

@@ -58,7 +58,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:54:35.678128Z",
+    "lastUpdate": "2026-11-29T02:09:19.096072Z",
     "license": "GPL-3.0-or-later",
     "name": "MotifPeeker",
     "operatingSystem": [
@@ -77,6 +77,6 @@
         "Library"
     ],
     "version": [
-        "1.4.0"
+        "1.6.0"
     ]
 }

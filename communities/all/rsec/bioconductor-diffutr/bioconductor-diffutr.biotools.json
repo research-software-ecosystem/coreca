@@ -34,7 +34,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/diffUTR_1.20.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/diffUTR_1.22.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:18:41.759952Z",
+    "lastUpdate": "2026-11-29T01:48:57.576495Z",
     "license": "GPL-3.0",
     "name": "diffUTR",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.20.0"
+        "1.22.0"
     ]
 }

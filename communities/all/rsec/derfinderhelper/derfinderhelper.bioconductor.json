@@ -1,7 +1,8 @@
 {
-    "Author": "Leonardo Collado-Torres [aut, cre] (ORCID: <https://orcid.org/0000-0003-2140-308X>), Andrew E. Jaffe [aut] (ORCID: <https://orcid.org/0000-0001-6886-1454>), Jeffrey T. Leek [aut, ths] (ORCID: <https://orcid.org/0000-0002-2873-2671>)",
-    "BugReports": "https://support.bioconductor.org/t/derfinderHelper",
-    "Date/Publication": "2026-04-28",
+    "Archs": "x64",
+    "Author": "Leonardo Collado-Torres [aut, cre] (ORCID: <https://orcid.org/0000-0003-2140-308X>), Andrew E. Jaffe [aut] (ORCID: <https://orcid.org/0000-0001-6886-1454>), Jeffrey T. Leek [aut, ths] (ORCID: <https://orcid.org/0000-0002-2873-2671>), Nicholas Eagles [ctb] (ORCID: <https://orcid.org/0000-0002-9808-5254>)",
+    "BugReports": "https://support.bioconductor.org/tag/derfinderHelper",
+    "Date/Publication": "2026-12-15",
     "Depends": [
         "R(>= 3.2.2)"
     ],
@@ -10,14 +11,16 @@
         "IRanges (>= 1.99.27)",
         "Matrix",
         "S4Vectors (>= 0.2.2)",
-        "methods"
+        "cli (>= 3.6.0)",
+        "methods",
+        "rlang (>= 1.0.0)"
     ],
     "License": "Artistic-2.0",
-    "MD5sum": "a2f6c68506d637837e35aad1b286ebff",
+    "MD5sum": "4736f27a79d706db616d977e7331bbbc",
     "Maintainer": "Leonardo Collado-Torres <lcolladotor@gmail.com>",
     "NeedsCompilation": "no",
     "Package": "derfinderHelper",
-    "Rank": 415,
+    "Rank": 440,
     "Rfiles": [
         "vignettes/derfinderHelper/inst/doc/derfinderHelper.R"
     ],
@@ -31,8 +34,8 @@
         "testthat"
     ],
     "Title": "derfinder helper package",
-    "URL": "https://github.com/leekgroup/derfinderHelper",
-    "Version": "1.46.0",
+    "URL": "https://github.com/leekgroup/derfinderHelper, https://leekgroup.github.io/derfinderHelper/",
+    "Version": "1.48.3",
     "VignetteBuilder": "knitr",
     "biocViews": [
         "DifferentialExpression",
@@ -42,9 +45,9 @@
         "Software"
     ],
     "dependencyCount": "13",
-    "git_branch": "RELEASE_3_23",
-    "git_last_commit": "0595ac3",
-    "git_last_commit_date": "2026-04-28",
+    "git_branch": "RELEASE_3_24",
+    "git_last_commit": "a962288",
+    "git_last_commit_date": "2026-12-15",
     "git_url": "https://git.bioconductor.org/packages/derfinderHelper",
     "hasINSTALL": false,
     "hasLICENSE": false,
@@ -53,14 +56,14 @@
     "importsMe": [
         "derfinder"
     ],
-    "mac.binary.big-sur-x86_64.ver": "bin/macosx/big-sur-x86_64/contrib/4.6/derfinderHelper_1.46.0.tgz",
-    "mac.binary.sonoma-arm64.ver": "bin/macosx/sonoma-arm64/contrib/4.6/derfinderHelper_1.46.0.tgz",
-    "source.ver": "src/contrib/derfinderHelper_1.46.0.tar.gz",
+    "mac.binary.big-sur-x86_64.ver": "bin/macosx/big-sur-x86_64/contrib/4.6/derfinderHelper_1.48.3.tgz",
+    "mac.binary.sonoma-arm64.ver": "bin/macosx/sonoma-arm64/contrib/4.6/derfinderHelper_1.48.3.tgz",
+    "source.ver": "src/contrib/derfinderHelper_1.48.3.tar.gz",
     "vignetteTitles": [
         "Introduction to derfinderHelper"
     ],
     "vignettes": [
         "vignettes/derfinderHelper/inst/doc/derfinderHelper.html"
     ],
-    "win.binary.ver": "bin/windows/contrib/4.6/derfinderHelper_1.46.0.zip"
+    "win.binary.ver": "bin/windows/contrib/4.6/derfinderHelper_1.48.3.zip"
 }

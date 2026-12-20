@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T16:08:16.250165Z",
+    "lastUpdate": "2026-11-29T02:31:21.594199Z",
     "license": "GPL-3.0",
     "name": "rprimer",
     "operatingSystem": [
@@ -46,11 +46,16 @@
         "Windows"
     ],
     "owner": "gh2biotools",
+    "publication": [
+        {
+            "doi": "10.1186/s12859-022-04781-0"
+        }
+    ],
     "toolType": [
         "Command-line tool",
         "Library"
     ],
     "version": [
-        "1.16.0"
+        "1.18.0"
     ]
 }

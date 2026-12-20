@@ -79,7 +79,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:44:57.933018Z",
+    "lastUpdate": "2026-12-13T01:48:14.792179Z",
     "license": "Artistic-2.0",
     "name": "lefser",
     "operatingSystem": [
@@ -98,6 +98,6 @@
         "Library"
     ],
     "version": [
-        "1.22.0"
+        "1.24.5"
     ]
 }

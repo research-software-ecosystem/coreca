@@ -7,52 +7,49 @@
     ],
     "credit": [
         {
-            "name": "Ahlam Mentag",
+            "name": "fnd: MetaRbolomics4Galaxy project"
+        },
+        {
+            "name": "Andrea Vicini",
             "typeEntity": "Person",
             "typeRole": [
-                "Contributor"
+                "Developer"
             ]
         },
         {
-            "name": "Guillaume Deflandre",
+            "name": "Gabriele Tomè",
             "typeEntity": "Person",
             "typeRole": [
-                "Contributor"
-            ]
-        },
-        {
-            "name": "Jan Stanstrup",
-            "typeEntity": "Person",
-            "typeRole": [
-                "Contributor"
+                "Developer"
             ]
         },
         {
             "name": "Johannes Rainer",
             "typeEntity": "Person",
             "typeRole": [
-                "Developer"
+                "Developer",
+                "Maintainer"
             ]
         },
         {
-            "name": "Laurent Gatto",
-            "typeEntity": "Person",
-            "typeRole": [
-                "Developer"
-            ]
-        },
-        {
-            "name": "Mar Garcia-Aloy",
+            "name": "Liesa Salzer",
             "typeEntity": "Person",
             "typeRole": [
                 "Contributor"
             ]
         },
         {
-            "name": "Nir Shahaf",
+            "name": "Michael Stravs",
             "typeEntity": "Person",
             "typeRole": [
                 "Contributor"
+            ]
+        },
+        {
+            "name": "Michael Witting",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer"
             ]
         },
         {
@@ -63,14 +60,21 @@
             ]
         },
         {
-            "name": "RforMassSpectrometry Package Maintainer",
+            "name": "Roger Gine",
             "typeEntity": "Person",
             "typeRole": [
-                "Maintainer"
+                "Developer"
             ]
         },
         {
             "name": "Sebastian Gibb",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer"
+            ]
+        },
+        {
+            "name": "William Kumler",
             "typeEntity": "Person",
             "typeRole": [
                 "Developer"
@@ -83,23 +87,23 @@
             "type": [
                 "User manual"
             ],
-            "url": "https://bioconductor.org/packages/Spectra"
+            "url": "https://bioconductor.org/packages/MetaboCoreUtils"
         }
     ],
     "download": [
         {
             "type": "Source code",
-            "url": "https://github.com/RforMassSpectrometry/Spectra"
+            "url": "https://github.com/RforMassSpectrometry/MetaboCoreUtils"
         }
     ],
     "editPermission": {
         "type": "private"
     },
-    "homepage": "https://bioconductor.org/packages/Spectra",
+    "homepage": "https://bioconductor.org/packages/MetaboCoreUtils",
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-23T08:57:53.118557Z",
+    "lastUpdate": "2026-12-20T01:14:00.471587Z",
     "license": "Artistic-2.0",
     "name": "MetaboCoreUtils",
     "operatingSystem": [
@@ -148,7 +152,7 @@
                         "name": "Witting M"
                     }
                 ],
-                "citationCount": 119,
+                "citationCount": 135,
                 "date": "2022-02-01T00:00:00Z",
                 "journal": "Metabolites",
                 "title": "A Modular and Expandable Ecosystem for Metabolomics Data Annotation in R."
@@ -162,6 +166,6 @@
         "Library"
     ],
     "version": [
-        "1.22.2"
+        "1.22.0"
     ]
 }

@@ -21,7 +21,7 @@ bib:
 - key: doi
   value: 10.1093/bioinformatics/btr011
 popcon:
-- insts: 159
-  olde: 112
-  recent: 39
-  vote: 8
+- insts: 160
+  olde: 113
+  recent: 31
+  vote: 16

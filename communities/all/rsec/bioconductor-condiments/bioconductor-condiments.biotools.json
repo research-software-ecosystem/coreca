@@ -53,7 +53,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:39:56.958160Z",
+    "lastUpdate": "2026-11-29T01:44:48.695433Z",
     "license": "MIT",
     "name": "condiments",
     "operatingSystem": [
@@ -72,6 +72,6 @@
         "Library"
     ],
     "version": [
-        "1.20.0"
+        "1.22.0"
     ]
 }

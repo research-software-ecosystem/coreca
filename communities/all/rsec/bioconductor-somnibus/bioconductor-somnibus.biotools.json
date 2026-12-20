@@ -67,7 +67,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:52:32.653816Z",
+    "lastUpdate": "2026-11-29T02:39:47.845660Z",
     "license": "MIT",
     "name": "SOMNiBUS",
     "operatingSystem": [
@@ -86,6 +86,6 @@
         "Library"
     ],
     "version": [
-        "1.20.0"
+        "1.22.0"
     ]
 }

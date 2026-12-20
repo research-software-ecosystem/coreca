@@ -28,7 +28,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/switchBox_1.48.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/switchBox_1.50.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -39,7 +39,7 @@
             "input": [
                 {
                     "data": {
-                        "term": "Gene expression data",
+                        "term": "Expression data",
                         "uri": "http://edamontology.org/data_2603"
                     },
                     "format": [
@@ -76,7 +76,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:10:54.726383Z",
+    "lastUpdate": "2026-11-29T04:17:50.399146Z",
     "license": "GPL-2.0",
     "name": "switchBox",
     "operatingSystem": [
@@ -109,6 +109,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.48.0"
+        "1.50.0"
     ]
 }

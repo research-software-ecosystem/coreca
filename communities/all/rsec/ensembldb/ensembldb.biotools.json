@@ -55,7 +55,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:12:49.672898Z",
+    "lastUpdate": "2026-11-29T03:12:28.815425Z",
     "license": "LGPL-2.0-or-later",
     "link": [
         {
@@ -95,6 +95,6 @@
     ],
     "validated": 1,
     "version": [
-        "2.36.1"
+        "2.38.0"
     ]
 }

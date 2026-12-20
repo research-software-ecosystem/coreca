@@ -24,7 +24,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/branchpointer_1.38.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/branchpointer_1.40.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -34,7 +34,7 @@
         {
             "operation": [
                 {
-                    "term": "Splicing model analysis",
+                    "term": "Splicing analysis",
                     "uri": "http://edamontology.org/operation_2499"
                 }
             ]
@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:34:16.148875Z",
+    "lastUpdate": "2026-11-29T02:52:30.874986Z",
     "license": "BSD-3-Clause",
     "name": "Branchpointer",
     "operatingSystem": [
@@ -85,6 +85,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.38.0"
+        "1.40.0"
     ]
 }

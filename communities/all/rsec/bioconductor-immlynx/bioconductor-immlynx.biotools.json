@@ -21,23 +21,31 @@
             "type": [
                 "User manual"
             ],
-            "url": "https://bioconductor.org/packages/immLynx"
+            "url": "https://bioconductor.org/packages/immGLIPH"
         }
     ],
     "download": [
         {
             "type": "Source code",
-            "url": "https://github.com/BorchLab/immLynx/"
+            "url": "https://github.com/BorchLab/immApex"
+        },
+        {
+            "type": "Source code",
+            "url": "https://github.com/BorchLab/immGLIPH"
+        },
+        {
+            "type": "Source code",
+            "url": "https://github.com/BorchLab/scRepertoire"
         }
     ],
     "editPermission": {
         "type": "private"
     },
-    "homepage": "https://bioconductor.org/packages/immLynx",
+    "homepage": "https://bioconductor.org/packages/immGLIPH",
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:44:18.790102Z",
+    "lastUpdate": "2026-12-13T01:47:49.998884Z",
     "license": "MIT",
     "name": "immLynx",
     "operatingSystem": [
@@ -48,7 +56,13 @@
     "owner": "gh2biotools",
     "publication": [
         {
-            "doi": "10.18129/B9.bioc.immLynx"
+            "doi": "10.1038/nature22976"
+        },
+        {
+            "doi": "10.1038/s41587-020-0505-4"
+        },
+        {
+            "doi": "10.3389/fimmu.2026.1916535"
         }
     ],
     "toolType": [

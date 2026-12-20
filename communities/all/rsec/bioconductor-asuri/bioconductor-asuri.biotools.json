@@ -86,7 +86,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:14:45.431086Z",
+    "lastUpdate": "2026-11-29T01:38:44.022307Z",
     "license": "LGPL-3.0",
     "name": "asuri",
     "operatingSystem": [
@@ -105,6 +105,6 @@
         "Library"
     ],
     "version": [
-        "1.0.0"
+        "1.2.0"
     ]
 }

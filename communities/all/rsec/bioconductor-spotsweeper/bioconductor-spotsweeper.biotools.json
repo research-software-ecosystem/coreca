@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-16T11:27:45.535391Z",
+    "lastUpdate": "2026-11-29T02:42:18.886574Z",
     "license": "MIT",
     "name": "SpotSweeper",
     "operatingSystem": [
@@ -73,6 +73,6 @@
         "Library"
     ],
     "version": [
-        "1.8.0"
+        "1.10.0"
     ]
 }

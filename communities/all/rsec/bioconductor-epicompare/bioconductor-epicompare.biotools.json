@@ -78,7 +78,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:19:21.147459Z",
+    "lastUpdate": "2026-11-29T01:50:31.861094Z",
     "license": "GPL-3.0",
     "name": "EpiCompare",
     "operatingSystem": [
@@ -97,6 +97,6 @@
         "Library"
     ],
     "version": [
-        "1.16.0"
+        "1.18.0"
     ]
 }

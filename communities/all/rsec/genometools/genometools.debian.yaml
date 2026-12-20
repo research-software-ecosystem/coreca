@@ -2,7 +2,7 @@ package: genometools
 distribution: debian
 release: sid
 component: main
-version: 1.6.6+ds
+version: 1.6.7+ds
 source: genometools
 homepage: http://genometools.org
 license: unknown
@@ -27,6 +27,6 @@ tags:
 - tag: uitoolkit::ncurses
 popcon:
 - insts: 151
-  olde: 113
+  olde: 109
   recent: 32
-  vote: 6
+  vote: 10

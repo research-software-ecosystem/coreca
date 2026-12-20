@@ -234,7 +234,7 @@
     "language": [
         "JavaScript"
     ],
-    "lastUpdate": "2026-08-30T02:24:26.431250Z",
+    "lastUpdate": "2026-11-29T03:46:40.916138Z",
     "license": "GPL-2.0-or-later",
     "link": [
         {
@@ -299,6 +299,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.44.1"
+        "1.46.0"
     ]
 }

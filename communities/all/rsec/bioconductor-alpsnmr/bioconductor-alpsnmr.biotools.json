@@ -96,7 +96,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:53:11.250291Z",
+    "lastUpdate": "2026-11-29T01:37:07.754504Z",
     "license": "MIT",
     "name": "AlpsNMR",
     "operatingSystem": [
@@ -115,6 +115,6 @@
         "Library"
     ],
     "version": [
-        "4.14.0"
+        "4.16.0"
     ]
 }

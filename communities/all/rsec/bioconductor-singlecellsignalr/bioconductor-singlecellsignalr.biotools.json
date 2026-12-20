@@ -43,7 +43,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:31:30.013807Z",
+    "lastUpdate": "2026-11-29T02:38:48.782113Z",
     "name": "SingleCellSignalR",
     "operatingSystem": [
         "Linux",
@@ -61,6 +61,6 @@
         "Library"
     ],
     "version": [
-        "2.2.0"
+        "2.4.0"
     ]
 }

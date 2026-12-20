@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/DNABarcodes_1.42.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/DNABarcodes_1.44.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -32,7 +32,7 @@
         {
             "operation": [
                 {
-                    "term": "Community profiling",
+                    "term": "DNA barcoding",
                     "uri": "http://edamontology.org/operation_3200"
                 }
             ]
@@ -42,7 +42,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-30T22:16:25.717105Z",
+    "lastUpdate": "2026-11-29T03:08:54.258911Z",
     "license": "GPL-2.0",
     "name": "DNABarcodes",
     "operatingSystem": [
@@ -63,6 +63,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.42.0"
+        "1.44.0"
     ]
 }

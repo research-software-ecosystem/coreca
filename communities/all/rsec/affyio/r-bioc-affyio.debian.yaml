@@ -2,7 +2,7 @@ package: r-bioc-affyio
 distribution: debian
 release: sid
 component: main
-version: 1.82.0
+version: 1.84.0
 source: r-bioc-affyio
 homepage: https://bioconductor.org/packages/affyio/
 license: unknown
@@ -16,7 +16,8 @@ registries:
 - entry: bioconductor-affyio
   name: conda:bioconda
 popcon:
-- insts: 1222
-  olde: 966
+- insts: 1240
+  nofiles: 1
+  olde: 993
   recent: 102
-  vote: 154
+  vote: 144

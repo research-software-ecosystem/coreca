@@ -64,7 +64,7 @@
             "input": [
                 {
                     "data": {
-                        "term": "Gene expression data",
+                        "term": "Expression data",
                         "uri": "http://edamontology.org/data_2603"
                     }
                 }
@@ -107,7 +107,7 @@
     "language": [
         "Python"
     ],
-    "lastUpdate": "2026-09-01T07:09:38.641224Z",
+    "lastUpdate": "2026-11-29T04:14:39.511442Z",
     "license": "MIT",
     "maturity": "Mature",
     "name": "SpatialDE",
@@ -148,6 +148,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.18.0"
+        "1.20.0"
     ]
 }

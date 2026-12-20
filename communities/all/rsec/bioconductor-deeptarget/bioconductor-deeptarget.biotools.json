@@ -41,7 +41,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/DeepTarget_1.6.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/DeepTarget_1.8.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:18:20.421038Z",
+    "lastUpdate": "2026-11-29T01:47:57.885471Z",
     "license": "GPL-2.0",
     "name": "DeepTarget",
     "operatingSystem": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.6.0"
+        "1.8.0"
     ]
 }

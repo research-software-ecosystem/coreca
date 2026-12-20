@@ -47,7 +47,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:20:44.051662Z",
+    "lastUpdate": "2026-11-29T01:54:26.441519Z",
     "name": "genomicInstability",
     "operatingSystem": [
         "Linux",
@@ -65,6 +65,6 @@
         "Library"
     ],
     "version": [
-        "1.18.0"
+        "1.20.0"
     ]
 }

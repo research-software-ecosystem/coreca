@@ -45,7 +45,7 @@
         {
             "operation": [
                 {
-                    "term": "Differential gene expression analysis",
+                    "term": "Differential gene expression profiling",
                     "uri": "http://edamontology.org/operation_3223"
                 },
                 {
@@ -67,7 +67,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:58:38.286616Z",
+    "lastUpdate": "2026-11-29T03:48:47.510915Z",
     "license": "GPL-2.0",
     "name": "NBAMSeq",
     "owner": "Niclaskn",
@@ -102,6 +102,6 @@
         }
     ],
     "version": [
-        "1.28.0"
+        "1.30.0"
     ]
 }

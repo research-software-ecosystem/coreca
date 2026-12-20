@@ -51,7 +51,7 @@
         {
             "operation": [
                 {
-                    "term": "Gene expression correlation",
+                    "term": "Expression correlation analysis",
                     "uri": "http://edamontology.org/operation_3463"
                 }
             ]
@@ -61,7 +61,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:46:11.001330Z",
+    "lastUpdate": "2026-11-29T03:21:01.519995Z",
     "license": "GPL-2.0",
     "name": "GeneExpressionSignature",
     "operatingSystem": [
@@ -91,6 +91,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.58.0"
+        "1.60.0"
     ]
 }

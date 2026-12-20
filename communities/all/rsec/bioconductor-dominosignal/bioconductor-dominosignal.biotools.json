@@ -79,7 +79,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T16:06:15.090192Z",
+    "lastUpdate": "2026-11-29T01:49:28.657385Z",
     "license": "GPL-3.0",
     "name": "dominoSignal",
     "operatingSystem": [
@@ -91,6 +91,9 @@
     "publication": [
         {
             "doi": "10.1038/s41551-021-00770-5"
+        },
+        {
+            "doi": "10.1093/bioinformatics/btag089"
         }
     ],
     "toolType": [
@@ -98,6 +101,6 @@
         "Library"
     ],
     "version": [
-        "1.6.0"
+        "2.0.0"
     ]
 }

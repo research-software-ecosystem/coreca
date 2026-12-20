@@ -2,7 +2,7 @@ package: r-bioc-biocgenerics
 distribution: debian
 release: sid
 component: main
-version: 0.58.1
+version: 0.60.1
 source: r-bioc-biocgenerics
 homepage: https://bioconductor.org/packages/BiocGenerics/
 license: unknown
@@ -17,8 +17,8 @@ bib:
 - key: doi
   value: 10.1038/nmeth.3252
 popcon:
-- insts: 1623
-  nofiles: 1
-  olde: 1282
-  recent: 121
-  vote: 219
+- insts: 1637
+  nofiles: 2
+  olde: 1305
+  recent: 124
+  vote: 206

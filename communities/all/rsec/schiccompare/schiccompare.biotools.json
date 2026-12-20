@@ -62,7 +62,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-16T11:31:24.168565Z",
+    "lastUpdate": "2026-11-29T04:08:29.713265Z",
     "license": "MIT",
     "name": "scHiCcompare",
     "owner": "pub2tools2024",
@@ -86,6 +86,6 @@
         }
     ],
     "version": [
-        "1.4.0"
+        "1.6.0"
     ]
 }

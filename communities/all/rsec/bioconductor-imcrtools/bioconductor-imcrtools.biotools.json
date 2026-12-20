@@ -93,7 +93,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:22:14.291065Z",
+    "lastUpdate": "2026-11-29T01:58:02.351628Z",
     "license": "GPL-3.0",
     "name": "imcRtools",
     "operatingSystem": [
@@ -112,6 +112,6 @@
         "Library"
     ],
     "version": [
-        "1.18.1"
+        "1.20.0"
     ]
 }

@@ -32,7 +32,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/rfaRm_1.24.1.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/rfaRm_1.26.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -64,7 +64,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:04:47.625884Z",
+    "lastUpdate": "2026-11-29T04:03:40.309481Z",
     "license": "GPL-3.0",
     "link": [
         {
@@ -108,6 +108,6 @@
         }
     ],
     "version": [
-        "1.24.1"
+        "1.26.0"
     ]
 }

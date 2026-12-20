@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/viper_1.46.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/viper_1.48.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -53,7 +53,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-30T22:24:58.388720Z",
+    "lastUpdate": "2026-11-29T04:26:34.286192Z",
     "maturity": "Mature",
     "name": "viper",
     "operatingSystem": [
@@ -90,6 +90,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.46.0"
+        "1.48.0"
     ]
 }

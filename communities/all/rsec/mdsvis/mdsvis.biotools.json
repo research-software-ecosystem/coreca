@@ -76,7 +76,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:54:38.140484Z",
+    "lastUpdate": "2026-11-29T03:40:58.920505Z",
     "license": "GPL-3.0",
     "name": "MDSvis",
     "owner": "pub2tools2024",
@@ -100,6 +100,6 @@
         }
     ],
     "version": [
-        "1.0.0"
+        "1.2.0"
     ]
 }

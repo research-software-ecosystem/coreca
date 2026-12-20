@@ -40,7 +40,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/CTDquerier_2.20.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/CTDquerier_2.22.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -50,7 +50,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:17:54.157349Z",
+    "lastUpdate": "2026-11-29T01:46:11.509457Z",
     "license": "MIT",
     "name": "CTDquerier",
     "operatingSystem": [
@@ -69,6 +69,6 @@
         "Library"
     ],
     "version": [
-        "2.20.0"
+        "2.22.0"
     ]
 }

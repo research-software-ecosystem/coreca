@@ -21,11 +21,11 @@
         "utils"
     ],
     "License": "Artistic-2.0",
-    "MD5sum": "c79c75d393ed0e6fc7d013493a1fdec5",
+    "MD5sum": "bfc2d32b44c23da3f214d4ca064e3300",
     "Maintainer": "Leonardo Collado-Torres <lcolladotor@gmail.com>",
     "NeedsCompilation": "no",
     "Package": "recount3",
-    "Rank": 306,
+    "Rank": 309,
     "Rfiles": [
         "vignettes/recount3/inst/doc/recount3-quickstart.R"
     ],
@@ -42,7 +42,7 @@
     ],
     "Title": "Explore and download data from the recount3 project",
     "URL": "https://github.com/LieberInstitute/recount3",
-    "Version": "1.22.0",
+    "Version": "1.23.0",
     "VignetteBuilder": "knitr",
     "biocViews": [
         "Coverage",
@@ -53,18 +53,18 @@
         "Sequencing",
         "Software"
     ],
-    "dependencyCount": "91",
-    "git_branch": "RELEASE_3_23",
-    "git_last_commit": "152cd18",
+    "dependencyCount": "96",
+    "git_branch": "devel",
+    "git_last_commit": "454e04a",
     "git_last_commit_date": "2026-04-28",
     "git_url": "https://git.bioconductor.org/packages/recount3",
     "hasINSTALL": false,
     "hasLICENSE": false,
     "hasNEWS": true,
     "hasREADME": false,
-    "mac.binary.big-sur-x86_64.ver": "bin/macosx/big-sur-x86_64/contrib/4.6/recount3_1.22.0.tgz",
-    "mac.binary.sonoma-arm64.ver": "bin/macosx/sonoma-arm64/contrib/4.6/recount3_1.22.0.tgz",
-    "source.ver": "src/contrib/recount3_1.22.0.tar.gz",
+    "mac.binary.big-sur-x86_64.ver": "bin/macosx/big-sur-x86_64/contrib/4.6/recount3_1.24.21.tgz",
+    "mac.binary.sonoma-arm64.ver": "bin/macosx/sonoma-arm64/contrib/4.6/recount3_1.24.21.tgz",
+    "source.ver": "src/contrib/recount3_1.23.0.tar.gz",
     "suggestsMe": [
         "RNAseqQC"
     ],
@@ -74,5 +74,5 @@
     "vignettes": [
         "vignettes/recount3/inst/doc/recount3-quickstart.html"
     ],
-    "win.binary.ver": "bin/windows/contrib/4.6/recount3_1.22.0.zip"
+    "win.binary.ver": "bin/windows/contrib/4.6/recount3_1.24.21.zip"
 }

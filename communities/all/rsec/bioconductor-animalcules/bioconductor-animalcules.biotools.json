@@ -54,7 +54,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:37:15.379596Z",
+    "lastUpdate": "2026-11-29T01:37:16.672981Z",
     "license": "Artistic-2.0",
     "name": "animalcules",
     "operatingSystem": [
@@ -73,6 +73,6 @@
         "Library"
     ],
     "version": [
-        "1.28.0"
+        "1.30.0"
     ]
 }

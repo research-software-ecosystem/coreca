@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:53:54.310759Z",
+    "lastUpdate": "2026-11-29T02:44:53.608246Z",
     "license": "MIT",
     "name": "TADCompare",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.22.2"
+        "1.24.0"
     ]
 }

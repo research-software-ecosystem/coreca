@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:54:35.758419Z",
+    "lastUpdate": "2026-11-29T02:48:11.775485Z",
     "license": "Artistic-2.0",
     "name": "treeclimbR",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.8.0"
+        "1.10.0"
     ]
 }

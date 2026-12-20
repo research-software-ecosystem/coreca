@@ -17,7 +17,6 @@
             "name": "Guangchuang Yu",
             "typeEntity": "Person",
             "typeRole": [
-                "Contributor",
                 "Developer",
                 "Maintainer"
             ]
@@ -78,23 +77,23 @@
             "type": [
                 "User manual"
             ],
-            "url": "https://bioconductor.org/packages/epiSeeker"
+            "url": "https://bioconductor.org/packages/ChIPseeker"
         }
     ],
     "download": [
         {
             "type": "Source code",
-            "url": "https://github.com/YuLab-SMU/epiSeeker"
+            "url": "https://yulab-smu.top/contribution-knowledge-mining/"
         }
     ],
     "editPermission": {
         "type": "private"
     },
-    "homepage": "https://bioconductor.org/packages/epiSeeker",
+    "homepage": "https://bioconductor.org/packages/ChIPseeker",
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-22T22:38:15.519509Z",
+    "lastUpdate": "2026-12-20T01:11:08.906207Z",
     "license": "Artistic-2.0",
     "name": "ChIPseeker",
     "operatingSystem": [
@@ -178,6 +177,6 @@
         "Library"
     ],
     "version": [
-        "1.0.0"
+        "1.50.0"
     ]
 }

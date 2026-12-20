@@ -117,7 +117,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:59:02.980067Z",
+    "lastUpdate": "2026-11-29T03:27:52.666245Z",
     "license": "Artistic-2.0",
     "name": "Gviz",
     "operatingSystem": [
@@ -146,6 +146,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.56.0"
+        "1.58.0"
     ]
 }

@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-16T11:27:38.750499Z",
+    "lastUpdate": "2026-12-13T01:52:54.206245Z",
     "license": "GPL-2.0",
     "name": "smoppix",
     "operatingSystem": [
@@ -48,7 +48,7 @@
     "owner": "gh2biotools",
     "publication": [
         {
-            "doi": "10.1101/2025.05.20.654270"
+            "doi": "10.1186/s13059-026-03976-5"
         }
     ],
     "toolType": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.4.0"
+        "1.6.1"
     ]
 }

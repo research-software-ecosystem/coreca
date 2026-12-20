@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/RSVSim_1.52.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/RSVSim_1.54.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -42,7 +42,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:06:11.463480Z",
+    "lastUpdate": "2026-11-29T04:05:43.409184Z",
     "license": "LGPL-3.0",
     "name": "RSVSim",
     "operatingSystem": [
@@ -62,12 +62,12 @@
     ],
     "topic": [
         {
-            "term": "DNA structural variation",
+            "term": "Structural variation",
             "uri": "http://edamontology.org/topic_3175"
         }
     ],
     "validated": 1,
     "version": [
-        "1.52.0"
+        "1.54.0"
     ]
 }

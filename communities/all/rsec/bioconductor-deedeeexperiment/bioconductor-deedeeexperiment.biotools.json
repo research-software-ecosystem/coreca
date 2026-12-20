@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:40:49.321772Z",
+    "lastUpdate": "2026-11-29T01:47:54.189230Z",
     "license": "MIT",
     "name": "DeeDeeExperiment",
     "operatingSystem": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.2.0"
+        "1.4.0"
     ]
 }
