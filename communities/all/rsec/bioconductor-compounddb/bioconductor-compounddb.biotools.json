@@ -7,9 +7,6 @@
     ],
     "credit": [
         {
-            "name": "fnd: MetaRbolomics4Galaxy project"
-        },
-        {
             "name": "Andrea Vicini",
             "typeEntity": "Person",
             "typeRole": [
@@ -17,7 +14,7 @@
             ]
         },
         {
-            "name": "Gabriele Tomè",
+            "name": "Jan Stanstrup",
             "typeEntity": "Person",
             "typeRole": [
                 "Developer"
@@ -32,49 +29,21 @@
             ]
         },
         {
-            "name": "Liesa Salzer",
+            "name": "Josep M. Badia",
             "typeEntity": "Person",
             "typeRole": [
                 "Contributor"
             ]
         },
         {
-            "name": "Michael Stravs",
+            "name": "Prateek Arora",
             "typeEntity": "Person",
             "typeRole": [
                 "Contributor"
-            ]
-        },
-        {
-            "name": "Michael Witting",
-            "typeEntity": "Person",
-            "typeRole": [
-                "Developer"
-            ]
-        },
-        {
-            "name": "Philippine Louail",
-            "typeEntity": "Person",
-            "typeRole": [
-                "Developer"
             ]
         },
         {
             "name": "Roger Gine",
-            "typeEntity": "Person",
-            "typeRole": [
-                "Developer"
-            ]
-        },
-        {
-            "name": "Sebastian Gibb",
-            "typeEntity": "Person",
-            "typeRole": [
-                "Developer"
-            ]
-        },
-        {
-            "name": "William Kumler",
             "typeEntity": "Person",
             "typeRole": [
                 "Developer"
@@ -87,23 +56,23 @@
             "type": [
                 "User manual"
             ],
-            "url": "https://bioconductor.org/packages/MetaboCoreUtils"
+            "url": "https://bioconductor.org/packages/CompoundDb"
         }
     ],
     "download": [
         {
             "type": "Source code",
-            "url": "https://github.com/RforMassSpectrometry/MetaboCoreUtils"
+            "url": "https://github.com/RforMassSpectrometry/CompoundDb"
         }
     ],
     "editPermission": {
         "type": "private"
     },
-    "homepage": "https://bioconductor.org/packages/MetaboCoreUtils",
+    "homepage": "https://bioconductor.org/packages/CompoundDb",
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-23T08:55:35.221013Z",
+    "lastUpdate": "2026-12-20T01:11:20.627729Z",
     "license": "Artistic-2.0",
     "name": "CompoundDb",
     "operatingSystem": [
@@ -152,7 +121,7 @@
                         "name": "Witting M"
                     }
                 ],
-                "citationCount": 119,
+                "citationCount": 135,
                 "date": "2022-02-01T00:00:00Z",
                 "journal": "Metabolites",
                 "title": "A Modular and Expandable Ecosystem for Metabolomics Data Annotation in R."
@@ -166,6 +135,6 @@
         "Library"
     ],
     "version": [
-        "1.20.1"
+        "1.18.0"
     ]
 }

@@ -25,10 +25,10 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 2248,
+                            "cit_count": 2271,
                             "citations": [
                                 {
-                                    "count": 2,
+                                    "count": 3,
                                     "year": 2027
                                 },
                                 {
@@ -68,27 +68,27 @@
                                     "year": 2020
                                 },
                                 {
-                                    "count": 208,
+                                    "count": 209,
                                     "year": 2021
                                 },
                                 {
-                                    "count": 248,
+                                    "count": 249,
                                     "year": 2023
                                 },
                                 {
-                                    "count": 253,
+                                    "count": 254,
                                     "year": 2022
                                 },
                                 {
-                                    "count": 260,
-                                    "year": 2026
-                                },
-                                {
-                                    "count": 269,
+                                    "count": 270,
                                     "year": 2024
                                 },
                                 {
-                                    "count": 352,
+                                    "count": 274,
+                                    "year": 2026
+                                },
+                                {
+                                    "count": 356,
                                     "year": 2025
                                 }
                             ],
@@ -161,8 +161,12 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 344,
+                            "cit_count": 348,
                             "citations": [
+                                {
+                                    "count": 1,
+                                    "year": -1
+                                },
                                 {
                                     "count": 11,
                                     "year": 2011
@@ -176,7 +180,7 @@
                                     "year": 2018
                                 },
                                 {
-                                    "count": 18,
+                                    "count": 19,
                                     "year": 2013
                                 },
                                 {
@@ -196,12 +200,12 @@
                                     "year": 2019
                                 },
                                 {
-                                    "count": 21,
-                                    "year": 2020
+                                    "count": 22,
+                                    "year": 2014
                                 },
                                 {
                                     "count": 22,
-                                    "year": 2014
+                                    "year": 2020
                                 },
                                 {
                                     "count": 22,
@@ -212,12 +216,12 @@
                                     "year": 2023
                                 },
                                 {
-                                    "count": 27,
-                                    "year": 2022
+                                    "count": 28,
+                                    "year": 2015
                                 },
                                 {
                                     "count": 28,
-                                    "year": 2015
+                                    "year": 2022
                                 },
                                 {
                                     "count": 30,
@@ -278,7 +282,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1054,
+                            "cit_count": 1068,
                             "citations": [
                                 {
                                     "count": 1,
@@ -305,10 +309,6 @@
                                     "year": 2014
                                 },
                                 {
-                                    "count": 54,
-                                    "year": 2026
-                                },
-                                {
                                     "count": 55,
                                     "year": 2013
                                 },
@@ -321,6 +321,10 @@
                                     "year": 2016
                                 },
                                 {
+                                    "count": 65,
+                                    "year": 2026
+                                },
+                                {
                                     "count": 69,
                                     "year": 2018
                                 },
@@ -329,7 +333,7 @@
                                     "year": 2017
                                 },
                                 {
-                                    "count": 74,
+                                    "count": 75,
                                     "year": 2023
                                 },
                                 {
@@ -345,15 +349,15 @@
                                     "year": 2019
                                 },
                                 {
-                                    "count": 85,
-                                    "year": 2024
-                                },
-                                {
                                     "count": 86,
                                     "year": 2021
                                 },
                                 {
                                     "count": 86,
+                                    "year": 2024
+                                },
+                                {
+                                    "count": 87,
                                     "year": 2022
                                 }
                             ],
@@ -387,10 +391,10 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 2248,
+                            "cit_count": 2271,
                             "citations": [
                                 {
-                                    "count": 2,
+                                    "count": 3,
                                     "year": 2027
                                 },
                                 {
@@ -430,27 +434,508 @@
                                     "year": 2020
                                 },
                                 {
-                                    "count": 208,
+                                    "count": 209,
                                     "year": 2021
                                 },
                                 {
-                                    "count": 248,
+                                    "count": 249,
                                     "year": 2023
                                 },
                                 {
-                                    "count": 253,
+                                    "count": 254,
                                     "year": 2022
                                 },
                                 {
-                                    "count": 260,
-                                    "year": 2026
-                                },
-                                {
-                                    "count": 269,
+                                    "count": 270,
                                     "year": 2024
                                 },
                                 {
-                                    "count": 352,
+                                    "count": 274,
+                                    "year": 2026
+                                },
+                                {
+                                    "count": 356,
+                                    "year": 2025
+                                }
+                            ],
+                            "doi": "10.1038/nbt.2377",
+                            "pmcid": "PMC3471674",
+                            "pmid": "23051804",
+                            "ref_count": 14,
+                            "refs": [
+                                {
+                                    "count": 1,
+                                    "year": 2003
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2009
+                                },
+                                {
+                                    "count": 2,
+                                    "year": 2004
+                                },
+                                {
+                                    "count": 3,
+                                    "year": 2010
+                                },
+                                {
+                                    "count": 3,
+                                    "year": 2011
+                                },
+                                {
+                                    "count": 4,
+                                    "year": 2008
+                                }
+                            ],
+                            "title": "A cross-platform toolkit for mass spectrometry and proteomics.",
+                            "year": 2012
+                        }
+                    ]
+                },
+                {
+                    "entries": [
+                        {
+                            "cit_count": 293,
+                            "citations": [
+                                {
+                                    "count": 1,
+                                    "year": -1
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2004
+                                },
+                                {
+                                    "count": 3,
+                                    "year": 2026
+                                },
+                                {
+                                    "count": 5,
+                                    "year": 2005
+                                },
+                                {
+                                    "count": 5,
+                                    "year": 2024
+                                },
+                                {
+                                    "count": 5,
+                                    "year": 2025
+                                },
+                                {
+                                    "count": 6,
+                                    "year": 2023
+                                },
+                                {
+                                    "count": 7,
+                                    "year": 2020
+                                },
+                                {
+                                    "count": 8,
+                                    "year": 2021
+                                },
+                                {
+                                    "count": 9,
+                                    "year": 2016
+                                },
+                                {
+                                    "count": 9,
+                                    "year": 2018
+                                },
+                                {
+                                    "count": 9,
+                                    "year": 2019
+                                },
+                                {
+                                    "count": 10,
+                                    "year": 2022
+                                },
+                                {
+                                    "count": 12,
+                                    "year": 2006
+                                },
+                                {
+                                    "count": 12,
+                                    "year": 2007
+                                },
+                                {
+                                    "count": 16,
+                                    "year": 2014
+                                },
+                                {
+                                    "count": 17,
+                                    "year": 2017
+                                },
+                                {
+                                    "count": 18,
+                                    "year": 2015
+                                },
+                                {
+                                    "count": 20,
+                                    "year": 2012
+                                },
+                                {
+                                    "count": 21,
+                                    "year": 2010
+                                },
+                                {
+                                    "count": 22,
+                                    "year": 2009
+                                },
+                                {
+                                    "count": 24,
+                                    "year": 2013
+                                },
+                                {
+                                    "count": 25,
+                                    "year": 2008
+                                },
+                                {
+                                    "count": 28,
+                                    "year": 2011
+                                }
+                            ],
+                            "doi": "10.1038/nbt1031",
+                            "pmid": "15529173",
+                            "ref_count": 15,
+                            "refs": [
+                                {
+                                    "count": 1,
+                                    "year": 1994
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2001
+                                },
+                                {
+                                    "count": 2,
+                                    "year": 1999
+                                },
+                                {
+                                    "count": 2,
+                                    "year": 2004
+                                },
+                                {
+                                    "count": 3,
+                                    "year": 2002
+                                },
+                                {
+                                    "count": 6,
+                                    "year": 2003
+                                }
+                            ],
+                            "title": "A common open representation of mass spectrometry data and its application to proteomics research.",
+                            "year": 2004
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "@id": "https://openebench.bsc.es/monitor/metrics/biotools:idconvert:2.48.0/cmd/bioconductor.org",
+        "@license": "https://creativecommons.org/licenses/by/4.0/",
+        "@nmsp": "biotools",
+        "@type": "metrics",
+        "project": {
+            "publications": [
+                {
+                    "entries": [
+                        {
+                            "cit_count": 348,
+                            "citations": [
+                                {
+                                    "count": 1,
+                                    "year": -1
+                                },
+                                {
+                                    "count": 11,
+                                    "year": 2011
+                                },
+                                {
+                                    "count": 14,
+                                    "year": 2016
+                                },
+                                {
+                                    "count": 16,
+                                    "year": 2018
+                                },
+                                {
+                                    "count": 19,
+                                    "year": 2013
+                                },
+                                {
+                                    "count": 19,
+                                    "year": 2026
+                                },
+                                {
+                                    "count": 20,
+                                    "year": 2017
+                                },
+                                {
+                                    "count": 21,
+                                    "year": 2012
+                                },
+                                {
+                                    "count": 21,
+                                    "year": 2019
+                                },
+                                {
+                                    "count": 22,
+                                    "year": 2014
+                                },
+                                {
+                                    "count": 22,
+                                    "year": 2020
+                                },
+                                {
+                                    "count": 22,
+                                    "year": 2024
+                                },
+                                {
+                                    "count": 24,
+                                    "year": 2023
+                                },
+                                {
+                                    "count": 28,
+                                    "year": 2015
+                                },
+                                {
+                                    "count": 28,
+                                    "year": 2022
+                                },
+                                {
+                                    "count": 30,
+                                    "year": 2021
+                                },
+                                {
+                                    "count": 30,
+                                    "year": 2025
+                                }
+                            ],
+                            "doi": "10.1074/mcp.R110.000133",
+                            "pmcid": "PMC3013463",
+                            "pmid": "20716697",
+                            "ref_count": 33,
+                            "refs": [
+                                {
+                                    "count": 1,
+                                    "year": -1
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2003
+                                },
+                                {
+                                    "count": 2,
+                                    "year": 2006
+                                },
+                                {
+                                    "count": 3,
+                                    "year": 2004
+                                },
+                                {
+                                    "count": 3,
+                                    "year": 2005
+                                },
+                                {
+                                    "count": 3,
+                                    "year": 2009
+                                },
+                                {
+                                    "count": 4,
+                                    "year": 2010
+                                },
+                                {
+                                    "count": 8,
+                                    "year": 2007
+                                },
+                                {
+                                    "count": 8,
+                                    "year": 2008
+                                }
+                            ],
+                            "title": "mzML--a community standard for mass spectrometry data.",
+                            "year": 2010
+                        }
+                    ]
+                },
+                {
+                    "entries": [
+                        {
+                            "cit_count": 1068,
+                            "citations": [
+                                {
+                                    "count": 1,
+                                    "year": 2027
+                                },
+                                {
+                                    "count": 8,
+                                    "year": 2009
+                                },
+                                {
+                                    "count": 9,
+                                    "year": 2010
+                                },
+                                {
+                                    "count": 16,
+                                    "year": 2011
+                                },
+                                {
+                                    "count": 34,
+                                    "year": 2012
+                                },
+                                {
+                                    "count": 54,
+                                    "year": 2014
+                                },
+                                {
+                                    "count": 55,
+                                    "year": 2013
+                                },
+                                {
+                                    "count": 55,
+                                    "year": 2015
+                                },
+                                {
+                                    "count": 55,
+                                    "year": 2016
+                                },
+                                {
+                                    "count": 65,
+                                    "year": 2026
+                                },
+                                {
+                                    "count": 69,
+                                    "year": 2018
+                                },
+                                {
+                                    "count": 73,
+                                    "year": 2017
+                                },
+                                {
+                                    "count": 75,
+                                    "year": 2023
+                                },
+                                {
+                                    "count": 79,
+                                    "year": 2020
+                                },
+                                {
+                                    "count": 79,
+                                    "year": 2025
+                                },
+                                {
+                                    "count": 82,
+                                    "year": 2019
+                                },
+                                {
+                                    "count": 86,
+                                    "year": 2021
+                                },
+                                {
+                                    "count": 86,
+                                    "year": 2024
+                                },
+                                {
+                                    "count": 87,
+                                    "year": 2022
+                                }
+                            ],
+                            "doi": "10.1093/bioinformatics/btn323",
+                            "pmcid": "PMC2732273",
+                            "pmid": "18606607",
+                            "ref_count": 5,
+                            "refs": [
+                                {
+                                    "count": 1,
+                                    "year": 2004
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2005
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2006
+                                },
+                                {
+                                    "count": 2,
+                                    "year": 2007
+                                }
+                            ],
+                            "title": "ProteoWizard: open source software for rapid proteomics tools development.",
+                            "year": 2008
+                        }
+                    ]
+                },
+                {
+                    "entries": [
+                        {
+                            "cit_count": 2271,
+                            "citations": [
+                                {
+                                    "count": 3,
+                                    "year": 2027
+                                },
+                                {
+                                    "count": 6,
+                                    "year": -1
+                                },
+                                {
+                                    "count": 18,
+                                    "year": 2013
+                                },
+                                {
+                                    "count": 38,
+                                    "year": 2014
+                                },
+                                {
+                                    "count": 53,
+                                    "year": 2015
+                                },
+                                {
+                                    "count": 64,
+                                    "year": 2017
+                                },
+                                {
+                                    "count": 69,
+                                    "year": 2016
+                                },
+                                {
+                                    "count": 87,
+                                    "year": 2018
+                                },
+                                {
+                                    "count": 149,
+                                    "year": 2019
+                                },
+                                {
+                                    "count": 172,
+                                    "year": 2020
+                                },
+                                {
+                                    "count": 209,
+                                    "year": 2021
+                                },
+                                {
+                                    "count": 249,
+                                    "year": 2023
+                                },
+                                {
+                                    "count": 254,
+                                    "year": 2022
+                                },
+                                {
+                                    "count": 270,
+                                    "year": 2024
+                                },
+                                {
+                                    "count": 274,
+                                    "year": 2026
+                                },
+                                {
+                                    "count": 356,
                                     "year": 2025
                                 }
                             ],

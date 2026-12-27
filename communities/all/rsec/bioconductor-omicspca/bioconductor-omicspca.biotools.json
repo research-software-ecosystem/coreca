@@ -34,7 +34,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/OMICsPCA_1.30.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/OMICsPCA_1.31.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:26:00.944042Z",
+    "lastUpdate": "2026-11-29T02:13:13.373323Z",
     "license": "GPL-3.0",
     "name": "OMICsPCA",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.30.0"
+        "1.31.0"
     ]
 }

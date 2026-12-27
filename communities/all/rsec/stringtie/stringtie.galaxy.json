@@ -19,6 +19,9 @@
     "Homepage": "http://ccb.jhu.edu/software/stringtie/",
     "Latest_suite_conda_package_version": "3.0.3",
     "Number_of_tools_on_ChemFlow": 0,
+    "Number_of_tools_on_Codon_Harmonizer": 0,
+    "Number_of_tools_on_Galaxy@AuBi": 2,
+    "Number_of_tools_on_Galaxy@Pasteur": 0,
     "Number_of_tools_on_GalaxyTrakr": 2,
     "Number_of_tools_on_HCEMM_Galaxy": 2,
     "Number_of_tools_on_HyPhy_HIV_NGS_Tools": 0,
@@ -26,6 +29,7 @@
     "Number_of_tools_on_ImmPort_Galaxy": 0,
     "Number_of_tools_on_InteractoMIX": 0,
     "Number_of_tools_on_Lebanese_University_Galaxy": 0,
+    "Number_of_tools_on_MISSISSIPPI": 0,
     "Number_of_tools_on_Mandoiu_Lab": 0,
     "Number_of_tools_on_Oqtans": 2,
     "Number_of_tools_on_Palfinder": 0,
@@ -34,7 +38,7 @@
     "Number_of_tools_on_UseGalaxy.ca": 2,
     "Number_of_tools_on_UseGalaxy.cz": 2,
     "Number_of_tools_on_UseGalaxy.eu": 2,
-    "Number_of_tools_on_UseGalaxy.fr": 2,
+    "Number_of_tools_on_UseGalaxy.fr": 0,
     "Number_of_tools_on_UseGalaxy.no": 2,
     "Number_of_tools_on_UseGalaxy.org.au": 2,
     "Number_of_tools_on_UseGalaxy.org_(Main)": 2,
@@ -138,6 +142,18 @@
             "name": "qc_mapping_rna-seq"
         },
         {
+            "create_time": "2026-11-26",
+            "latest_version": "1",
+            "link": "https://usegalaxy.eu/published/workflow?id=446ea98654559043",
+            "name": "Maize workflow Part1 new"
+        },
+        {
+            "create_time": "2026-10-29",
+            "latest_version": "1",
+            "link": "https://usegalaxy.eu/published/workflow?id=bd79d8ee6188cb17",
+            "name": "RNA-Seq Analysis: Single-End Read Processing and Quantification (release v1.8)"
+        },
+        {
             "create_time": "2026-10-29",
             "latest_version": "1",
             "link": "https://usegalaxy.eu/published/workflow?id=a8cd0e28e2ac7f21",
@@ -148,12 +164,6 @@
             "latest_version": "3",
             "link": "https://usegalaxy.eu/published/workflow?id=ce7c411e0cf7fd8d",
             "name": "Psilocybin Workflow for Tutorial - Part 2 (fastp to lists)"
-        },
-        {
-            "create_time": "2026-10-29",
-            "latest_version": "1",
-            "link": "https://usegalaxy.eu/published/workflow?id=bd79d8ee6188cb17",
-            "name": "RNA-Seq Analysis: Single-End Read Processing and Quantification (release v1.8)"
         },
         {
             "create_time": "2026-10-22",
@@ -1031,7 +1041,7 @@
     "Suite_runs_(last_5_years)_(usegalaxy.org.au)": 27958,
     "Suite_runs_(last_5_years)_on_main_servers": 542271,
     "Suite_runs_(usegalaxy.eu)": 217287,
-    "Suite_runs_(usegalaxy.eu)_via_API": 250099,
+    "Suite_runs_(usegalaxy.eu)_via_API": 252407,
     "Suite_runs_(usegalaxy.fr)": 3787,
     "Suite_runs_(usegalaxy.org)": 446115,
     "Suite_runs_(usegalaxy.org.au)": 33201,

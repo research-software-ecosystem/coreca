@@ -8,6 +8,20 @@
     "cost": "Free of charge",
     "credit": [
         {
+            "name": "Annekathrin Nedwed",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer"
+            ]
+        },
+        {
+            "name": "Edoardo Filippi",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Contributor"
+            ]
+        },
+        {
             "name": "Federico Marini",
             "typeEntity": "Person",
             "typeRole": [
@@ -22,17 +36,13 @@
             "type": [
                 "User manual"
             ],
-            "url": "https://bioconductor.org/packages/ideal"
+            "url": "https://bioconductor.org/packages/GeneTonic"
         }
     ],
     "download": [
         {
             "type": "Source code",
-            "url": "https://federicomarini.github.io/ideal/"
-        },
-        {
-            "type": "Source code",
-            "url": "https://github.com/federicomarini/ideal"
+            "url": "https://github.com/federicomarini/GeneTonic"
         }
     ],
     "editPermission": {
@@ -72,11 +82,11 @@
             ]
         }
     ],
-    "homepage": "https://bioconductor.org/packages/ideal",
+    "homepage": "https://bioconductor.org/packages/GeneTonic",
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-23T09:09:24.313270Z",
+    "lastUpdate": "2026-12-20T01:24:14.170267Z",
     "license": "MIT",
     "link": [
         {
@@ -107,7 +117,30 @@
     "owner": "shadi.m",
     "publication": [
         {
-            "doi": "10.1186/s12859-020-03819-5"
+            "doi": "10.1186/s12859-021-04461-5",
+            "metadata": {
+                "abstract": "<h4>Background</h4>The interpretation of results from transcriptome profiling experiments via RNA sequencing (RNA-seq) can be a complex task, where the essential information is distributed among different tabular and list formats-normalized expression values, results from differential expression analysis, and results from functional enrichment analyses. A number of tools and databases are widely used for the purpose of identification of relevant functional patterns, yet often their contextualization within the data and results at hand is not straightforward, especially if these analytic components are not combined together efficiently.<h4>Results</h4>We developed the GeneTonic software package, which serves as a comprehensive toolkit for streamlining the interpretation of functional enrichment analyses, by fully leveraging the information of expression values in a differential expression context. GeneTonic is implemented in R and Shiny, leveraging packages that enable HTML-based interactive visualizations for executing drilldown tasks seamlessly, viewing the data at a level of increased detail. GeneTonic is integrated with the core classes of existing Bioconductor workflows, and can accept the output of many widely used tools for pathway analysis, making this approach applicable to a wide range of use cases. Users can effectively navigate interlinked components (otherwise available as flat text or spreadsheet tables), bookmark features of interest during the exploration sessions, and obtain at the end a tailored HTML report, thus combining the benefits of both interactivity and reproducibility.<h4>Conclusion</h4>GeneTonic is distributed as an R package in the Bioconductor project ( https://bioconductor.org/packages/GeneTonic/ ) under the MIT license. Offering both bird's-eye views of the components of transcriptome data analysis and the detailed inspection of single genes, individual signatures, and their relationships, GeneTonic aims at simplifying the process of interpretation of complex and compelling RNA-seq datasets for many researchers with different expertise profiles.",
+                "authors": [
+                    {
+                        "name": "Linke J"
+                    },
+                    {
+                        "name": "Ludt A"
+                    },
+                    {
+                        "name": "Marini F"
+                    },
+                    {
+                        "name": "Strauch K"
+                    }
+                ],
+                "citationCount": 43,
+                "date": "2021-12-01T00:00:00Z",
+                "journal": "BMC bioinformatics",
+                "title": "GeneTonic: an R/Bioconductor package for streamlining the interpretation of RNA-seq data."
+            },
+            "pmcid": "PMC8697502",
+            "pmid": "34949163"
         },
         {
             "doi": "10.1002/cpz1.411",
@@ -130,7 +163,7 @@
                         "name": "Ustjanzew A"
                     }
                 ],
-                "citationCount": 32,
+                "citationCount": 36,
                 "date": "2022-04-01T00:00:00Z",
                 "journal": "Current protocols",
                 "title": "Interactive and Reproducible Workflows for Exploring and Modeling RNA-seq Data with pcaExplorer, Ideal, and GeneTonic."
@@ -157,6 +190,6 @@
     ],
     "validated": 1,
     "version": [
-        "2.6.0"
+        "3.8.0"
     ]
 }

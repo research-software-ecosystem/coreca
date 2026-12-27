@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-22T21:26:08.863427Z",
+    "lastUpdate": "2026-11-29T02:03:16.923345Z",
     "license": "MIT",
     "name": "MEAT",
     "operatingSystem": [
@@ -58,6 +58,6 @@
         "Library"
     ],
     "version": [
-        "1.24.0"
+        "1.26.0"
     ]
 }

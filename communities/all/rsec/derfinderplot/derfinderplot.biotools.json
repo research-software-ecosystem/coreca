@@ -27,6 +27,13 @@
                 "Developer",
                 "Maintainer"
             ]
+        },
+        {
+            "name": "Nicholas Eagles",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Contributor"
+            ]
         }
     ],
     "description": "Helper package for speeding up the derfinder package when using multiple cores. This package is particularly useful when using BiocParallel and it helps reduce the time spent loading the full derfinder package when running the F-statistics calculation in parallel.",
@@ -35,13 +42,17 @@
             "type": [
                 "User manual"
             ],
-            "url": "https://bioconductor.org/packages/derfinderHelper"
+            "url": "https://bioconductor.org/packages/derfinderPlot"
         }
     ],
     "download": [
         {
             "type": "Source code",
-            "url": "https://github.com/leekgroup/derfinderHelper"
+            "url": "https://github.com/leekgroup/derfinderPlot"
+        },
+        {
+            "type": "Source code",
+            "url": "https://leekgroup.github.io/derfinderPlot/"
         }
     ],
     "editPermission": {
@@ -85,11 +96,11 @@
             ]
         }
     ],
-    "homepage": "https://bioconductor.org/packages/derfinderHelper",
+    "homepage": "https://bioconductor.org/packages/derfinderPlot",
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-23T09:05:25.162336Z",
+    "lastUpdate": "2026-12-20T01:20:34.276692Z",
     "license": "Artistic-2.0",
     "link": [
         {
@@ -108,7 +119,7 @@
     "owner": "bioconductor_import",
     "publication": [
         {
-            "doi": "10.18129/B9.bioc.derfinderHelper"
+            "doi": "10.18129/B9.bioc.derfinderPlot"
         },
         {
             "doi": "10.1093/nar/gkw852",
@@ -164,6 +175,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.46.0"
+        "1.48.4"
     ]
 }

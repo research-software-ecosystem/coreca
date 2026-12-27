@@ -148,7 +148,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1303,
+                            "cit_count": 1309,
                             "citations": [
                                 {
                                     "count": 1,
@@ -179,11 +179,11 @@
                                     "year": 2020
                                 },
                                 {
-                                    "count": 137,
+                                    "count": 136,
                                     "year": 2022
                                 },
                                 {
-                                    "count": 144,
+                                    "count": 145,
                                     "year": 2024
                                 },
                                 {
@@ -191,16 +191,16 @@
                                     "year": 2023
                                 },
                                 {
-                                    "count": 161,
+                                    "count": 166,
                                     "year": 2026
-                                },
-                                {
-                                    "count": 168,
-                                    "year": 2025
                                 },
                                 {
                                     "count": 169,
                                     "year": 2021
+                                },
+                                {
+                                    "count": 169,
+                                    "year": 2025
                                 }
                             ],
                             "doi": "10.1093/molbev/msw046",

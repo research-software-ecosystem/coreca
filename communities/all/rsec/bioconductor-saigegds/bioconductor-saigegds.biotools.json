@@ -7,14 +7,14 @@
     ],
     "credit": [
         {
-            "name": "J. Wade Davis",
+            "name": "Jean-loup Gailly and Mark Adler",
             "typeEntity": "Person",
             "typeRole": [
                 "Contributor"
             ]
         },
         {
-            "name": "Wei Zhou",
+            "name": "Stephanie Gogarten",
             "typeEntity": "Person",
             "typeRole": [
                 "Contributor"
@@ -27,6 +27,20 @@
                 "Developer",
                 "Maintainer"
             ]
+        },
+        {
+            "name": "Yann Collet",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Contributor"
+            ]
+        },
+        {
+            "name": "xz contributors",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Contributor"
+            ]
         }
     ],
     "description": "Scalable implementation of generalized mixed models with highly optimized C++ implementation and integration with Genomic Data Structure (GDS) files. It is designed for single variant tests and set-based aggregate tests in large-scale Phenome-wide Association Studies (PheWAS) with millions of variants and samples, controlling for sample structure and case-control imbalance. The implementation is based on the SAIGE R package (v0.45, Zhou et al. 2018 and Zhou et al. 2020), and it is extended to include the state-of-the-art ACAT-O set-based tests. Benchmarks show that SAIGEgds is significantly faster than the SAIGE R package. Optional OpenCL-based GPU acceleration is supported for the GRM cross-product computation in null model fitting and for GRM construction.",
@@ -35,24 +49,24 @@
             "type": [
                 "User manual"
             ],
-            "url": "https://bioconductor.org/packages/SAIGEgds"
+            "url": "https://bioconductor.org/packages/gdsfmt"
         }
     ],
     "download": [
         {
             "type": "Source code",
-            "url": "https://github.com/AbbVie-ComputationalGenomics/SAIGEgds"
+            "url": "https://github.com/zhengxwen/gdsfmt"
         }
     ],
     "editPermission": {
         "type": "private"
     },
-    "homepage": "https://bioconductor.org/packages/SAIGEgds",
+    "homepage": "https://bioconductor.org/packages/gdsfmt",
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-23T08:59:45.020370Z",
-    "license": "GPL-3.0",
+    "lastUpdate": "2026-12-20T01:15:55.308327Z",
+    "license": "LGPL-3.0",
     "name": "SAIGEgds",
     "operatingSystem": [
         "Linux",
@@ -62,75 +76,36 @@
     "owner": "gh2biotools",
     "publication": [
         {
-            "doi": "10.1038/s41588-018-0184-y",
+            "doi": "10.1093/bioinformatics/bts606",
             "metadata": {
-                "abstract": "In genome-wide association studies (GWAS) for thousands of phenotypes in large biobanks, most binary traits have substantially fewer cases than controls. Both of the widely used approaches, the linear mixed model and the recently proposed logistic mixed model, perform poorly; they produce large type I error rates when used to analyze unbalanced case-control phenotypes. Here we propose a scalable and accurate generalized mixed model association test that uses the saddlepoint approximation to calibrate the distribution of score test statistics. This method, SAIGE (Scalable and Accurate Implementation of GEneralized mixed model), provides accurate P values even when case-control ratios are extremely unbalanced. SAIGE uses state-of-art optimization strategies to reduce computational costs; hence, it is applicable to GWAS for thousands of phenotypes by large biobanks. Through the analysis of UK Biobank data of 408,961 samples from white British participants with European ancestry for > 1,400 binary phenotypes, we show that SAIGE can efficiently analyze large sample data, controlling for unbalanced case-control ratios and sample relatedness.",
+                "abstract": "Genome-wide association studies are widely used to investigate the genetic basis of diseases and traits, but they pose many computational challenges. We developed gdsfmt and SNPRelate (R packages for multi-core symmetric multiprocessing computer architectures) to accelerate two key computations on SNP data: principal component analysis (PCA) and relatedness analysis using identity-by-descent measures. The kernels of our algorithms are written in C/C++ and highly optimized. Benchmarks show the uniprocessor implementations of PCA and identity-by-descent are ∼8-50 times faster than the implementations provided in the popular EIGENSTRAT (v3.0) and PLINK (v1.07) programs, respectively, and can be sped up to 30-300-fold by using eight cores. SNPRelate can analyse tens of thousands of samples with millions of SNPs. For example, our package was used to perform PCA on 55 324 subjects from the 'Gene-Environment Association Studies' consortium studies.",
                 "authors": [
                     {
-                        "name": "Abecasis GR"
+                        "name": "Gogarten SM"
                     },
                     {
-                        "name": "Bastarache LA"
+                        "name": "Laurie C"
                     },
                     {
-                        "name": "Denny JC"
+                        "name": "Levine D"
                     },
                     {
-                        "name": "Dey R"
+                        "name": "Shen J"
                     },
                     {
-                        "name": "Fritsche LG"
+                        "name": "Weir BS"
                     },
                     {
-                        "name": "Gabrielsen ME"
-                    },
-                    {
-                        "name": "Gagliano SA"
-                    },
-                    {
-                        "name": "Gifford A"
-                    },
-                    {
-                        "name": "Hveem K"
-                    },
-                    {
-                        "name": "Kang HM"
-                    },
-                    {
-                        "name": "LeFaive J"
-                    },
-                    {
-                        "name": "Lee S"
-                    },
-                    {
-                        "name": "Lin M"
-                    },
-                    {
-                        "name": "Nielsen JB"
-                    },
-                    {
-                        "name": "VandeHaar P"
-                    },
-                    {
-                        "name": "Wei WQ"
-                    },
-                    {
-                        "name": "Willer CJ"
-                    },
-                    {
-                        "name": "Wolford BN"
-                    },
-                    {
-                        "name": "Zhou W"
+                        "name": "Zheng X"
                     }
                 ],
-                "citationCount": 1426,
-                "date": "2018-09-01T00:00:00Z",
-                "journal": "Nature genetics",
-                "title": "Efficiently controlling for case-control imbalance and sample relatedness in large-scale genetic association studies."
+                "citationCount": 2164,
+                "date": "2012-12-01T00:00:00Z",
+                "journal": "Bioinformatics (Oxford, England)",
+                "title": "A high-performance computing toolset for relatedness and principal component analysis of SNP data."
             },
-            "pmcid": "PMC6119127",
-            "pmid": "30104761"
+            "pmcid": "PMC3519454",
+            "pmid": "23060615"
         },
         {
             "doi": "10.1093/bioinformatics/btx145",
@@ -169,25 +144,6 @@
             },
             "pmcid": "PMC5860110",
             "pmid": "28334390"
-        },
-        {
-            "doi": "10.1093/bioinformatics/btaa731",
-            "metadata": {
-                "abstract": "<h4>Summary</h4>Phenome-wide association studies (PheWASs) are known to be a powerful tool in discovery and replication of genetic association studies. To reduce the computational burden of PheWAS in the large cohorts, such as the UK Biobank, the SAIGE method has been proposed to control for case-control imbalance and sample relatedness in a tractable manner. However, SAIGE is still computationally intensive when deployed in analyzing the associations of thousands of ICD10-coded phenotypes with whole-genome imputed genotype data. Here, we present a new high-performance statistical R package (SAIGEgds) for large-scale PheWAS using generalized linear mixed models. The package implements the SAIGE method in optimized C++ codes, taking advantage of sparse genotype dosages and integrating the efficient genomic data structure file format. Benchmarks using the UK Biobank White British genotype data (N ≈ 430 K) with coronary heart disease and simulated cases show that the implementation in SAIGEgds is 5-6 times faster than the SAIGE R package. When used in conjunction with high-performance computing clusters, SAIGEgds provides an efficient analysis pipeline for biobank-scale PheWAS.<h4>Availability and implementation</h4>https://bioconductor.org/packages/SAIGEgds; vignettes included.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-                "authors": [
-                    {
-                        "name": "Davis JW"
-                    },
-                    {
-                        "name": "Zheng X"
-                    }
-                ],
-                "citationCount": 35,
-                "date": "2021-05-01T00:00:00Z",
-                "journal": "Bioinformatics (Oxford, England)",
-                "title": "SAIGEgds-an efficient statistical tool for large-scale PheWAS with mixed models."
-            },
-            "pmid": "32898220"
         }
     ],
     "toolType": [
@@ -195,6 +151,6 @@
         "Library"
     ],
     "version": [
-        "2.12.0"
+        "1.50.1"
     ]
 }

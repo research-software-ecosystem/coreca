@@ -2,7 +2,7 @@ package: kalign
 distribution: debian
 release: sid
 component: main
-version: 3.6.0
+version: 4.0.0
 source: kalign
 homepage: https://msa.sbc.su.se/
 license: unknown
@@ -39,6 +39,6 @@ tags:
 - tag: works-with::TODO
 popcon:
 - insts: 266
-  olde: 206
-  recent: 44
-  vote: 16
+  olde: 208
+  recent: 41
+  vote: 17

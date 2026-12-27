@@ -15,7 +15,7 @@
             ]
         },
         {
-            "name": "Leonardo Schwarz",
+            "name": "Roger Gine Bertomeu",
             "typeEntity": "Person",
             "typeRole": [
                 "Contributor"
@@ -35,23 +35,23 @@
             "type": [
                 "User manual"
             ],
-            "url": "https://bioconductor.org/packages/rawrr"
+            "url": "https://bioconductor.org/packages/MsBackendRawFileReader"
         }
     ],
     "download": [
         {
             "type": "Source code",
-            "url": "https://github.com/fgcz/rawrr/"
+            "url": "https://github.com/fgcz/MsBackendRawFileReader"
         }
     ],
     "editPermission": {
         "type": "private"
     },
-    "homepage": "https://bioconductor.org/packages/rawrr",
+    "homepage": "https://bioconductor.org/packages/MsBackendRawFileReader",
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-23T08:58:15.564456Z",
+    "lastUpdate": "2026-12-20T01:14:26.029249Z",
     "license": "GPL-3.0",
     "name": "MsBackendRawFileReader",
     "operatingSystem": [

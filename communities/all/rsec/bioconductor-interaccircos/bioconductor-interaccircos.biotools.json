@@ -27,7 +27,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/interacCircos_1.22.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/interacCircos_1.24.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:22:23.889026Z",
+    "lastUpdate": "2026-11-29T01:58:30.070068Z",
     "license": "GPL-3.0",
     "name": "interacCircos",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.22.0"
+        "1.24.0"
     ]
 }

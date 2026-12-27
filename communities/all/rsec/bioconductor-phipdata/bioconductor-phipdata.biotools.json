@@ -41,7 +41,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/PhIPData_1.20.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/PhIPData_1.22.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:26:55.857722Z",
+    "lastUpdate": "2026-11-29T02:14:57.810927Z",
     "license": "MIT",
     "name": "PhIPData",
     "operatingSystem": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.20.0"
+        "1.22.0"
     ]
 }

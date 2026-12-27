@@ -41,7 +41,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/mbQTL_1.12.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/mbQTL_1.14.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:23:30.671162Z",
+    "lastUpdate": "2026-11-29T02:03:10.273710Z",
     "license": "MIT",
     "name": "mbQTL",
     "operatingSystem": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.12.0"
+        "1.14.0"
     ]
 }

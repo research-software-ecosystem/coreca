@@ -34,7 +34,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/mobileRNA_1.8.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/mobileRNA_1.10.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:24:25.699510Z",
+    "lastUpdate": "2026-11-29T02:08:13.494930Z",
     "license": "MIT",
     "name": "mobileRNA",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.8.0"
+        "1.10.0"
     ]
 }

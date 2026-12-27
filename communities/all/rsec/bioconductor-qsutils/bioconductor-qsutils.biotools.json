@@ -34,7 +34,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/QSutils_1.30.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/QSutils_1.32.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:28:00.547394Z",
+    "lastUpdate": "2026-11-29T02:25:33.510886Z",
     "license": "GPL-2.0",
     "name": "QSutils",
     "operatingSystem": [
@@ -63,6 +63,6 @@
         "Library"
     ],
     "version": [
-        "1.30.0"
+        "1.32.0"
     ]
 }

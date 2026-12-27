@@ -10,13 +10,6 @@
             "name": "Stefano Mangiola",
             "typeEntity": "Person",
             "typeRole": [
-                "Developer"
-            ]
-        },
-        {
-            "name": "William Hutchison",
-            "typeEntity": "Person",
-            "typeRole": [
                 "Developer",
                 "Maintainer"
             ]
@@ -28,28 +21,24 @@
             "type": [
                 "User manual"
             ],
-            "url": "https://bioconductor.org/packages/tidySpatialExperiment"
+            "url": "https://bioconductor.org/packages/tidySingleCellExperiment"
         }
     ],
     "download": [
         {
             "type": "Source code",
-            "url": "https://github.com/william-hutchison/tidySpatialExperiment"
-        },
-        {
-            "type": "Source code",
-            "url": "https://william-hutchison.github.io/tidySpatialExperiment/"
+            "url": "https://github.com/stemangiola/tidySingleCellExperiment"
         }
     ],
     "editPermission": {
         "type": "private"
     },
-    "homepage": "https://bioconductor.org/packages/tidySpatialExperiment",
+    "homepage": "https://bioconductor.org/packages/tidySingleCellExperiment",
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-23T09:02:10.271277Z",
-    "license": "GPL-3.0-or-later",
+    "lastUpdate": "2026-11-29T02:46:04.750886Z",
+    "license": "GPL-3.0",
     "name": "tidyomics",
     "operatingSystem": [
         "Linux",
@@ -83,6 +72,6 @@
         "Library"
     ],
     "version": [
-        "1.8.0"
+        "1.24.0"
     ]
 }

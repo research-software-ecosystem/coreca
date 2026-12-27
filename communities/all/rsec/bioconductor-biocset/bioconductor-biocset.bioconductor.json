@@ -1,9 +1,9 @@
 {
-    "Author": "Kayla Morrell [aut, cre], Martin Morgan [aut], Kevin Rue-Albrecht [ctb], Lluís Revilla Sancho [ctb]",
-    "Date/Publication": "2025-10-31",
+    "Author": "Bioconductor Package Maintainer [cre], Kayla Morrell [aut], Martin Morgan [aut], Kevin Rue-Albrecht [ctb], Lluís Revilla Sancho [ctb]",
+    "Date/Publication": "2026-12-06",
     "Depends": [
         "R (>= 3.6)",
-        "dplyr"
+        "dplyr (>= 1.0.0)"
     ],
     "Description": "BiocSet displays different biological sets in a triple tibble format. These three tibbles are `element`, `set`, and `elementset`. The user has the abilty to activate one of these three tibbles to perform common functions from the dplyr package. Mapping functionality and accessing web references for elements/sets are also available in BiocSet.",
     "Imports": [
@@ -20,11 +20,11 @@
         "utils"
     ],
     "License": "Artistic-2.0",
-    "MD5sum": "3ef768098a3acb2c82baa262057fe911",
-    "Maintainer": "Kayla Morrell <kayla.morrell16@gmail.com>",
+    "MD5sum": "14544abbf5fed24fbb3d8e4ce7278e82",
+    "Maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
     "NeedsCompilation": "no",
     "Package": "BiocSet",
-    "Rank": 922,
+    "Rank": 1073,
     "Rfiles": [
         "vignettes/BiocSet/inst/doc/BiocSet.R"
     ],
@@ -42,7 +42,7 @@
         "testthat"
     ],
     "Title": "Representing Different Biological Sets",
-    "Version": "1.25.0",
+    "Version": "1.28.1",
     "VignetteBuilder": "knitr",
     "biocViews": [
         "GO",
@@ -50,13 +50,13 @@
         "KEGG",
         "Software"
     ],
-    "dependencyCount": "57",
+    "dependencyCount": "62",
     "dependsOnMe": [
         "RegEnrich"
     ],
-    "git_branch": "devel",
-    "git_last_commit": "a89c079",
-    "git_last_commit_date": "2025-10-29",
+    "git_branch": "RELEASE_3_24",
+    "git_last_commit": "ad1fa95",
+    "git_last_commit_date": "2026-12-04",
     "git_url": "https://git.bioconductor.org/packages/BiocSet",
     "hasINSTALL": false,
     "hasLICENSE": false,
@@ -66,8 +66,8 @@
         "plaid",
         "sparrow"
     ],
-    "mac.binary.big-sur-x86_64.ver": "bin/macosx/big-sur-x86_64/contrib/4.6/BiocSet_1.25.0.tgz",
-    "source.ver": "src/contrib/BiocSet_1.25.0.tar.gz",
+    "mac.binary.big-sur-x86_64.ver": "bin/macosx/big-sur-x86_64/contrib/4.6/BiocSet_1.28.1.tgz",
+    "source.ver": "src/contrib/BiocSet_1.28.1.tar.gz",
     "suggestsMe": [
         "citcdf",
         "dearseq"
@@ -78,5 +78,5 @@
     "vignettes": [
         "vignettes/BiocSet/inst/doc/BiocSet.html"
     ],
-    "win.binary.ver": "bin/windows/contrib/4.6/BiocSet_1.25.0.zip"
+    "win.binary.ver": "bin/windows/contrib/4.6/BiocSet_1.28.1.zip"
 }

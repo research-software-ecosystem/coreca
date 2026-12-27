@@ -1,7 +1,7 @@
 {
     "Author": "Gennady Korotkevich [aut], Vladimir Sukhov [aut], Nikita Golikov [aut], Nikolay Budin [ctb], Nikita Gusak [ctb], Zieman Mark [ctb], Alexey Sergushichev [aut, cre]",
     "BugReports": "https://github.com/alserglab/fgsea/issues",
-    "Date/Publication": "2026-04-28",
+    "Date/Publication": "2026-11-24",
     "Depends": [
         "R (>= 4.1)"
     ],
@@ -24,18 +24,18 @@
         "BH",
         "Rcpp"
     ],
-    "MD5sum": "28c46d9d5a638bcdfb3d8a69f274f470",
+    "MD5sum": "30037e81a9d348f593984be2338a71ab",
     "Maintainer": "Alexey Sergushichev <alsergbox@gmail.com>",
     "NeedsCompilation": "yes",
     "Package": "fgsea",
-    "Rank": 29,
+    "Rank": 30,
     "Rfiles": [
         "vignettes/fgsea/inst/doc/fgsea-tutorial.R",
         "vignettes/fgsea/inst/doc/geseca-tutorial.R"
     ],
     "Suggests": [
         "AnnotationDbi",
-        "GEOquery",
+        "GEOquery (>= 2.81.21)",
         "Seurat",
         "aggregation",
         "knitr",
@@ -49,7 +49,7 @@
     ],
     "Title": "Fast Gene Set Enrichment Analysis",
     "URL": "https://github.com/alserglab/fgsea/",
-    "Version": "1.38.0",
+    "Version": "1.40.0",
     "VignetteBuilder": "knitr",
     "biocViews": [
         "DifferentialExpression",
@@ -64,9 +64,9 @@
         "gsean",
         "metapone"
     ],
-    "git_branch": "RELEASE_3_23",
-    "git_last_commit": "1fe4644",
-    "git_last_commit_date": "2026-04-28",
+    "git_branch": "RELEASE_3_24",
+    "git_last_commit": "a32f814",
+    "git_last_commit_date": "2026-11-23",
     "git_url": "https://git.bioconductor.org/packages/fgsea",
     "hasINSTALL": false,
     "hasLICENSE": false,
@@ -106,11 +106,12 @@
         "plaid",
         "postNet",
         "projectR",
+        "scITD",
         "signatureSearch"
     ],
-    "mac.binary.big-sur-x86_64.ver": "bin/macosx/big-sur-x86_64/contrib/4.6/fgsea_1.38.0.tgz",
-    "mac.binary.sonoma-arm64.ver": "bin/macosx/sonoma-arm64/contrib/4.6/fgsea_1.38.0.tgz",
-    "source.ver": "src/contrib/fgsea_1.38.0.tar.gz",
+    "mac.binary.big-sur-x86_64.ver": "bin/macosx/big-sur-x86_64/contrib/4.6/fgsea_1.40.0.tgz",
+    "mac.binary.sonoma-arm64.ver": "bin/macosx/sonoma-arm64/contrib/4.6/fgsea_1.40.0.tgz",
+    "source.ver": "src/contrib/fgsea_1.40.0.tar.gz",
     "suggestsMe": [
         "Cepo",
         "GeneNMF",
@@ -119,7 +120,6 @@
         "Signac",
         "SpliceWiz",
         "TaxSEA",
-        "craftgrn",
         "decoupleR",
         "easyLSEA",
         "easybio",
@@ -147,5 +147,5 @@
         "vignettes/fgsea/inst/doc/fgsea-tutorial.html",
         "vignettes/fgsea/inst/doc/geseca-tutorial.html"
     ],
-    "win.binary.ver": "bin/windows/contrib/4.6/fgsea_1.38.0.zip"
+    "win.binary.ver": "bin/windows/contrib/4.6/fgsea_1.40.0.zip"
 }

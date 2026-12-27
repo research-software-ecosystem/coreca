@@ -48,7 +48,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/microbiomeExplorer_1.22.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/microbiomeExplorer_1.24.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -58,7 +58,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:24:03.581556Z",
+    "lastUpdate": "2026-11-29T02:06:39.918960Z",
     "license": "MIT",
     "name": "microbiomeExplorer",
     "operatingSystem": [
@@ -77,6 +77,6 @@
         "Library"
     ],
     "version": [
-        "1.22.0"
+        "1.24.0"
     ]
 }

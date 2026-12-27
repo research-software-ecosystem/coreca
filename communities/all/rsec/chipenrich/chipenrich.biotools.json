@@ -60,7 +60,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/chipenrich_2.36.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/chipenrich_2.38.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -128,7 +128,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-30T22:14:38.456411Z",
+    "lastUpdate": "2026-11-29T02:58:09.361158Z",
     "license": "GPL-3.0",
     "name": "chipenrich",
     "operatingSystem": [
@@ -153,6 +153,6 @@
     ],
     "validated": 1,
     "version": [
-        "2.36.0"
+        "2.38.0"
     ]
 }

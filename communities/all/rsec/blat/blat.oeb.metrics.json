@@ -20,8 +20,12 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 5076,
+                            "cit_count": 5091,
                             "citations": [
+                                {
+                                    "count": 1,
+                                    "year": 2027
+                                },
                                 {
                                     "count": 11,
                                     "year": 2002
@@ -51,7 +55,7 @@
                                     "year": 2006
                                 },
                                 {
-                                    "count": 154,
+                                    "count": 164,
                                     "year": 2026
                                 },
                                 {
@@ -60,11 +64,11 @@
                                 },
                                 {
                                     "count": 185,
-                                    "year": 2024
+                                    "year": 2025
                                 },
                                 {
-                                    "count": 185,
-                                    "year": 2025
+                                    "count": 186,
+                                    "year": 2024
                                 },
                                 {
                                     "count": 194,
@@ -79,7 +83,7 @@
                                     "year": 2011
                                 },
                                 {
-                                    "count": 210,
+                                    "count": 213,
                                     "year": 2023
                                 },
                                 {

@@ -28,7 +28,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ssize_1.86.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ssize_1.88.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -38,7 +38,7 @@
         {
             "operation": [
                 {
-                    "term": "Differential gene expression analysis",
+                    "term": "Differential gene expression profiling",
                     "uri": "http://edamontology.org/operation_3223"
                 },
                 {
@@ -52,7 +52,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:10:24.257965Z",
+    "lastUpdate": "2026-11-29T04:16:11.348552Z",
     "license": "LGPL-2.0-or-later",
     "name": "ssize",
     "operatingSystem": [
@@ -78,6 +78,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.86.0"
+        "1.88.0"
     ]
 }

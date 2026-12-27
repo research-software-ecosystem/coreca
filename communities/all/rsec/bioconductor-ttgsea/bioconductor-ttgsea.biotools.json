@@ -27,7 +27,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ttgsea_1.20.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ttgsea_1.22.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:33:59.630907Z",
+    "lastUpdate": "2026-11-29T02:48:51.417058Z",
     "license": "Artistic-2.0",
     "name": "ttgsea",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.20.0"
+        "1.22.0"
     ]
 }

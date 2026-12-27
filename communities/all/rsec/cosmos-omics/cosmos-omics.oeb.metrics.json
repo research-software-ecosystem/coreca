@@ -126,7 +126,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 92,
+                            "cit_count": 95,
                             "citations": [
                                 {
                                     "count": 1,
@@ -145,15 +145,15 @@
                                     "year": 2023
                                 },
                                 {
-                                    "count": 15,
-                                    "year": 2026
-                                },
-                                {
                                     "count": 17,
                                     "year": 2025
                                 },
                                 {
-                                    "count": 19,
+                                    "count": 17,
+                                    "year": 2026
+                                },
+                                {
+                                    "count": 20,
                                     "year": 2024
                                 }
                             ],

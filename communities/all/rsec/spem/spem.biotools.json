@@ -25,7 +25,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/SPEM_1.52.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/SPEM_1.54.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -36,7 +36,7 @@
             "input": [
                 {
                     "data": {
-                        "term": "Gene expression data",
+                        "term": "Expression data",
                         "uri": "http://edamontology.org/data_2603"
                     },
                     "format": [
@@ -77,7 +77,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:09:50.787346Z",
+    "lastUpdate": "2026-11-29T04:14:53.190112Z",
     "license": "GPL-2.0",
     "name": "SPEM",
     "operatingSystem": [
@@ -103,6 +103,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.52.0"
+        "1.54.0"
     ]
 }

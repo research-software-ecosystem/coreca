@@ -21,17 +21,17 @@
             "type": [
                 "User manual"
             ],
-            "url": "https://bioconductor.org/packages/ideal"
+            "url": "https://bioconductor.org/packages/pcaExplorer"
         }
     ],
     "download": [
         {
             "type": "Source code",
-            "url": "https://federicomarini.github.io/ideal/"
+            "url": "https://federicomarini.github.io/pcaExplorer/"
         },
         {
             "type": "Source code",
-            "url": "https://github.com/federicomarini/ideal"
+            "url": "https://github.com/federicomarini/pcaExplorer"
         }
     ],
     "editPermission": {
@@ -47,11 +47,11 @@
             ]
         }
     ],
-    "homepage": "https://bioconductor.org/packages/ideal",
+    "homepage": "https://bioconductor.org/packages/pcaExplorer",
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-22T22:42:10.932899Z",
+    "lastUpdate": "2026-12-20T01:27:33.886864Z",
     "license": "MIT",
     "link": [
         {
@@ -70,27 +70,24 @@
     "owner": "bioconductor_import",
     "publication": [
         {
-            "doi": "10.1186/s12859-020-03819-5",
+            "doi": "10.1186/s12859-019-2879-1",
             "metadata": {
-                "abstract": "<h4>Background</h4>RNA sequencing (RNA-seq) is an ever increasingly popular tool for transcriptome profiling. A key point to make the best use of the available data is to provide software tools that are easy to use but still provide flexibility and transparency in the adopted methods. Despite the availability of many packages focused on detecting differential expression, a method to streamline this type of bioinformatics analysis in a comprehensive, accessible, and reproducible way is lacking.<h4>Results</h4>We developed the ideal software package, which serves as a web application for interactive and reproducible RNA-seq analysis, while producing a wealth of visualizations to facilitate data interpretation. ideal is implemented in R using the Shiny framework, and is fully integrated with the existing core structures of the Bioconductor project. Users can perform the essential steps of the differential expression analysis workflow in an assisted way, and generate a broad spectrum of publication-ready outputs, including diagnostic and summary visualizations in each module, all the way down to functional analysis. ideal also offers the possibility to seamlessly generate a full HTML report for storing and sharing results together with code for reproducibility.<h4>Conclusion</h4>ideal is distributed as an R package in the Bioconductor project ( http://bioconductor.org/packages/ideal/ ), and provides a solution for performing interactive and reproducible analyses of summarized RNA-seq expression data, empowering researchers with many different profiles (life scientists, clinicians, but also experienced bioinformaticians) to make the ideal use of the data at hand.",
+                "abstract": "<h4>Background</h4>Principal component analysis (PCA) is frequently used in genomics applications for quality assessment and exploratory analysis in high-dimensional data, such as RNA sequencing (RNA-seq) gene expression assays. Despite the availability of many software packages developed for this purpose, an interactive and comprehensive interface for performing these operations is lacking.<h4>Results</h4>We developed the pcaExplorer software package to enhance commonly performed analysis steps with an interactive and user-friendly application, which provides state saving as well as the automated creation of reproducible reports. pcaExplorer is implemented in R using the Shiny framework and exploits data structures from the open-source Bioconductor project. Users can easily generate a wide variety of publication-ready graphs, while assessing the expression data in the different modules available, including a general overview, dimension reduction on samples and genes, as well as functional interpretation of the principal components.<h4>Conclusion</h4>pcaExplorer is distributed as an R package in the Bioconductor project ( http://bioconductor.org/packages/pcaExplorer/ ), and is designed to assist a broad range of researchers in the critical step of interactive data exploration.",
                 "authors": [
                     {
                         "name": "Binder H"
                     },
                     {
-                        "name": "Linke J"
-                    },
-                    {
                         "name": "Marini F"
                     }
                 ],
-                "citationCount": 43,
-                "date": "2020-12-01T00:00:00Z",
+                "citationCount": 260,
+                "date": "2019-06-01T00:00:00Z",
                 "journal": "BMC bioinformatics",
-                "title": "ideal: an R/Bioconductor package for interactive differential expression analysis."
+                "title": "pcaExplorer: an R/Bioconductor package for interacting with RNA-seq principal components."
             },
-            "pmcid": "PMC7724894",
-            "pmid": "33297942"
+            "pmcid": "PMC6567655",
+            "pmid": "31195976"
         },
         {
             "doi": "10.1002/cpz1.411",
@@ -113,7 +110,7 @@
                         "name": "Ustjanzew A"
                     }
                 ],
-                "citationCount": 32,
+                "citationCount": 36,
                 "date": "2022-04-01T00:00:00Z",
                 "journal": "Current protocols",
                 "title": "Interactive and Reproducible Workflows for Exploring and Modeling RNA-seq Data with pcaExplorer, Ideal, and GeneTonic."
@@ -145,6 +142,6 @@
     ],
     "validated": 1,
     "version": [
-        "2.6.0"
+        "3.8.0"
     ]
 }

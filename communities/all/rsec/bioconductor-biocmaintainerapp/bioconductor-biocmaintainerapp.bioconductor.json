@@ -1,7 +1,7 @@
 {
     "Author": "Lori Shepherd [aut, cre]",
     "BugReports": "https://github.com/lshep/BiocMaintainerApp/issues",
-    "Date/Publication": "2026-04-28",
+    "Date/Publication": "2026-12-10",
     "Depends": [
         "R (>= 4.6.0)"
     ],
@@ -14,11 +14,11 @@
         "shinythemes"
     ],
     "License": "Artistic-2.0",
-    "MD5sum": "705a3ade9f6c990de0924a1bbecd4a01",
+    "MD5sum": "85df06dc12d3dedbad5f601235f5724a",
     "Maintainer": "Lori Shepherd <lori.shepherd@roswellpark.org>",
     "NeedsCompilation": "no",
     "Package": "BiocMaintainerApp",
-    "Rank": 2394,
+    "Rank": 2354,
     "Rfiles": [
         "vignettes/BiocMaintainerApp/inst/doc/BiocMaintainerQueries.R",
         "vignettes/BiocMaintainerApp/inst/doc/BiocMaintainerShiny.R"
@@ -30,25 +30,25 @@
     ],
     "Title": "View Bioconductor Package Maintainer Information Interactively",
     "URL": "https://github.com/lshep/BiocMaintainerApp",
-    "Version": "1.0.0",
+    "Version": "1.2.1",
     "VignetteBuilder": "knitr",
     "biocViews": [
         "Infrastructure",
         "ShinyApps",
         "Software"
     ],
-    "dependencyCount": "49",
-    "git_branch": "RELEASE_3_23",
-    "git_last_commit": "aa7b1ed",
-    "git_last_commit_date": "2026-04-28",
+    "dependencyCount": "50",
+    "git_branch": "RELEASE_3_24",
+    "git_last_commit": "f44ef2b",
+    "git_last_commit_date": "2026-12-10",
     "git_url": "https://git.bioconductor.org/packages/BiocMaintainerApp",
     "hasINSTALL": false,
     "hasLICENSE": false,
     "hasNEWS": true,
     "hasREADME": false,
-    "mac.binary.big-sur-x86_64.ver": "bin/macosx/big-sur-x86_64/contrib/4.6/BiocMaintainerApp_1.0.0.tgz",
-    "mac.binary.sonoma-arm64.ver": "bin/macosx/sonoma-arm64/contrib/4.6/BiocMaintainerApp_1.0.0.tgz",
-    "source.ver": "src/contrib/BiocMaintainerApp_1.0.0.tar.gz",
+    "mac.binary.big-sur-x86_64.ver": "bin/macosx/big-sur-x86_64/contrib/4.6/BiocMaintainerApp_1.2.1.tgz",
+    "mac.binary.sonoma-arm64.ver": "bin/macosx/sonoma-arm64/contrib/4.6/BiocMaintainerApp_1.2.1.tgz",
+    "source.ver": "src/contrib/BiocMaintainerApp_1.2.1.tar.gz",
     "vignetteTitles": [
         "BiocMaintainerQueries",
         "BiocMaintainerShiny Overview"
@@ -57,5 +57,5 @@
         "vignettes/BiocMaintainerApp/inst/doc/BiocMaintainerQueries.html",
         "vignettes/BiocMaintainerApp/inst/doc/BiocMaintainerShiny.html"
     ],
-    "win.binary.ver": "bin/windows/contrib/4.6/BiocMaintainerApp_1.0.0.zip"
+    "win.binary.ver": "bin/windows/contrib/4.6/BiocMaintainerApp_1.2.1.zip"
 }

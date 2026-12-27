@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/Rnits_1.46.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/Rnits_1.47.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -46,7 +46,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:05:39.242967Z",
+    "lastUpdate": "2026-11-29T04:04:48.585470Z",
     "license": "GPL-3.0",
     "name": "Rnits",
     "operatingSystem": [
@@ -72,6 +72,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.46.0"
+        "1.47.0"
     ]
 }

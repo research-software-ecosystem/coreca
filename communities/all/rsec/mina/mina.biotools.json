@@ -34,7 +34,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/mina_1.20.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/mina_1.22.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -66,7 +66,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:56:13.695844Z",
+    "lastUpdate": "2026-11-29T03:43:55.871897Z",
     "license": "GPL-1.0-or-later",
     "name": "mina",
     "owner": "pub2tools2024",
@@ -94,6 +94,6 @@
         }
     ],
     "version": [
-        "1.20.0"
+        "1.22.0"
     ]
 }

@@ -67,7 +67,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/iCheck_1.42.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/iCheck_1.44.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -87,7 +87,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:50:27.879056Z",
+    "lastUpdate": "2026-11-29T03:30:49.265561Z",
     "license": "GPL-2.0-or-later",
     "name": "iCheck",
     "operatingSystem": [
@@ -125,6 +125,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.42.0"
+        "1.44.0"
     ]
 }

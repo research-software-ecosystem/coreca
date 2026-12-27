@@ -25,7 +25,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ConsensusClusterPlus_1.76.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ConsensusClusterPlus_1.78.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -121,7 +121,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-30T22:15:15.628077Z",
+    "lastUpdate": "2026-11-29T03:02:20.992350Z",
     "license": "GPL-2.0",
     "name": "ConsensusClusterPlus",
     "operatingSystem": [
@@ -146,6 +146,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.76.0"
+        "1.78.0"
     ]
 }

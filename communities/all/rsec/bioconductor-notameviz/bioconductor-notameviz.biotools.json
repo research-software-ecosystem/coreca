@@ -50,7 +50,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-23T08:59:02.256269Z",
+    "lastUpdate": "2026-12-20T01:14:50.823901Z",
     "license": "GPL-2.0",
     "name": "notameViz",
     "operatingSystem": [
@@ -137,7 +137,7 @@
                         "name": "Zarei I"
                     }
                 ],
-                "citationCount": 134,
+                "citationCount": 154,
                 "date": "2020-03-01T00:00:00Z",
                 "journal": "Metabolites",
                 "title": "\"notame\": Workflow for Non-Targeted LC-MS Metabolic Profiling."
@@ -151,6 +151,6 @@
         "Library"
     ],
     "version": [
-        "1.2.0"
+        "1.4.0"
     ]
 }

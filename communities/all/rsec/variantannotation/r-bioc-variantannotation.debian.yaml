@@ -2,7 +2,7 @@ package: r-bioc-variantannotation
 distribution: debian
 release: sid
 component: main
-version: 1.58.0+ds
+version: 1.60.1
 source: r-bioc-variantannotation
 homepage: https://bioconductor.org/packages/VariantAnnotation/
 license: unknown
@@ -19,7 +19,7 @@ bib:
 - key: doi
   value: 10.1093/bioinformatics/btu168
 popcon:
-- insts: 233
-  olde: 173
-  recent: 37
-  vote: 23
+- insts: 225
+  olde: 179
+  recent: 30
+  vote: 16

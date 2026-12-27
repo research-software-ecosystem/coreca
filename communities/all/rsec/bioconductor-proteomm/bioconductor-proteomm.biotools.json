@@ -25,7 +25,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ProteoMM_1.30.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ProteoMM_1.32.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -35,7 +35,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:27:44.459067Z",
+    "lastUpdate": "2026-11-29T02:25:13.717426Z",
     "license": "MIT",
     "name": "ProteoMM",
     "operatingSystem": [
@@ -54,6 +54,6 @@
         "Library"
     ],
     "version": [
-        "1.30.0"
+        "1.32.0"
     ]
 }

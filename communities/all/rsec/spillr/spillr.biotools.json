@@ -48,7 +48,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/spillR_1.8.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/spillR_1.10.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -76,7 +76,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-30T22:24:06.105415Z",
+    "lastUpdate": "2026-11-29T04:15:10.840045Z",
     "license": "LGPL-3.0",
     "name": "spillR",
     "owner": "pub2tools2024",
@@ -95,6 +95,6 @@
         }
     ],
     "version": [
-        "1.8.0"
+        "1.10.0"
     ]
 }

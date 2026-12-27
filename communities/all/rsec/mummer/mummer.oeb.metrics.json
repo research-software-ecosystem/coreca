@@ -492,7 +492,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1651,
+                            "cit_count": 1678,
                             "citations": [
                                 {
                                     "count": 1,
@@ -519,7 +519,7 @@
                                     "year": 2022
                                 },
                                 {
-                                    "count": 244,
+                                    "count": 243,
                                     "year": 2023
                                 },
                                 {
@@ -527,12 +527,12 @@
                                     "year": 2024
                                 },
                                 {
-                                    "count": 321,
-                                    "year": 2026
+                                    "count": 336,
+                                    "year": 2025
                                 },
                                 {
-                                    "count": 335,
-                                    "year": 2025
+                                    "count": 348,
+                                    "year": 2026
                                 }
                             ],
                             "doi": "10.1371/journal.pcbi.1005944",
@@ -605,7 +605,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 3338,
+                            "cit_count": 3347,
                             "citations": [
                                 {
                                     "count": 1,
@@ -652,7 +652,7 @@
                                     "year": 2012
                                 },
                                 {
-                                    "count": 141,
+                                    "count": 150,
                                     "year": 2026
                                 },
                                 {
@@ -680,11 +680,11 @@
                                     "year": 2023
                                 },
                                 {
-                                    "count": 193,
+                                    "count": 194,
                                     "year": 2024
                                 },
                                 {
-                                    "count": 226,
+                                    "count": 225,
                                     "year": 2022
                                 },
                                 {

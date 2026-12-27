@@ -41,15 +41,15 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 47,
+                            "cit_count": 48,
                             "citations": [
-                                {
-                                    "count": 23,
-                                    "year": 2026
-                                },
                                 {
                                     "count": 24,
                                     "year": 2025
+                                },
+                                {
+                                    "count": 24,
+                                    "year": 2026
                                 }
                             ],
                             "doi": "10.1038/s41592-025-02593-7",
@@ -118,8 +118,12 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1645,
+                            "cit_count": 1695,
                             "citations": [
+                                {
+                                    "count": 2,
+                                    "year": 2027
+                                },
                                 {
                                     "count": 5,
                                     "year": -1
@@ -129,19 +133,19 @@
                                     "year": 2022
                                 },
                                 {
-                                    "count": 108,
+                                    "count": 109,
                                     "year": 2023
                                 },
                                 {
-                                    "count": 314,
+                                    "count": 319,
                                     "year": 2024
                                 },
                                 {
-                                    "count": 590,
+                                    "count": 593,
                                     "year": 2025
                                 },
                                 {
-                                    "count": 609,
+                                    "count": 648,
                                     "year": 2026
                                 }
                             ],
@@ -436,8 +440,12 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1645,
+                            "cit_count": 1695,
                             "citations": [
+                                {
+                                    "count": 2,
+                                    "year": 2027
+                                },
                                 {
                                     "count": 5,
                                     "year": -1
@@ -447,19 +455,19 @@
                                     "year": 2022
                                 },
                                 {
-                                    "count": 108,
+                                    "count": 109,
                                     "year": 2023
                                 },
                                 {
-                                    "count": 314,
+                                    "count": 319,
                                     "year": 2024
                                 },
                                 {
-                                    "count": 590,
+                                    "count": 593,
                                     "year": 2025
                                 },
                                 {
-                                    "count": 609,
+                                    "count": 648,
                                     "year": 2026
                                 }
                             ],
@@ -595,8 +603,12 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1645,
+                            "cit_count": 1695,
                             "citations": [
+                                {
+                                    "count": 2,
+                                    "year": 2027
+                                },
                                 {
                                     "count": 5,
                                     "year": -1
@@ -606,19 +618,19 @@
                                     "year": 2022
                                 },
                                 {
-                                    "count": 108,
+                                    "count": 109,
                                     "year": 2023
                                 },
                                 {
-                                    "count": 314,
+                                    "count": 319,
                                     "year": 2024
                                 },
                                 {
-                                    "count": 590,
+                                    "count": 593,
                                     "year": 2025
                                 },
                                 {
-                                    "count": 609,
+                                    "count": 648,
                                     "year": 2026
                                 }
                             ],
@@ -754,8 +766,12 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1645,
+                            "cit_count": 1695,
                             "citations": [
+                                {
+                                    "count": 2,
+                                    "year": 2027
+                                },
                                 {
                                     "count": 5,
                                     "year": -1
@@ -765,19 +781,19 @@
                                     "year": 2022
                                 },
                                 {
-                                    "count": 108,
+                                    "count": 109,
                                     "year": 2023
                                 },
                                 {
-                                    "count": 314,
+                                    "count": 319,
                                     "year": 2024
                                 },
                                 {
-                                    "count": 590,
+                                    "count": 593,
                                     "year": 2025
                                 },
                                 {
-                                    "count": 609,
+                                    "count": 648,
                                     "year": 2026
                                 }
                             ],

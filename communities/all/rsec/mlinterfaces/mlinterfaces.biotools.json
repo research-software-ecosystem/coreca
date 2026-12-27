@@ -55,7 +55,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MLInterfaces_1.92.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MLInterfaces_1.94.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -75,7 +75,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:56:47.835490Z",
+    "lastUpdate": "2026-11-29T03:45:40.374926Z",
     "license": "LGPL-2.0-or-later",
     "name": "MLInterfaces",
     "operatingSystem": [
@@ -101,6 +101,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.92.0"
+        "1.94.0"
     ]
 }

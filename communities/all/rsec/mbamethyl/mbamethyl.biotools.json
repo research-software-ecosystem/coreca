@@ -25,7 +25,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MBAmethyl_1.46.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MBAmethyl_1.48.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -45,7 +45,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-30T22:19:24.935220Z",
+    "lastUpdate": "2026-11-29T03:40:33.169110Z",
     "license": "Artistic-2.0",
     "name": "MBAmethyl",
     "operatingSystem": [
@@ -74,6 +74,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.46.0"
+        "1.48.0"
     ]
 }

@@ -7,6 +7,13 @@
     ],
     "credit": [
         {
+            "name": "Alexander Blume",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Maintainer"
+            ]
+        },
+        {
             "name": "Guenter Klambauer",
             "typeEntity": "Person",
             "typeRole": [
@@ -14,10 +21,10 @@
             ]
         },
         {
-            "name": "Gundula Povysil",
+            "name": "Sonali Kumari",
             "typeEntity": "Person",
             "typeRole": [
-                "Maintainer"
+                "Contributor"
             ]
         }
     ],
@@ -27,13 +34,13 @@
             "type": [
                 "User manual"
             ],
-            "url": "https://bioconductor.org/packages/cn.mops"
+            "url": "https://bioconductor.org/packages/fastseg"
         }
     ],
     "download": [
         {
             "type": "Source code",
-            "url": "http://www.bioinf.jku.at/software/cnmops/cnmops.html"
+            "url": "http://www.bioinf.jku.at/software/fastseg/index.html"
         }
     ],
     "editPermission": {
@@ -49,11 +56,11 @@
             ]
         }
     ],
-    "homepage": "https://bioconductor.org/packages/cn.mops",
+    "homepage": "https://bioconductor.org/packages/fastseg",
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-22T21:27:43.057050Z",
+    "lastUpdate": "2026-12-06T01:48:49.931248Z",
     "license": "LGPL-2.0-or-later",
     "link": [
         {
@@ -98,7 +105,7 @@
                         "name": "Schwarzbauer K"
                     }
                 ],
-                "citationCount": 396,
+                "citationCount": 406,
                 "date": "2012-05-01T00:00:00Z",
                 "journal": "Nucleic acids research",
                 "title": "cn.MOPS: mixture of Poissons for discovering copy number variations in next-generation sequencing data with a low false discovery rate."
@@ -127,6 +134,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.58.0"
+        "1.60.0"
     ]
 }

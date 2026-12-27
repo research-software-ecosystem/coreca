@@ -61,7 +61,7 @@ extra:
   - molikd
 package:
   name: fair-bioheaders
-  version: 0.13.1
+  version: 0.14.1
 requirements:
   host:
   - python 3.11.*
@@ -73,8 +73,8 @@ requirements:
   - pyyaml >=6.0.1,<7
   - pyld >=3.3,<4
 source:
-  sha256: 32a41145c0e6c2412180bd7d098c9af4cd6116ca5c3110f3f33413d0bcb2d6de
-  url: https://pypi.org/packages/source/f/fair-bioheaders/fair_bioheaders-0.13.1.tar.gz
+  sha256: 827a6a51587442dcbf5ce4a5bd3f5cbee0556d0d5722e1115c310da1597605db
+  url: https://pypi.org/packages/source/f/fair-bioheaders/fair_bioheaders-0.14.1.tar.gz
 test:
   commands:
   - python -m pip check

@@ -22,14 +22,14 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MMUPHin_2.0.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MMUPHin_2.2.0.tar.gz"
         }
     ],
     "editPermission": {
         "type": "public"
     },
     "homepage": "https://bioconductor.org/packages/MMUPHin",
-    "lastUpdate": "2026-09-01T06:56:58.488818Z",
+    "lastUpdate": "2026-11-29T03:45:54.693693Z",
     "license": "MIT",
     "name": "mmuphin",
     "owner": "renu-pal",
@@ -39,6 +39,6 @@
         }
     ],
     "version": [
-        "2.0.0"
+        "2.2.0"
     ]
 }

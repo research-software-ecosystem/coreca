@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:18:26.346156Z",
+    "lastUpdate": "2026-11-29T01:48:17.098200Z",
     "license": "GPL-3.0",
     "name": "DelayedRandomArray",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.20.0"
+        "1.22.0"
     ]
 }

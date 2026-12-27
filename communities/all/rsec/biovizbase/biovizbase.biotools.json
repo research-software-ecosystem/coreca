@@ -48,7 +48,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/biovizBase_1.60.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/biovizBase_1.62.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -72,7 +72,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:33:55.863895Z",
+    "lastUpdate": "2026-11-29T02:51:50.043585Z",
     "license": "Artistic-2.0",
     "name": "biovizBase",
     "operatingSystem": [
@@ -102,6 +102,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.60.0"
+        "1.62.0"
     ]
 }

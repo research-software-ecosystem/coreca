@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/SIMD_1.30.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/SIMD_1.32.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -32,7 +32,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:31:23.089235Z",
+    "lastUpdate": "2026-11-29T02:38:19.632000Z",
     "license": "GPL-3.0",
     "name": "SIMD",
     "operatingSystem": [
@@ -51,6 +51,6 @@
         "Library"
     ],
     "version": [
-        "1.30.0"
+        "1.32.0"
     ]
 }

@@ -41,7 +41,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/compEpiTools_1.46.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/compEpiTools_1.48.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -61,7 +61,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-23T09:11:46.255553Z",
+    "lastUpdate": "2026-12-06T01:53:32.646598Z",
     "license": "GPL-1.0-or-later",
     "name": "methylPipe",
     "operatingSystem": [
@@ -130,6 +130,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.46.0"
+        "1.48.0"
     ]
 }

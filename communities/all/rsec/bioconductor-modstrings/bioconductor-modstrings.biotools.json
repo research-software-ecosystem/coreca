@@ -34,7 +34,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/Modstrings_1.28.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/Modstrings_1.30.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T16:07:15.979327Z",
+    "lastUpdate": "2026-11-29T02:08:39.563274Z",
     "license": "Artistic-2.0",
     "name": "Modstrings",
     "operatingSystem": [
@@ -58,6 +58,6 @@
         "Library"
     ],
     "version": [
-        "1.28.0"
+        "1.30.0"
     ]
 }

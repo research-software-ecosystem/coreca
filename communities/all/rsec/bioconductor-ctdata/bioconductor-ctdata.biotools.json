@@ -51,7 +51,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/CTdata_1.12.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/CTdata_1.14.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -61,7 +61,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:17:52.343834Z",
+    "lastUpdate": "2026-11-29T01:46:10.225812Z",
     "license": "Artistic-2.0",
     "name": "CTdata",
     "operatingSystem": [
@@ -80,6 +80,6 @@
         "Library"
     ],
     "version": [
-        "1.12.0"
+        "1.14.0"
     ]
 }

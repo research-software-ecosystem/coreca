@@ -48,7 +48,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ASSET_2.30.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ASSET_2.32.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -97,7 +97,7 @@
         }
     ],
     "homepage": "https://bioconductor.org/packages/ASSET",
-    "lastUpdate": "2026-09-01T06:31:31.948666Z",
+    "lastUpdate": "2026-11-29T01:31:16.513447Z",
     "license": "GPL-2.0",
     "name": "ASSET",
     "operatingSystem": [
@@ -127,6 +127,6 @@
     ],
     "validated": 1,
     "version": [
-        "2.30.0"
+        "2.32.0"
     ]
 }

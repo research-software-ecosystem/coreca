@@ -39,7 +39,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 279,
+                            "cit_count": 286,
                             "citations": [
                                 {
                                     "count": 2,
@@ -58,16 +58,16 @@
                                     "year": 2023
                                 },
                                 {
-                                    "count": 47,
+                                    "count": 48,
                                     "year": 2024
-                                },
-                                {
-                                    "count": 78,
-                                    "year": 2026
                                 },
                                 {
                                     "count": 84,
                                     "year": 2025
+                                },
+                                {
+                                    "count": 84,
+                                    "year": 2026
                                 }
                             ],
                             "doi": "10.3389/fgene.2021.706907",

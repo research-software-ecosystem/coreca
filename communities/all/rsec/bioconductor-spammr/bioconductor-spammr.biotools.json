@@ -1,0 +1,75 @@
+{
+    "additionDate": "2026-11-29T04:38:28.273650Z",
+    "biotoolsCURIE": "biotools:bioconductor-spammr",
+    "biotoolsID": "bioconductor-spammr",
+    "collectionID": [
+        "BioConductor"
+    ],
+    "credit": [
+        {
+            "name": "Harkirat Sohi",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer"
+            ]
+        },
+        {
+            "name": "Sara Gosline",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer",
+                "Maintainer"
+            ]
+        },
+        {
+            "name": "Yannick Mahlich",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer"
+            ]
+        }
+    ],
+    "description": "SpammR provides a suite of tools and a data structure to analyze diverse multiomics measurements in a spatial context. It enables the analysis and visualization of omics measurements paired with a specific image, each with spatial coordinates.",
+    "documentation": [
+        {
+            "type": [
+                "User manual"
+            ],
+            "url": "https://bioconductor.org/packages/spammR"
+        }
+    ],
+    "download": [
+        {
+            "type": "Source code",
+            "url": "https://pnnl-compbio.github.io/spammR/"
+        }
+    ],
+    "editPermission": {
+        "type": "private"
+    },
+    "homepage": "https://bioconductor.org/packages/spammR",
+    "language": [
+        "R"
+    ],
+    "lastUpdate": "2026-11-29T04:38:28.275569Z",
+    "license": "MIT",
+    "name": "spammR",
+    "operatingSystem": [
+        "Linux",
+        "Mac",
+        "Windows"
+    ],
+    "owner": "gh2biotools",
+    "publication": [
+        {
+            "doi": "10.18129/B9.bioc.spammR"
+        }
+    ],
+    "toolType": [
+        "Command-line tool",
+        "Library"
+    ],
+    "version": [
+        "1.0.0"
+    ]
+}

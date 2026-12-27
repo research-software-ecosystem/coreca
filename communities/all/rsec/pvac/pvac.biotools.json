@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/pvac_1.60.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/pvac_1.62.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -46,7 +46,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T16:02:15.944345Z",
+    "lastUpdate": "2026-11-29T03:58:17.420405Z",
     "license": "LGPL-2.0-or-later",
     "name": "pvac",
     "operatingSystem": [
@@ -72,6 +72,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.60.0"
+        "1.62.0"
     ]
 }

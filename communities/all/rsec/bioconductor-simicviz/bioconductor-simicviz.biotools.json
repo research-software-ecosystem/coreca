@@ -1,0 +1,61 @@
+{
+    "additionDate": "2026-11-29T04:38:26.976581Z",
+    "biotoolsCURIE": "biotools:bioconductor-simicviz",
+    "biotoolsID": "bioconductor-simicviz",
+    "collectionID": [
+        "BioConductor"
+    ],
+    "credit": [
+        {
+            "name": "Irene Marín-Goñi",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer",
+                "Maintainer"
+            ]
+        }
+    ],
+    "description": "Visualization and export utilities for SimiC and SimiCPipeline outputs. The package focuses on importing SimiC-style results (e.g., weights, AUC metrics) from pickle/CSV files, processing and generating publication-ready plots (networks, heatmaps, distributions) and tables saved into a reproducible, ordered directory hierarchy.",
+    "documentation": [
+        {
+            "type": [
+                "User manual"
+            ],
+            "url": "https://bioconductor.org/packages/SimiCviz"
+        }
+    ],
+    "download": [
+        {
+            "type": "Source code",
+            "url": "https://github.com/ML4BM-Lab/SimiCviz"
+        }
+    ],
+    "editPermission": {
+        "type": "private"
+    },
+    "homepage": "https://bioconductor.org/packages/SimiCviz",
+    "language": [
+        "R"
+    ],
+    "lastUpdate": "2026-11-29T04:38:26.984153Z",
+    "license": "MIT",
+    "name": "SimiCviz",
+    "operatingSystem": [
+        "Linux",
+        "Mac",
+        "Windows"
+    ],
+    "owner": "gh2biotools",
+    "publication": [
+        {
+            "doi": "10.18129/B9.bioc.SimiCviz"
+        }
+    ],
+    "toolType": [
+        "Command-line tool",
+        "Library"
+    ],
+    "version": [
+        "1.0.0"
+    ]
+}

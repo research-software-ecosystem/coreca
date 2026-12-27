@@ -12,7 +12,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 911,
+                            "cit_count": 915,
                             "citations": [
                                 {
                                     "count": 1,
@@ -27,12 +27,12 @@
                                     "year": -1
                                 },
                                 {
-                                    "count": 55,
-                                    "year": 2026
-                                },
-                                {
                                     "count": 57,
                                     "year": 2020
+                                },
+                                {
+                                    "count": 59,
+                                    "year": 2026
                                 },
                                 {
                                     "count": 84,

@@ -19,6 +19,9 @@
     "Homepage": "https://github.com/phac-nml/staramr",
     "Latest_suite_conda_package_version": "0.12.3",
     "Number_of_tools_on_ChemFlow": 0,
+    "Number_of_tools_on_Codon_Harmonizer": 0,
+    "Number_of_tools_on_Galaxy@AuBi": 1,
+    "Number_of_tools_on_Galaxy@Pasteur": 1,
     "Number_of_tools_on_GalaxyTrakr": 1,
     "Number_of_tools_on_HCEMM_Galaxy": 0,
     "Number_of_tools_on_HyPhy_HIV_NGS_Tools": 0,
@@ -26,6 +29,7 @@
     "Number_of_tools_on_ImmPort_Galaxy": 0,
     "Number_of_tools_on_InteractoMIX": 0,
     "Number_of_tools_on_Lebanese_University_Galaxy": 0,
+    "Number_of_tools_on_MISSISSIPPI": 0,
     "Number_of_tools_on_Mandoiu_Lab": 0,
     "Number_of_tools_on_Oqtans": 1,
     "Number_of_tools_on_Palfinder": 0,
@@ -34,7 +38,7 @@
     "Number_of_tools_on_UseGalaxy.ca": 1,
     "Number_of_tools_on_UseGalaxy.cz": 1,
     "Number_of_tools_on_UseGalaxy.eu": 1,
-    "Number_of_tools_on_UseGalaxy.fr": 1,
+    "Number_of_tools_on_UseGalaxy.fr": 0,
     "Number_of_tools_on_UseGalaxy.no": 1,
     "Number_of_tools_on_UseGalaxy.org.au": 1,
     "Number_of_tools_on_UseGalaxy.org_(Main)": 1,
@@ -51,9 +55,9 @@
             "name": "mrsa AMR gene detection"
         },
         {
-            "create_time": "2026-10-30",
-            "latest_version": "9",
-            "link": "https://workflowhub.eu/workflows/2024?version=9",
+            "create_time": "2026-11-17",
+            "latest_version": "10",
+            "link": "https://workflowhub.eu/workflows/2024?version=10",
             "name": "metagenomic-genes-catalogue/main"
         },
         {
@@ -85,6 +89,12 @@
             "latest_version": "1",
             "link": "https://workflowhub.eu/workflows/406?version=1",
             "name": "GTN Training - Antibiotic Resistance Detection"
+        },
+        {
+            "create_time": "2026-11-24",
+            "latest_version": "1",
+            "link": "https://usegalaxy.eu/published/workflow?id=9bb17cda82ea30f0",
+            "name": "Unicycler hybrid assembly"
         },
         {
             "create_time": "2026-11-05",
@@ -387,8 +397,14 @@
             "name": "PDAMR"
         },
         {
+            "create_time": "2026-11-24",
+            "latest_version": "4",
+            "link": "https://usegalaxy.org.au/published/workflow?id=1f616397c75a073e",
+            "name": "Genomic Assembly and analysis - RDH version 6.1"
+        },
+        {
             "create_time": "2026-11-06",
-            "latest_version": "1",
+            "latest_version": "3",
             "link": "https://usegalaxy.org.au/published/workflow?id=23dcdc2c348a719d",
             "name": "Genomic Assembly and analysis - RDH version 6"
         },
@@ -446,7 +462,7 @@
     "Suite_runs_(last_5_years)_(usegalaxy.org.au)": 8989,
     "Suite_runs_(last_5_years)_on_main_servers": 65033,
     "Suite_runs_(usegalaxy.eu)": 33124,
-    "Suite_runs_(usegalaxy.eu)_via_API": 47078,
+    "Suite_runs_(usegalaxy.eu)_via_API": 47215,
     "Suite_runs_(usegalaxy.fr)": 9838,
     "Suite_runs_(usegalaxy.org)": 14763,
     "Suite_runs_(usegalaxy.org.au)": 9237,

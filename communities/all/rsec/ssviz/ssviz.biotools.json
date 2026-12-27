@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ssviz_1.46.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ssviz_1.48.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -46,7 +46,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T16:04:14.765641Z",
+    "lastUpdate": "2026-11-29T04:16:14.478407Z",
     "license": "GPL-2.0",
     "name": "ssviz",
     "operatingSystem": [
@@ -76,6 +76,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.46.0"
+        "1.48.0"
     ]
 }

@@ -39,7 +39,7 @@ bib:
 - key: doi
   value: 10.1093/bioinformatics/btu170
 popcon:
-- insts: 352
-  olde: 299
-  recent: 42
-  vote: 11
+- insts: 341
+  olde: 292
+  recent: 32
+  vote: 17

@@ -24,7 +24,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 2094,
+                            "cit_count": 2121,
                             "citations": [
                                 {
                                     "count": 1,
@@ -87,16 +87,12 @@
                                     "year": 2019
                                 },
                                 {
-                                    "count": 154,
+                                    "count": 155,
                                     "year": 2020
                                 },
                                 {
                                     "count": 213,
                                     "year": 2021
-                                },
-                                {
-                                    "count": 252,
-                                    "year": 2026
                                 },
                                 {
                                     "count": 267,
@@ -109,6 +105,10 @@
                                 {
                                     "count": 277,
                                     "year": 2024
+                                },
+                                {
+                                    "count": 278,
+                                    "year": 2026
                                 },
                                 {
                                     "count": 315,
@@ -173,7 +173,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 2094,
+                            "cit_count": 2121,
                             "citations": [
                                 {
                                     "count": 1,
@@ -236,16 +236,12 @@
                                     "year": 2019
                                 },
                                 {
-                                    "count": 154,
+                                    "count": 155,
                                     "year": 2020
                                 },
                                 {
                                     "count": 213,
                                     "year": 2021
-                                },
-                                {
-                                    "count": 252,
-                                    "year": 2026
                                 },
                                 {
                                     "count": 267,
@@ -258,6 +254,10 @@
                                 {
                                     "count": 277,
                                     "year": 2024
+                                },
+                                {
+                                    "count": 278,
+                                    "year": 2026
                                 },
                                 {
                                     "count": 315,
@@ -870,7 +870,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 2094,
+                            "cit_count": 2121,
                             "citations": [
                                 {
                                     "count": 1,
@@ -933,16 +933,12 @@
                                     "year": 2019
                                 },
                                 {
-                                    "count": 154,
+                                    "count": 155,
                                     "year": 2020
                                 },
                                 {
                                     "count": 213,
                                     "year": 2021
-                                },
-                                {
-                                    "count": 252,
-                                    "year": 2026
                                 },
                                 {
                                     "count": 267,
@@ -955,6 +951,10 @@
                                 {
                                     "count": 277,
                                     "year": 2024
+                                },
+                                {
+                                    "count": 278,
+                                    "year": 2026
                                 },
                                 {
                                     "count": 315,
@@ -983,7 +983,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 2094,
+                            "cit_count": 2121,
                             "citations": [
                                 {
                                     "count": 1,
@@ -1046,16 +1046,12 @@
                                     "year": 2019
                                 },
                                 {
-                                    "count": 154,
+                                    "count": 155,
                                     "year": 2020
                                 },
                                 {
                                     "count": 213,
                                     "year": 2021
-                                },
-                                {
-                                    "count": 252,
-                                    "year": 2026
                                 },
                                 {
                                     "count": 267,
@@ -1068,6 +1064,10 @@
                                 {
                                     "count": 277,
                                     "year": 2024
+                                },
+                                {
+                                    "count": 278,
+                                    "year": 2026
                                 },
                                 {
                                     "count": 315,
@@ -1096,7 +1096,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 2094,
+                            "cit_count": 2121,
                             "citations": [
                                 {
                                     "count": 1,
@@ -1159,16 +1159,12 @@
                                     "year": 2019
                                 },
                                 {
-                                    "count": 154,
+                                    "count": 155,
                                     "year": 2020
                                 },
                                 {
                                     "count": 213,
                                     "year": 2021
-                                },
-                                {
-                                    "count": 252,
-                                    "year": 2026
                                 },
                                 {
                                     "count": 267,
@@ -1181,6 +1177,10 @@
                                 {
                                     "count": 277,
                                     "year": 2024
+                                },
+                                {
+                                    "count": 278,
+                                    "year": 2026
                                 },
                                 {
                                     "count": 315,
@@ -1209,7 +1209,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 2094,
+                            "cit_count": 2121,
                             "citations": [
                                 {
                                     "count": 1,
@@ -1272,16 +1272,12 @@
                                     "year": 2019
                                 },
                                 {
-                                    "count": 154,
+                                    "count": 155,
                                     "year": 2020
                                 },
                                 {
                                     "count": 213,
                                     "year": 2021
-                                },
-                                {
-                                    "count": 252,
-                                    "year": 2026
                                 },
                                 {
                                     "count": 267,
@@ -1294,6 +1290,236 @@
                                 {
                                     "count": 277,
                                     "year": 2024
+                                },
+                                {
+                                    "count": 278,
+                                    "year": 2026
+                                },
+                                {
+                                    "count": 315,
+                                    "year": 2025
+                                }
+                            ],
+                            "doi": "10.1093/bioinformatics/btm254",
+                            "pmid": "17496320",
+                            "ref_count": 0,
+                            "refs": [],
+                            "title": "GEOquery: a bridge between the Gene Expression Omnibus (GEO) and BioConductor.",
+                            "year": 2007
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "@id": "https://openebench.bsc.es/monitor/metrics/biotools:geoquery:2.82.0/cmd/bioconductor.org",
+        "@license": "https://creativecommons.org/licenses/by/4.0/",
+        "@nmsp": "biotools",
+        "@type": "metrics",
+        "project": {
+            "publications": [
+                {
+                    "entries": [
+                        {
+                            "cit_count": 2121,
+                            "citations": [
+                                {
+                                    "count": 1,
+                                    "year": 2007
+                                },
+                                {
+                                    "count": 2,
+                                    "year": 2027
+                                },
+                                {
+                                    "count": 4,
+                                    "year": 2008
+                                },
+                                {
+                                    "count": 5,
+                                    "year": 2009
+                                },
+                                {
+                                    "count": 6,
+                                    "year": 2011
+                                },
+                                {
+                                    "count": 8,
+                                    "year": -1
+                                },
+                                {
+                                    "count": 8,
+                                    "year": 2010
+                                },
+                                {
+                                    "count": 13,
+                                    "year": 2012
+                                },
+                                {
+                                    "count": 13,
+                                    "year": 2013
+                                },
+                                {
+                                    "count": 23,
+                                    "year": 2014
+                                },
+                                {
+                                    "count": 30,
+                                    "year": 2016
+                                },
+                                {
+                                    "count": 35,
+                                    "year": 2015
+                                },
+                                {
+                                    "count": 41,
+                                    "year": 2017
+                                },
+                                {
+                                    "count": 69,
+                                    "year": 2018
+                                },
+                                {
+                                    "count": 86,
+                                    "year": 2019
+                                },
+                                {
+                                    "count": 155,
+                                    "year": 2020
+                                },
+                                {
+                                    "count": 213,
+                                    "year": 2021
+                                },
+                                {
+                                    "count": 267,
+                                    "year": 2022
+                                },
+                                {
+                                    "count": 272,
+                                    "year": 2023
+                                },
+                                {
+                                    "count": 277,
+                                    "year": 2024
+                                },
+                                {
+                                    "count": 278,
+                                    "year": 2026
+                                },
+                                {
+                                    "count": 315,
+                                    "year": 2025
+                                }
+                            ],
+                            "doi": "10.1093/bioinformatics/btm254",
+                            "pmid": "17496320",
+                            "ref_count": 0,
+                            "refs": [],
+                            "title": "GEOquery: a bridge between the Gene Expression Omnibus (GEO) and BioConductor.",
+                            "year": 2007
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "@id": "https://openebench.bsc.es/monitor/metrics/biotools:geoquery:2.82.0/lib/bioconductor.org",
+        "@license": "https://creativecommons.org/licenses/by/4.0/",
+        "@nmsp": "biotools",
+        "@type": "metrics",
+        "project": {
+            "publications": [
+                {
+                    "entries": [
+                        {
+                            "cit_count": 2121,
+                            "citations": [
+                                {
+                                    "count": 1,
+                                    "year": 2007
+                                },
+                                {
+                                    "count": 2,
+                                    "year": 2027
+                                },
+                                {
+                                    "count": 4,
+                                    "year": 2008
+                                },
+                                {
+                                    "count": 5,
+                                    "year": 2009
+                                },
+                                {
+                                    "count": 6,
+                                    "year": 2011
+                                },
+                                {
+                                    "count": 8,
+                                    "year": -1
+                                },
+                                {
+                                    "count": 8,
+                                    "year": 2010
+                                },
+                                {
+                                    "count": 13,
+                                    "year": 2012
+                                },
+                                {
+                                    "count": 13,
+                                    "year": 2013
+                                },
+                                {
+                                    "count": 23,
+                                    "year": 2014
+                                },
+                                {
+                                    "count": 30,
+                                    "year": 2016
+                                },
+                                {
+                                    "count": 35,
+                                    "year": 2015
+                                },
+                                {
+                                    "count": 41,
+                                    "year": 2017
+                                },
+                                {
+                                    "count": 69,
+                                    "year": 2018
+                                },
+                                {
+                                    "count": 86,
+                                    "year": 2019
+                                },
+                                {
+                                    "count": 155,
+                                    "year": 2020
+                                },
+                                {
+                                    "count": 213,
+                                    "year": 2021
+                                },
+                                {
+                                    "count": 267,
+                                    "year": 2022
+                                },
+                                {
+                                    "count": 272,
+                                    "year": 2023
+                                },
+                                {
+                                    "count": 277,
+                                    "year": 2024
+                                },
+                                {
+                                    "count": 278,
+                                    "year": 2026
                                 },
                                 {
                                     "count": 315,

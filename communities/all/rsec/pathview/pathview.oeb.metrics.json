@@ -24,11 +24,15 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1449,
+                            "cit_count": 1462,
                             "citations": [
                                 {
                                     "count": 2,
                                     "year": 2013
+                                },
+                                {
+                                    "count": 3,
+                                    "year": 2027
                                 },
                                 {
                                     "count": 8,
@@ -63,7 +67,7 @@
                                     "year": 2021
                                 },
                                 {
-                                    "count": 160,
+                                    "count": 161,
                                     "year": 2022
                                 },
                                 {
@@ -71,7 +75,7 @@
                                     "year": 2023
                                 },
                                 {
-                                    "count": 172,
+                                    "count": 180,
                                     "year": 2026
                                 },
                                 {
@@ -79,7 +83,7 @@
                                     "year": 2024
                                 },
                                 {
-                                    "count": 213,
+                                    "count": 214,
                                     "year": 2025
                                 }
                             ],
@@ -171,11 +175,15 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1449,
+                            "cit_count": 1462,
                             "citations": [
                                 {
                                     "count": 2,
                                     "year": 2013
+                                },
+                                {
+                                    "count": 3,
+                                    "year": 2027
                                 },
                                 {
                                     "count": 8,
@@ -210,7 +218,7 @@
                                     "year": 2021
                                 },
                                 {
-                                    "count": 160,
+                                    "count": 161,
                                     "year": 2022
                                 },
                                 {
@@ -218,7 +226,7 @@
                                     "year": 2023
                                 },
                                 {
-                                    "count": 172,
+                                    "count": 180,
                                     "year": 2026
                                 },
                                 {
@@ -226,7 +234,7 @@
                                     "year": 2024
                                 },
                                 {
-                                    "count": 213,
+                                    "count": 214,
                                     "year": 2025
                                 }
                             ],
@@ -823,11 +831,15 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1449,
+                            "cit_count": 1462,
                             "citations": [
                                 {
                                     "count": 2,
                                     "year": 2013
+                                },
+                                {
+                                    "count": 3,
+                                    "year": 2027
                                 },
                                 {
                                     "count": 8,
@@ -862,7 +874,7 @@
                                     "year": 2021
                                 },
                                 {
-                                    "count": 160,
+                                    "count": 161,
                                     "year": 2022
                                 },
                                 {
@@ -870,7 +882,7 @@
                                     "year": 2023
                                 },
                                 {
-                                    "count": 172,
+                                    "count": 180,
                                     "year": 2026
                                 },
                                 {
@@ -878,7 +890,7 @@
                                     "year": 2024
                                 },
                                 {
-                                    "count": 213,
+                                    "count": 214,
                                     "year": 2025
                                 }
                             ],
@@ -934,11 +946,15 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1449,
+                            "cit_count": 1462,
                             "citations": [
                                 {
                                     "count": 2,
                                     "year": 2013
+                                },
+                                {
+                                    "count": 3,
+                                    "year": 2027
                                 },
                                 {
                                     "count": 8,
@@ -973,7 +989,7 @@
                                     "year": 2021
                                 },
                                 {
-                                    "count": 160,
+                                    "count": 161,
                                     "year": 2022
                                 },
                                 {
@@ -981,7 +997,7 @@
                                     "year": 2023
                                 },
                                 {
-                                    "count": 172,
+                                    "count": 180,
                                     "year": 2026
                                 },
                                 {
@@ -989,7 +1005,237 @@
                                     "year": 2024
                                 },
                                 {
-                                    "count": 213,
+                                    "count": 214,
+                                    "year": 2025
+                                }
+                            ],
+                            "doi": "10.1093/bioinformatics/btt285",
+                            "pmcid": "PMC3702256",
+                            "pmid": "23740750",
+                            "ref_count": 11,
+                            "refs": [
+                                {
+                                    "count": 1,
+                                    "year": 1999
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2004
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2006
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2011
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2012
+                                },
+                                {
+                                    "count": 2,
+                                    "year": 2009
+                                },
+                                {
+                                    "count": 4,
+                                    "year": 2010
+                                }
+                            ],
+                            "title": "Pathview: an R/Bioconductor package for pathway-based data integration and visualization.",
+                            "year": 2013
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "@id": "https://openebench.bsc.es/monitor/metrics/biotools:pathview:1.54.0/cmd/bioconductor.org",
+        "@license": "https://creativecommons.org/licenses/by/4.0/",
+        "@nmsp": "biotools",
+        "@type": "metrics",
+        "project": {
+            "publications": [
+                {
+                    "entries": [
+                        {
+                            "cit_count": 1462,
+                            "citations": [
+                                {
+                                    "count": 2,
+                                    "year": 2013
+                                },
+                                {
+                                    "count": 3,
+                                    "year": 2027
+                                },
+                                {
+                                    "count": 8,
+                                    "year": 2014
+                                },
+                                {
+                                    "count": 30,
+                                    "year": 2015
+                                },
+                                {
+                                    "count": 33,
+                                    "year": 2016
+                                },
+                                {
+                                    "count": 53,
+                                    "year": 2017
+                                },
+                                {
+                                    "count": 70,
+                                    "year": 2018
+                                },
+                                {
+                                    "count": 95,
+                                    "year": 2019
+                                },
+                                {
+                                    "count": 119,
+                                    "year": 2020
+                                },
+                                {
+                                    "count": 137,
+                                    "year": 2021
+                                },
+                                {
+                                    "count": 161,
+                                    "year": 2022
+                                },
+                                {
+                                    "count": 169,
+                                    "year": 2023
+                                },
+                                {
+                                    "count": 180,
+                                    "year": 2026
+                                },
+                                {
+                                    "count": 188,
+                                    "year": 2024
+                                },
+                                {
+                                    "count": 214,
+                                    "year": 2025
+                                }
+                            ],
+                            "doi": "10.1093/bioinformatics/btt285",
+                            "pmcid": "PMC3702256",
+                            "pmid": "23740750",
+                            "ref_count": 11,
+                            "refs": [
+                                {
+                                    "count": 1,
+                                    "year": 1999
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2004
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2006
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2011
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2012
+                                },
+                                {
+                                    "count": 2,
+                                    "year": 2009
+                                },
+                                {
+                                    "count": 4,
+                                    "year": 2010
+                                }
+                            ],
+                            "title": "Pathview: an R/Bioconductor package for pathway-based data integration and visualization.",
+                            "year": 2013
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "@id": "https://openebench.bsc.es/monitor/metrics/biotools:pathview:1.54.0/lib/bioconductor.org",
+        "@license": "https://creativecommons.org/licenses/by/4.0/",
+        "@nmsp": "biotools",
+        "@type": "metrics",
+        "project": {
+            "publications": [
+                {
+                    "entries": [
+                        {
+                            "cit_count": 1462,
+                            "citations": [
+                                {
+                                    "count": 2,
+                                    "year": 2013
+                                },
+                                {
+                                    "count": 3,
+                                    "year": 2027
+                                },
+                                {
+                                    "count": 8,
+                                    "year": 2014
+                                },
+                                {
+                                    "count": 30,
+                                    "year": 2015
+                                },
+                                {
+                                    "count": 33,
+                                    "year": 2016
+                                },
+                                {
+                                    "count": 53,
+                                    "year": 2017
+                                },
+                                {
+                                    "count": 70,
+                                    "year": 2018
+                                },
+                                {
+                                    "count": 95,
+                                    "year": 2019
+                                },
+                                {
+                                    "count": 119,
+                                    "year": 2020
+                                },
+                                {
+                                    "count": 137,
+                                    "year": 2021
+                                },
+                                {
+                                    "count": 161,
+                                    "year": 2022
+                                },
+                                {
+                                    "count": 169,
+                                    "year": 2023
+                                },
+                                {
+                                    "count": 180,
+                                    "year": 2026
+                                },
+                                {
+                                    "count": 188,
+                                    "year": 2024
+                                },
+                                {
+                                    "count": 214,
                                     "year": 2025
                                 }
                             ],

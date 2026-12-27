@@ -72,7 +72,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-22T22:39:23.263830Z",
+    "lastUpdate": "2026-12-20T01:14:24.326504Z",
     "license": "Artistic-2.0",
     "name": "MsBackendMsp",
     "operatingSystem": [
@@ -121,7 +121,7 @@
                         "name": "Witting M"
                     }
                 ],
-                "citationCount": 119,
+                "citationCount": 135,
                 "date": "2022-02-01T00:00:00Z",
                 "journal": "Metabolites",
                 "title": "A Modular and Expandable Ecosystem for Metabolomics Data Annotation in R."
@@ -135,6 +135,6 @@
         "Library"
     ],
     "version": [
-        "1.16.0"
+        "1.18.0"
     ]
 }

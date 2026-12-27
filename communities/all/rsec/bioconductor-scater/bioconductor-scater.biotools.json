@@ -101,7 +101,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-23T09:00:18.353102Z",
+    "lastUpdate": "2026-12-13T01:51:41.314660Z",
     "license": "GPL-3.0",
     "name": "scater",
     "operatingSystem": [
@@ -129,7 +129,7 @@
                         "name": "Wills QF"
                     }
                 ],
-                "citationCount": 1756,
+                "citationCount": 1792,
                 "date": "2017-04-01T00:00:00Z",
                 "journal": "Bioinformatics (Oxford, England)",
                 "title": "Scater: pre-processing, quality control, normalization and visualization of single-cell RNA-seq data in R."
@@ -143,6 +143,6 @@
         "Library"
     ],
     "version": [
-        "1.40.2"
+        "1.42.0"
     ]
 }
