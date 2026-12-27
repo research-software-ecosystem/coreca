@@ -10,7 +10,13 @@
             "name": "Chen Zhan",
             "typeEntity": "Person",
             "typeRole": [
-                "Developer",
+                "Developer"
+            ]
+        },
+        {
+            "name": "Stefano Mangiola",
+            "typeEntity": "Person",
+            "typeRole": [
                 "Maintainer"
             ]
         }
@@ -37,7 +43,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:33:18.410839Z",
+    "lastUpdate": "2026-11-29T02:46:19.441981Z",
     "license": "GPL-3.0",
     "name": "tidyprint",
     "operatingSystem": [
@@ -56,6 +62,6 @@
         "Library"
     ],
     "version": [
-        "1.0.0"
+        "1.2.0"
     ]
 }

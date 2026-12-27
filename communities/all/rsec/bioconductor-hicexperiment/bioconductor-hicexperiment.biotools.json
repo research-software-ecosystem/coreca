@@ -21,23 +21,23 @@
             "type": [
                 "User manual"
             ],
-            "url": "https://bioconductor.org/packages/HiCool"
+            "url": "https://bioconductor.org/packages/HiCExperiment"
         }
     ],
     "download": [
         {
             "type": "Source code",
-            "url": "https://github.com/js2264/HiCool"
+            "url": "https://github.com/js2264/HiCExperiment"
         }
     ],
     "editPermission": {
         "type": "private"
     },
-    "homepage": "https://bioconductor.org/packages/HiCool",
+    "homepage": "https://bioconductor.org/packages/HiCExperiment",
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-23T08:56:29.562751Z",
+    "lastUpdate": "2026-12-13T01:47:33.518603Z",
     "license": "MIT",
     "name": "HiCExperiment",
     "operatingSystem": [
@@ -82,6 +82,6 @@
         "Library"
     ],
     "version": [
-        "1.12.0"
+        "1.13.1"
     ]
 }

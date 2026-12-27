@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:40:47.963675Z",
+    "lastUpdate": "2026-11-29T01:47:45.047738Z",
     "license": "Artistic-2.0",
     "name": "deconvR",
     "operatingSystem": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.18.0"
+        "1.20.0"
     ]
 }

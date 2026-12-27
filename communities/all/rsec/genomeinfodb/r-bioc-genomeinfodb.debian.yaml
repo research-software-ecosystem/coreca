@@ -2,19 +2,19 @@ package: r-bioc-genomeinfodb
 distribution: debian
 release: sid
 component: main
-version: 1.48.0
+version: 1.50.0
 source: r-bioc-genomeinfodb
 homepage: https://bioconductor.org/packages/GenomeInfoDb/
 license: unknown
 blend: debian-med
-description_md5: 7414d106909c3bcba38696369714dbce
+description_md5: 441020435c280ea4b67d69e716cc0584
 registries:
 - entry: genomeinfodb
   name: bio.tools
 - entry: bioconductor-genomeinfodb
   name: conda:bioconda
 popcon:
-- insts: 1242
-  olde: 985
-  recent: 99
-  vote: 158
+- insts: 1262
+  olde: 1002
+  recent: 110
+  vote: 150

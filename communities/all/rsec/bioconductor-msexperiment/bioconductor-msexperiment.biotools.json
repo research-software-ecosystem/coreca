@@ -58,7 +58,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:46:59.538600Z",
+    "lastUpdate": "2026-12-13T01:49:53.799742Z",
     "license": "Artistic-2.0",
     "name": "MsExperiment",
     "operatingSystem": [
@@ -77,6 +77,6 @@
         "Library"
     ],
     "version": [
-        "1.14.0"
+        "1.16.1"
     ]
 }

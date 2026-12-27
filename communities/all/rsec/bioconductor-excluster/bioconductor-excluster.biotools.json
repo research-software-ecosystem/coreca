@@ -28,7 +28,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ExCluster_1.30.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/ExCluster_1.32.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -38,7 +38,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:19:41.768110Z",
+    "lastUpdate": "2026-11-29T01:51:48.357644Z",
     "license": "GPL-3.0",
     "name": "ExCluster",
     "operatingSystem": [
@@ -57,6 +57,6 @@
         "Library"
     ],
     "version": [
-        "1.30.0"
+        "1.32.0"
     ]
 }

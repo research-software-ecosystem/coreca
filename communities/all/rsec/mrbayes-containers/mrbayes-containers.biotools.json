@@ -1,0 +1,192 @@
+{
+    "accessibility": "Open access",
+    "additionDate": "2026-12-13T23:13:14.677300Z",
+    "biotoolsCURIE": "biotools:mrbayes-containers",
+    "biotoolsID": "mrbayes-containers",
+    "cost": "Free of charge",
+    "credit": [
+        {
+            "name": "Stefano Ghignone",
+            "note": "Institute for Sustainable Plant Protection (IPSP), National Research Council (CNR), Torino, Italy",
+            "orcidid": "https://orcid.org/0000-0002-2033-2286",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer",
+                "Maintainer",
+                "Primary contact"
+            ]
+        },
+        {
+            "name": "Institute for Sustainable Plant Protection (IPSP), National Research Council (CNR)",
+            "typeEntity": "Institute",
+            "url": "https://www.ipsp.cnr.it"
+        }
+    ],
+    "description": "mrbayes-containers packages MrBayes 3.2.10 with MPI (MPICH 4.3.2, ch4 device, shared memory between local ranks) in small multi-stage Docker images that Apptainer/Singularity can pull directly, so MrBayes runs on workstations and large multi-core servers without compiling anything or root access. Four variants: Alpine (musl, about 12 MB download) or Ubuntu 24.04 (glibc), each with or without BEAGLE 4.2.0 (CPU only). MrBayes is built from its release tag with SSE, AVX and FMA. Tags: 3.2.10-alpine (latest), 3.2.10-ubuntu, 3.2.10-alpine-beagle, 3.2.10-ubuntu-beagle; the earlier MrBayes 3.2.7a image is kept as 3.2.7a-legacy.",
+    "documentation": [
+        {
+            "type": [
+                "Citation instructions"
+            ],
+            "url": "https://github.com/sghignone/mrbayes-containers/blob/master/CITATION.cff"
+        },
+        {
+            "type": [
+                "General",
+                "Installation instructions"
+            ],
+            "url": "https://github.com/sghignone/mrbayes-containers#readme"
+        },
+        {
+            "type": [
+                "Terms of use"
+            ],
+            "url": "https://github.com/sghignone/mrbayes-containers/blob/master/LICENSE"
+        }
+    ],
+    "download": [
+        {
+            "note": "Dockerfiles and Apptainer/Singularity recipes",
+            "type": "Source code",
+            "url": "https://github.com/sghignone/mrbayes-containers"
+        },
+        {
+            "note": "Apptainer SIF: apptainer pull oras://ghcr.io/sghignone/mrbayes-containers:3.2.10-alpine (alternative: apptainer pull docker://sghignone/docker.mrbayes:3.2.10-alpine)",
+            "type": "Container file",
+            "url": "https://github.com/users/sghignone/packages/container/package/mrbayes-containers",
+            "version": "3.2.10"
+        },
+        {
+            "note": "Docker: docker pull sghignone/docker.mrbayes:3.2.10-alpine",
+            "type": "Container file",
+            "url": "https://hub.docker.com/r/sghignone/docker.mrbayes",
+            "version": "3.2.10"
+        },
+        {
+            "note": "Variants 3.2.10-ubuntu, 3.2.10-alpine-beagle, 3.2.10-ubuntu-beagle; 3.2.7a-legacy",
+            "type": "Container file",
+            "url": "https://hub.docker.com/r/sghignone/docker.mrbayes/tags",
+            "version": "3.2.10"
+        }
+    ],
+    "editPermission": {
+        "type": "private"
+    },
+    "function": [
+        {
+            "cmd": "mpirun -np N mb analysis.nex",
+            "input": [
+                {
+                    "data": {
+                        "term": "Sequence alignment",
+                        "uri": "http://edamontology.org/data_0863"
+                    },
+                    "format": [
+                        {
+                            "term": "Nexus format",
+                            "uri": "http://edamontology.org/format_1912"
+                        }
+                    ]
+                }
+            ],
+            "note": "MrBayes parallelises over chains: use at most nruns x nchains MPI ranks.",
+            "operation": [
+                {
+                    "term": "Phylogenetic tree generation (maximum likelihood and Bayesian methods)",
+                    "uri": "http://edamontology.org/operation_0547"
+                }
+            ],
+            "output": [
+                {
+                    "data": {
+                        "term": "Phylogenetic tree",
+                        "uri": "http://edamontology.org/data_0872"
+                    },
+                    "format": [
+                        {
+                            "term": "Nexus format",
+                            "uri": "http://edamontology.org/format_1912"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "homepage": "https://github.com/sghignone/mrbayes-containers",
+    "language": [
+        "C"
+    ],
+    "lastUpdate": "2026-12-15T15:31:26.644657Z",
+    "license": "MIT",
+    "link": [
+        {
+            "note": "Docker Hub registry",
+            "type": [
+                "Software catalogue"
+            ],
+            "url": "https://hub.docker.com/r/sghignone/docker.mrbayes"
+        },
+        {
+            "type": [
+                "Issue tracker"
+            ],
+            "url": "https://github.com/sghignone/mrbayes-containers/issues"
+        },
+        {
+            "type": [
+                "Repository"
+            ],
+            "url": "https://github.com/sghignone/mrbayes-containers"
+        }
+    ],
+    "maturity": "Mature",
+    "name": "mrbayes-containers",
+    "operatingSystem": [
+        "Linux",
+        "Mac",
+        "Windows"
+    ],
+    "owner": "sghignone",
+    "publication": [
+        {
+            "doi": "10.1093/sysbio/sys029",
+            "note": "MrBayes 3.2 (Ronquist et al. 2012), the packaged software",
+            "type": [
+                "Other"
+            ]
+        },
+        {
+            "doi": "10.5281/zenodo.25169375",
+            "type": [
+                "Primary"
+            ]
+        }
+    ],
+    "relation": [
+        {
+            "biotoolsID": "mrbayes",
+            "type": "uses"
+        }
+    ],
+    "toolType": [
+        "Command-line tool",
+        "Suite"
+    ],
+    "topic": [
+        {
+            "term": "Phylogenetics",
+            "uri": "http://edamontology.org/topic_3293"
+        },
+        {
+            "term": "Phylogeny",
+            "uri": "http://edamontology.org/topic_0084"
+        },
+        {
+            "term": "Software engineering",
+            "uri": "http://edamontology.org/topic_3372"
+        }
+    ],
+    "version": [
+        "3.2.10-1"
+    ]
+}

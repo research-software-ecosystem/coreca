@@ -34,7 +34,7 @@ tags:
 - tag: use::comparing
 - tag: works-with::biological-sequence
 popcon:
-- insts: 265
-  olde: 214
+- insts: 264
+  olde: 205
   recent: 37
-  vote: 14
+  vote: 22

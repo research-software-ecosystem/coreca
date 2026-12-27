@@ -25,7 +25,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/GenomicOZone_1.26.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/GenomicOZone_1.28.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -35,7 +35,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:20:47.665514Z",
+    "lastUpdate": "2026-11-29T01:54:32.205912Z",
     "license": "LGPL-3.0",
     "name": "GenomicOZone",
     "operatingSystem": [
@@ -54,6 +54,6 @@
         "Library"
     ],
     "version": [
-        "1.26.0"
+        "1.28.0"
     ]
 }

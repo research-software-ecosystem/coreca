@@ -21,23 +21,23 @@
             "type": [
                 "User manual"
             ],
-            "url": "https://bioconductor.org/packages/HiContacts"
+            "url": "https://bioconductor.org/packages/HiCool"
         }
     ],
     "download": [
         {
             "type": "Source code",
-            "url": "https://github.com/js2264/HiContacts"
+            "url": "https://github.com/js2264/HiCool"
         }
     ],
     "editPermission": {
         "type": "private"
     },
-    "homepage": "https://bioconductor.org/packages/HiContacts",
+    "homepage": "https://bioconductor.org/packages/HiCool",
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-23T08:56:47.435095Z",
+    "lastUpdate": "2026-11-29T01:56:50.963578Z",
     "license": "MIT",
     "name": "HiContacts",
     "operatingSystem": [
@@ -82,6 +82,6 @@
         "Library"
     ],
     "version": [
-        "1.14.0"
+        "1.13.2"
     ]
 }

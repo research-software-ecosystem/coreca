@@ -24,7 +24,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1267,
+                            "cit_count": 1279,
                             "citations": [
                                 {
                                     "count": 1,
@@ -71,15 +71,15 @@
                                     "year": 2021
                                 },
                                 {
-                                    "count": 185,
+                                    "count": 186,
                                     "year": 2022
                                 },
                                 {
-                                    "count": 188,
+                                    "count": 190,
                                     "year": 2025
                                 },
                                 {
-                                    "count": 203,
+                                    "count": 212,
                                     "year": 2026
                                 }
                             ],
@@ -141,7 +141,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1267,
+                            "cit_count": 1279,
                             "citations": [
                                 {
                                     "count": 1,
@@ -188,15 +188,15 @@
                                     "year": 2021
                                 },
                                 {
-                                    "count": 185,
+                                    "count": 186,
                                     "year": 2022
                                 },
                                 {
-                                    "count": 188,
+                                    "count": 190,
                                     "year": 2025
                                 },
                                 {
-                                    "count": 203,
+                                    "count": 212,
                                     "year": 2026
                                 }
                             ],
@@ -633,7 +633,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1267,
+                            "cit_count": 1279,
                             "citations": [
                                 {
                                     "count": 1,
@@ -680,15 +680,15 @@
                                     "year": 2021
                                 },
                                 {
-                                    "count": 185,
+                                    "count": 186,
                                     "year": 2022
                                 },
                                 {
-                                    "count": 188,
+                                    "count": 190,
                                     "year": 2025
                                 },
                                 {
-                                    "count": 203,
+                                    "count": 212,
                                     "year": 2026
                                 }
                             ],
@@ -714,7 +714,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1267,
+                            "cit_count": 1279,
                             "citations": [
                                 {
                                     "count": 1,
@@ -761,15 +761,177 @@
                                     "year": 2021
                                 },
                                 {
-                                    "count": 185,
+                                    "count": 186,
                                     "year": 2022
                                 },
                                 {
-                                    "count": 188,
+                                    "count": 190,
                                     "year": 2025
                                 },
                                 {
-                                    "count": 203,
+                                    "count": 212,
+                                    "year": 2026
+                                }
+                            ],
+                            "doi": "10.1039/c5mb00663e",
+                            "pmid": "26661513",
+                            "ref_count": 0,
+                            "refs": [],
+                            "title": "ReactomePA: an R/Bioconductor package for reactome pathway analysis and visualization.",
+                            "year": 2016
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "@id": "https://openebench.bsc.es/monitor/metrics/biotools:reactomepa:2.0.0/cmd/bioconductor.org",
+        "@license": "https://creativecommons.org/licenses/by/4.0/",
+        "@nmsp": "biotools",
+        "@type": "metrics",
+        "project": {
+            "publications": [
+                {
+                    "entries": [
+                        {
+                            "cit_count": 1279,
+                            "citations": [
+                                {
+                                    "count": 1,
+                                    "year": 2012
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2015
+                                },
+                                {
+                                    "count": 2,
+                                    "year": -1
+                                },
+                                {
+                                    "count": 10,
+                                    "year": 2016
+                                },
+                                {
+                                    "count": 21,
+                                    "year": 2017
+                                },
+                                {
+                                    "count": 33,
+                                    "year": 2018
+                                },
+                                {
+                                    "count": 53,
+                                    "year": 2019
+                                },
+                                {
+                                    "count": 101,
+                                    "year": 2020
+                                },
+                                {
+                                    "count": 150,
+                                    "year": 2023
+                                },
+                                {
+                                    "count": 155,
+                                    "year": 2024
+                                },
+                                {
+                                    "count": 164,
+                                    "year": 2021
+                                },
+                                {
+                                    "count": 186,
+                                    "year": 2022
+                                },
+                                {
+                                    "count": 190,
+                                    "year": 2025
+                                },
+                                {
+                                    "count": 212,
+                                    "year": 2026
+                                }
+                            ],
+                            "doi": "10.1039/c5mb00663e",
+                            "pmid": "26661513",
+                            "ref_count": 0,
+                            "refs": [],
+                            "title": "ReactomePA: an R/Bioconductor package for reactome pathway analysis and visualization.",
+                            "year": 2016
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "@id": "https://openebench.bsc.es/monitor/metrics/biotools:reactomepa:2.0.0/lib/bioconductor.org",
+        "@license": "https://creativecommons.org/licenses/by/4.0/",
+        "@nmsp": "biotools",
+        "@type": "metrics",
+        "project": {
+            "publications": [
+                {
+                    "entries": [
+                        {
+                            "cit_count": 1279,
+                            "citations": [
+                                {
+                                    "count": 1,
+                                    "year": 2012
+                                },
+                                {
+                                    "count": 1,
+                                    "year": 2015
+                                },
+                                {
+                                    "count": 2,
+                                    "year": -1
+                                },
+                                {
+                                    "count": 10,
+                                    "year": 2016
+                                },
+                                {
+                                    "count": 21,
+                                    "year": 2017
+                                },
+                                {
+                                    "count": 33,
+                                    "year": 2018
+                                },
+                                {
+                                    "count": 53,
+                                    "year": 2019
+                                },
+                                {
+                                    "count": 101,
+                                    "year": 2020
+                                },
+                                {
+                                    "count": 150,
+                                    "year": 2023
+                                },
+                                {
+                                    "count": 155,
+                                    "year": 2024
+                                },
+                                {
+                                    "count": 164,
+                                    "year": 2021
+                                },
+                                {
+                                    "count": 186,
+                                    "year": 2022
+                                },
+                                {
+                                    "count": 190,
+                                    "year": 2025
+                                },
+                                {
+                                    "count": 212,
                                     "year": 2026
                                 }
                             ],

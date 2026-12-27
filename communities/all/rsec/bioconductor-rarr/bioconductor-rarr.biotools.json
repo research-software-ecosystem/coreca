@@ -36,6 +36,13 @@
             ]
         },
         {
+            "name": "Robrecht Cannoodt",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Contributor"
+            ]
+        },
+        {
             "name": "Sharla Gelfand",
             "typeEntity": "Person",
             "typeRole": [
@@ -69,7 +76,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:55:03.588638Z",
+    "lastUpdate": "2026-12-06T01:39:59.700172Z",
     "license": "MIT",
     "name": "Rarr",
     "operatingSystem": [
@@ -88,6 +95,6 @@
         "Library"
     ],
     "version": [
-        "2.0.1"
+        "2.2.2"
     ]
 }

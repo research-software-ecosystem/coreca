@@ -29,7 +29,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/PECA_1.48.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/PECA_1.50.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -68,11 +68,11 @@
             ],
             "operation": [
                 {
-                    "term": "Differential gene expression analysis",
+                    "term": "Differential gene expression profiling",
                     "uri": "http://edamontology.org/operation_3223"
                 },
                 {
-                    "term": "Differential protein expression analysis",
+                    "term": "Differential protein expression profiling",
                     "uri": "http://edamontology.org/operation_3741"
                 }
             ],
@@ -124,7 +124,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:01:35.512703Z",
+    "lastUpdate": "2026-11-29T03:54:44.366541Z",
     "license": "GPL-2.0-or-later",
     "name": "PECA",
     "operatingSystem": [
@@ -162,6 +162,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.48.0"
+        "1.50.0"
     ]
 }

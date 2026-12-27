@@ -41,7 +41,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/CyTOFpower_1.18.1.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/CyTOFpower_1.20.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:18:02.145210Z",
+    "lastUpdate": "2026-11-29T01:46:47.681332Z",
     "license": "LGPL-3.0",
     "name": "CyTOFpower",
     "operatingSystem": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.18.1"
+        "1.20.0"
     ]
 }

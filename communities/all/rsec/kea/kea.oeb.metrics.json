@@ -20,7 +20,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 155,
+                            "cit_count": 158,
                             "citations": [
                                 {
                                     "count": 1,
@@ -33,10 +33,6 @@
                                 {
                                     "count": 4,
                                     "year": 2010
-                                },
-                                {
-                                    "count": 4,
-                                    "year": 2026
                                 },
                                 {
                                     "count": 5,
@@ -59,16 +55,24 @@
                                     "year": 2016
                                 },
                                 {
+                                    "count": 7,
+                                    "year": 2026
+                                },
+                                {
                                     "count": 8,
                                     "year": 2012
                                 },
                                 {
-                                    "count": 8,
+                                    "count": 9,
+                                    "year": 2014
+                                },
+                                {
+                                    "count": 9,
                                     "year": 2023
                                 },
                                 {
                                     "count": 9,
-                                    "year": 2014
+                                    "year": 2025
                                 },
                                 {
                                     "count": 10,
@@ -77,10 +81,6 @@
                                 {
                                     "count": 10,
                                     "year": 2024
-                                },
-                                {
-                                    "count": 10,
-                                    "year": 2025
                                 },
                                 {
                                     "count": 11,

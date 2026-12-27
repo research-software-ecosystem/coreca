@@ -37,23 +37,23 @@
                                     "year": 2021
                                 },
                                 {
-                                    "count": 20,
-                                    "year": 2024
+                                    "count": 21,
+                                    "year": 2022
                                 },
                                 {
                                     "count": 21,
-                                    "year": 2022
+                                    "year": 2024
                                 },
                                 {
                                     "count": 22,
                                     "year": 2023
                                 },
                                 {
-                                    "count": 41,
+                                    "count": 42,
                                     "year": 2025
                                 },
                                 {
-                                    "count": 49,
+                                    "count": 47,
                                     "year": 2026
                                 }
                             ],
@@ -141,6 +141,31 @@
     },
     {
         "@id": "https://openebench.bsc.es/monitor/metrics/biotools:deqms:1.30.0/lib/bioconductor.org",
+        "@license": "https://creativecommons.org/licenses/by/4.0/",
+        "@nmsp": "biotools",
+        "@type": "metrics",
+        "project": {
+            "publications": [
+                {
+                    "entries": [
+                        {
+                            "cit_count": 0,
+                            "citations": [],
+                            "doi": "10.18129/B9.bioc.DEqMS",
+                            "pmcid": null,
+                            "pmid": null,
+                            "ref_count": 0,
+                            "refs": [],
+                            "title": null,
+                            "year": null
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "@id": "https://openebench.bsc.es/monitor/metrics/biotools:deqms:1.32.0/lib/bioconductor.org",
         "@license": "https://creativecommons.org/licenses/by/4.0/",
         "@nmsp": "biotools",
         "@type": "metrics",

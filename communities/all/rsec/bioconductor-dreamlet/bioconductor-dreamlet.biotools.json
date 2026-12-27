@@ -21,28 +21,24 @@
             "type": [
                 "User manual"
             ],
-            "url": "https://bioconductor.org/packages/variancePartition"
+            "url": "https://bioconductor.org/packages/dreamlet"
         }
     ],
     "download": [
         {
             "type": "Source code",
-            "url": "http://bioconductor.org/packages/variancePartition"
-        },
-        {
-            "type": "Source code",
-            "url": "https://DiseaseNeuroGenomics.github.io/variancePartition"
+            "url": "https://DiseaseNeurogenomics.github.io/dreamlet"
         }
     ],
     "editPermission": {
         "type": "private"
     },
-    "homepage": "https://bioconductor.org/packages/variancePartition",
+    "homepage": "https://bioconductor.org/packages/dreamlet",
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-22T22:38:31.841739Z",
-    "license": "GPL-2.0",
+    "lastUpdate": "2026-12-13T01:46:16.507784Z",
+    "license": "Artistic-2.0",
     "name": "dreamlet",
     "operatingSystem": [
         "Linux",
@@ -104,46 +100,6 @@
                 ],
                 "title": "Efficient differential expression analysis of large-scale single cell transcriptomics data using dreamlet"
             }
-        },
-        {
-            "doi": "10.1093/bioinformatics/btaa687",
-            "metadata": {
-                "abstract": "<h4>Summary</h4>Large-scale transcriptome studies with multiple samples per individual are widely used to study disease biology. Yet, current methods for differential expression are inadequate for cross-individual testing for these repeated measures designs. Most problematic, we observe across multiple datasets that current methods can give reproducible false-positive findings that are driven by genetic regulation of gene expression, yet are unrelated to the trait of interest. Here, we introduce a statistical software package, dream, that increases power, controls the false positive rate, enables multiple types of hypothesis tests, and integrates with standard workflows. In 12 analyses in 6 independent datasets, dream yields biological insight not found with existing software while addressing the issue of reproducible false-positive findings.<h4>Availability and implementation</h4>Dream is available within the variancePartition Bioconductor package at http://bioconductor.org/packages/variancePartition.<h4>Contact</h4>gabriel.hoffman@mssm.edu.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-                "authors": [
-                    {
-                        "name": "Hoffman GE"
-                    },
-                    {
-                        "name": "Roussos P"
-                    }
-                ],
-                "citationCount": 302,
-                "date": "2021-04-01T00:00:00Z",
-                "journal": "Bioinformatics (Oxford, England)",
-                "title": "Dream: powerful differential expression analysis for repeated measures designs."
-            },
-            "pmcid": "PMC8055218",
-            "pmid": "32730587"
-        },
-        {
-            "doi": "10.1186/s12859-016-1323-z",
-            "metadata": {
-                "abstract": "<h4>Background</h4>As large-scale studies of gene expression with multiple sources of biological and technical variation become widely adopted, characterizing these drivers of variation becomes essential to understanding disease biology and regulatory genetics.<h4>Results</h4>We describe a statistical and visualization framework, variancePartition, to prioritize drivers of variation based on a genome-wide summary, and identify genes that deviate from the genome-wide trend. Using a linear mixed model, variancePartition quantifies variation in each expression trait attributable to differences in disease status, sex, cell or tissue type, ancestry, genetic background, experimental stimulus, or technical variables. Analysis of four large-scale transcriptome profiling datasets illustrates that variancePartition recovers striking patterns of biological and technical variation that are reproducible across multiple datasets.<h4>Conclusions</h4>Our open source software, variancePartition, enables rapid interpretation of complex gene expression studies as well as other high-throughput genomics assays. variancePartition is available from Bioconductor: http://bioconductor.org/packages/variancePartition .",
-                "authors": [
-                    {
-                        "name": "Hoffman GE"
-                    },
-                    {
-                        "name": "Schadt EE"
-                    }
-                ],
-                "citationCount": 701,
-                "date": "2016-11-01T00:00:00Z",
-                "journal": "BMC bioinformatics",
-                "title": "variancePartition: interpreting drivers of variation in complex gene expression studies."
-            },
-            "pmcid": "PMC5123296",
-            "pmid": "27884101"
         }
     ],
     "toolType": [
@@ -151,6 +107,6 @@
         "Library"
     ],
     "version": [
-        "1.42.0"
+        "1.12.0"
     ]
 }

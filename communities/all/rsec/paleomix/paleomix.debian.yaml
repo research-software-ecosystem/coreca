@@ -19,7 +19,7 @@ bib:
 - key: doi
   value: 10.1038/nprot.2014.063
 popcon:
-- insts: 119
-  olde: 79
+- insts: 121
+  olde: 82
   recent: 30
-  vote: 10
+  vote: 9

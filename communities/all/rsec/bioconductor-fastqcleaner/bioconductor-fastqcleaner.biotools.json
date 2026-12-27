@@ -41,7 +41,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/FastqCleaner_1.30.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/FastqCleaner_1.31.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:19:52.951907Z",
+    "lastUpdate": "2026-11-29T01:52:36.338569Z",
     "license": "MIT",
     "name": "FastqCleaner",
     "operatingSystem": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.30.0"
+        "1.31.0"
     ]
 }

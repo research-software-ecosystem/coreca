@@ -27,7 +27,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 637,
+                            "cit_count": 653,
                             "citations": [
                                 {
                                     "count": 2,
@@ -54,12 +54,12 @@
                                     "year": 2023
                                 },
                                 {
-                                    "count": 154,
-                                    "year": 2026
-                                },
-                                {
                                     "count": 160,
                                     "year": 2025
+                                },
+                                {
+                                    "count": 170,
+                                    "year": 2026
                                 }
                             ],
                             "doi": "10.3390/v12111268",

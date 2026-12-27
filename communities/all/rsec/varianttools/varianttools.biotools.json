@@ -28,7 +28,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/VariantTools_1.54.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/VariantTools_1.56.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -59,7 +59,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T16:05:02.213473Z",
+    "lastUpdate": "2026-11-29T04:26:20.230832Z",
     "license": "Artistic-2.0",
     "name": "VariantTools",
     "operatingSystem": [
@@ -89,6 +89,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.54.0"
+        "1.56.0"
     ]
 }

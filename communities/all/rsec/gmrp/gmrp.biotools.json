@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/GMRP_1.40.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/GMRP_1.42.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -42,7 +42,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:47:56.562978Z",
+    "lastUpdate": "2026-11-29T03:25:27.268727Z",
     "license": "GPL-2.0-or-later",
     "name": "GMRP",
     "operatingSystem": [
@@ -68,6 +68,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.40.0"
+        "1.42.0"
     ]
 }

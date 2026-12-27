@@ -1,0 +1,61 @@
+{
+    "additionDate": "2026-11-29T04:38:00.095978Z",
+    "biotoolsCURIE": "biotools:bioconductor-scoverlay",
+    "biotoolsID": "bioconductor-scoverlay",
+    "collectionID": [
+        "BioConductor"
+    ],
+    "credit": [
+        {
+            "name": "Bernat Gel",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer",
+                "Maintainer"
+            ]
+        }
+    ],
+    "description": "scOverlay provides publication-grade plotting helpers to display a foreground feature (gene expression or metadata) on top of a contextual background (clusters, cell types, samples, or a solid colour) in the same reduced dimension panel, each with independent colour scales (via ggnewscale). It integrates with SingleCellExperiment / SummarizedExperiment, supports flexible subsetting of foreground cells, multiple assays (e.g. counts, logcounts), and grid arrangements by user-defined grouping columns.",
+    "documentation": [
+        {
+            "type": [
+                "User manual"
+            ],
+            "url": "https://bioconductor.org/packages/scOverlay"
+        }
+    ],
+    "download": [
+        {
+            "type": "Source code",
+            "url": "https://github.com/bernatgel/scOverlay"
+        }
+    ],
+    "editPermission": {
+        "type": "private"
+    },
+    "homepage": "https://bioconductor.org/packages/scOverlay",
+    "language": [
+        "R"
+    ],
+    "lastUpdate": "2026-11-29T04:38:00.106399Z",
+    "license": "Artistic-2.0",
+    "name": "scOverlay",
+    "operatingSystem": [
+        "Linux",
+        "Mac",
+        "Windows"
+    ],
+    "owner": "gh2biotools",
+    "publication": [
+        {
+            "doi": "10.18129/B9.bioc.scOverlay"
+        }
+    ],
+    "toolType": [
+        "Command-line tool",
+        "Library"
+    ],
+    "version": [
+        "1.0.0"
+    ]
+}

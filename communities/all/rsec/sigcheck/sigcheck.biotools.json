@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/SigCheck_2.44.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/SigCheck_2.46.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -42,7 +42,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:08:46.230118Z",
+    "lastUpdate": "2026-11-29T04:11:54.852268Z",
     "license": "Artistic-2.0",
     "name": "SigCheck",
     "operatingSystem": [
@@ -68,6 +68,6 @@
     ],
     "validated": 1,
     "version": [
-        "2.44.0"
+        "2.46.0"
     ]
 }

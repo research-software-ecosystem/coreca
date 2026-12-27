@@ -76,7 +76,7 @@
         "C++",
         "Python"
     ],
-    "lastUpdate": "2026-11-22T22:42:34.622937Z",
+    "lastUpdate": "2026-12-06T02:00:20.358722Z",
     "license": "GPL-2.0",
     "maturity": "Mature",
     "name": "SpliceMap",
@@ -187,7 +187,7 @@
                         "name": "Trapnell C"
                     }
                 ],
-                "citationCount": 18167,
+                "citationCount": 18344,
                 "date": "2009-01-01T00:00:00Z",
                 "journal": "Genome biology",
                 "title": "Ultrafast and memory-efficient alignment of short DNA sequences to the human genome."
@@ -207,6 +207,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.52.0"
+        "1.54.0"
     ]
 }

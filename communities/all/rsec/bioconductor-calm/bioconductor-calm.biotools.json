@@ -27,7 +27,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/calm_1.26.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/calm_1.28.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:16:07.524811Z",
+    "lastUpdate": "2026-11-29T01:41:53.278216Z",
     "license": "GPL-2.0",
     "name": "calm",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.26.0"
+        "1.28.0"
     ]
 }

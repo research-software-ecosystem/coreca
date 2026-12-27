@@ -65,12 +65,14 @@
         {
             "note": "Docker Compose deployment of Cocos with the bio service and the model service; python deploy.py --mock runs a local demo.",
             "type": "Container file",
-            "url": "https://github.com/DEAL-US/Cocos-deployment"
+            "url": "https://github.com/DEAL-US/Cocos-deployment/releases/tag/v1.0.0",
+            "version": "1.0.0"
         },
         {
             "note": "Source code of the Cocos web framework (Python/Django)",
             "type": "Source code",
-            "url": "https://github.com/DEAL-US/Cocos"
+            "url": "https://github.com/DEAL-US/Cocos/releases/tag/v1.0.0",
+            "version": "1.0.0"
         }
     ],
     "editPermission": {
@@ -158,15 +160,15 @@
             ]
         }
     ],
-    "homepage": "https://github.com/DEAL-US/Cocos",
+    "homepage": "https://gin.us.es/cocos/",
     "language": [
         "Python"
     ],
-    "lastUpdate": "2026-11-10T15:52:42.287167Z",
-    "license": "GPL-3.0",
+    "lastUpdate": "2026-12-14T13:30:45.866296Z",
+    "license": "AGPL-3.0",
     "link": [
         {
-            "note": "AMRF application profile used to describe the models (also in BioPortal and FAIRsharing)",
+            "note": "AMRF application profile used to describe the models (also in BioPortal and FAIRsharing) DOI: 10.5281/zenodo.24083395.",
             "type": [
                 "Other"
             ],
@@ -187,6 +189,20 @@
             "url": "https://github.com/DEAL-US/Cocos-deployment"
         },
         {
+            "note": "Public instance of Cocos.",
+            "type": [
+                "Service"
+            ],
+            "url": "https://gin.us.es/cocos/"
+        },
+        {
+            "note": "SPARQL endpoint of the model registry (SPARQL 1.1; a GET without a query returns its Service Description).",
+            "type": [
+                "Service"
+            ],
+            "url": "https://gin.us.es/cocos/sparql"
+        },
+        {
             "note": "Source code of the Cocos web framework.",
             "type": [
                 "Repository"
@@ -199,6 +215,13 @@
     "operatingSystem": [
         "Linux",
         "Windows"
+    ],
+    "otherID": [
+        {
+            "type": "doi",
+            "value": "doi:10.5281/zenodo.25193014",
+            "version": "1.0.0"
+        }
     ],
     "owner": "maria9",
     "relation": [
@@ -224,6 +247,7 @@
         }
     ],
     "toolType": [
+        "Web API",
         "Web application"
     ],
     "topic": [
@@ -247,5 +271,8 @@
             "term": "Ontology and terminology",
             "uri": "http://edamontology.org/topic_0089"
         }
+    ],
+    "version": [
+        "1.0.0"
     ]
 }

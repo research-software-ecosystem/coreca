@@ -24,7 +24,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 420,
+                            "cit_count": 429,
                             "citations": [
                                 {
                                     "count": 1,
@@ -43,7 +43,7 @@
                                     "year": 2018
                                 },
                                 {
-                                    "count": 26,
+                                    "count": 28,
                                     "year": 2019
                                 },
                                 {
@@ -51,15 +51,15 @@
                                     "year": 2020
                                 },
                                 {
-                                    "count": 43,
+                                    "count": 44,
                                     "year": 2024
                                 },
                                 {
-                                    "count": 47,
+                                    "count": 49,
                                     "year": 2025
                                 },
                                 {
-                                    "count": 47,
+                                    "count": 49,
                                     "year": 2026
                                 },
                                 {
@@ -67,11 +67,11 @@
                                     "year": 2023
                                 },
                                 {
-                                    "count": 51,
+                                    "count": 52,
                                     "year": 2022
                                 },
                                 {
-                                    "count": 58,
+                                    "count": 59,
                                     "year": 2021
                                 }
                             ],
@@ -133,7 +133,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 420,
+                            "cit_count": 429,
                             "citations": [
                                 {
                                     "count": 1,
@@ -152,7 +152,7 @@
                                     "year": 2018
                                 },
                                 {
-                                    "count": 26,
+                                    "count": 28,
                                     "year": 2019
                                 },
                                 {
@@ -160,15 +160,15 @@
                                     "year": 2020
                                 },
                                 {
-                                    "count": 43,
+                                    "count": 44,
                                     "year": 2024
                                 },
                                 {
-                                    "count": 47,
+                                    "count": 49,
                                     "year": 2025
                                 },
                                 {
-                                    "count": 47,
+                                    "count": 49,
                                     "year": 2026
                                 },
                                 {
@@ -176,11 +176,11 @@
                                     "year": 2023
                                 },
                                 {
-                                    "count": 51,
+                                    "count": 52,
                                     "year": 2022
                                 },
                                 {
-                                    "count": 58,
+                                    "count": 59,
                                     "year": 2021
                                 }
                             ],
@@ -506,7 +506,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 420,
+                            "cit_count": 429,
                             "citations": [
                                 {
                                     "count": 1,
@@ -525,7 +525,7 @@
                                     "year": 2018
                                 },
                                 {
-                                    "count": 26,
+                                    "count": 28,
                                     "year": 2019
                                 },
                                 {
@@ -533,15 +533,15 @@
                                     "year": 2020
                                 },
                                 {
-                                    "count": 43,
+                                    "count": 44,
                                     "year": 2024
                                 },
                                 {
-                                    "count": 47,
+                                    "count": 49,
                                     "year": 2025
                                 },
                                 {
-                                    "count": 47,
+                                    "count": 49,
                                     "year": 2026
                                 },
                                 {
@@ -549,11 +549,11 @@
                                     "year": 2023
                                 },
                                 {
-                                    "count": 51,
+                                    "count": 52,
                                     "year": 2022
                                 },
                                 {
-                                    "count": 58,
+                                    "count": 59,
                                     "year": 2021
                                 }
                             ],
@@ -579,7 +579,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 420,
+                            "cit_count": 429,
                             "citations": [
                                 {
                                     "count": 1,
@@ -598,7 +598,7 @@
                                     "year": 2018
                                 },
                                 {
-                                    "count": 26,
+                                    "count": 28,
                                     "year": 2019
                                 },
                                 {
@@ -606,15 +606,15 @@
                                     "year": 2020
                                 },
                                 {
-                                    "count": 43,
+                                    "count": 44,
                                     "year": 2024
                                 },
                                 {
-                                    "count": 47,
+                                    "count": 49,
                                     "year": 2025
                                 },
                                 {
-                                    "count": 47,
+                                    "count": 49,
                                     "year": 2026
                                 },
                                 {
@@ -622,11 +622,157 @@
                                     "year": 2023
                                 },
                                 {
-                                    "count": 51,
+                                    "count": 52,
                                     "year": 2022
                                 },
                                 {
-                                    "count": 58,
+                                    "count": 59,
+                                    "year": 2021
+                                }
+                            ],
+                            "doi": "10.1093/bioinformatics/btv715",
+                            "pmid": "26668002",
+                            "ref_count": 0,
+                            "refs": [],
+                            "title": "destiny: diffusion maps for large-scale single-cell data in R.",
+                            "year": 2015
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "@id": "https://openebench.bsc.es/monitor/metrics/biotools:destiny:3.28.0/cmd/bioconductor.org",
+        "@license": "https://creativecommons.org/licenses/by/4.0/",
+        "@nmsp": "biotools",
+        "@type": "metrics",
+        "project": {
+            "publications": [
+                {
+                    "entries": [
+                        {
+                            "cit_count": 429,
+                            "citations": [
+                                {
+                                    "count": 1,
+                                    "year": -1
+                                },
+                                {
+                                    "count": 9,
+                                    "year": 2016
+                                },
+                                {
+                                    "count": 20,
+                                    "year": 2017
+                                },
+                                {
+                                    "count": 26,
+                                    "year": 2018
+                                },
+                                {
+                                    "count": 28,
+                                    "year": 2019
+                                },
+                                {
+                                    "count": 42,
+                                    "year": 2020
+                                },
+                                {
+                                    "count": 44,
+                                    "year": 2024
+                                },
+                                {
+                                    "count": 49,
+                                    "year": 2025
+                                },
+                                {
+                                    "count": 49,
+                                    "year": 2026
+                                },
+                                {
+                                    "count": 50,
+                                    "year": 2023
+                                },
+                                {
+                                    "count": 52,
+                                    "year": 2022
+                                },
+                                {
+                                    "count": 59,
+                                    "year": 2021
+                                }
+                            ],
+                            "doi": "10.1093/bioinformatics/btv715",
+                            "pmid": "26668002",
+                            "ref_count": 0,
+                            "refs": [],
+                            "title": "destiny: diffusion maps for large-scale single-cell data in R.",
+                            "year": 2015
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "@id": "https://openebench.bsc.es/monitor/metrics/biotools:destiny:3.28.0/lib/bioconductor.org",
+        "@license": "https://creativecommons.org/licenses/by/4.0/",
+        "@nmsp": "biotools",
+        "@type": "metrics",
+        "project": {
+            "publications": [
+                {
+                    "entries": [
+                        {
+                            "cit_count": 429,
+                            "citations": [
+                                {
+                                    "count": 1,
+                                    "year": -1
+                                },
+                                {
+                                    "count": 9,
+                                    "year": 2016
+                                },
+                                {
+                                    "count": 20,
+                                    "year": 2017
+                                },
+                                {
+                                    "count": 26,
+                                    "year": 2018
+                                },
+                                {
+                                    "count": 28,
+                                    "year": 2019
+                                },
+                                {
+                                    "count": 42,
+                                    "year": 2020
+                                },
+                                {
+                                    "count": 44,
+                                    "year": 2024
+                                },
+                                {
+                                    "count": 49,
+                                    "year": 2025
+                                },
+                                {
+                                    "count": 49,
+                                    "year": 2026
+                                },
+                                {
+                                    "count": 50,
+                                    "year": 2023
+                                },
+                                {
+                                    "count": 52,
+                                    "year": 2022
+                                },
+                                {
+                                    "count": 59,
                                     "year": 2021
                                 }
                             ],

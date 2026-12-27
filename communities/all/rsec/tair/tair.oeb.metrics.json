@@ -15,7 +15,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1391,
+                            "cit_count": 1403,
                             "citations": [
                                 {
                                     "count": 1,
@@ -38,7 +38,7 @@
                                     "year": 2014
                                 },
                                 {
-                                    "count": 89,
+                                    "count": 88,
                                     "year": 2018
                                 },
                                 {
@@ -62,16 +62,12 @@
                                     "year": 2015
                                 },
                                 {
-                                    "count": 99,
+                                    "count": 100,
                                     "year": 2024
                                 },
                                 {
                                     "count": 103,
                                     "year": 2021
-                                },
-                                {
-                                    "count": 110,
-                                    "year": 2026
                                 },
                                 {
                                     "count": 114,
@@ -80,6 +76,10 @@
                                 {
                                     "count": 121,
                                     "year": 2025
+                                },
+                                {
+                                    "count": 122,
+                                    "year": 2026
                                 }
                             ],
                             "doi": "10.1093/nar/gkr1090",

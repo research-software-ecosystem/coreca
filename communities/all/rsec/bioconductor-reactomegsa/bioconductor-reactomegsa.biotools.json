@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-22T21:26:44.895973Z",
+    "lastUpdate": "2026-11-29T02:27:05.083492Z",
     "license": "MIT",
     "name": "ReactomeGSA",
     "operatingSystem": [
@@ -109,7 +109,7 @@
                         "name": "Ragueneau E"
                     }
                 ],
-                "citationCount": 14,
+                "citationCount": 21,
                 "date": "2024-06-01T00:00:00Z",
                 "journal": "Bioinformatics (Oxford, England)",
                 "title": "ReactomeGSA: new features to simplify public data reuse."
@@ -123,6 +123,6 @@
         "Library"
     ],
     "version": [
-        "1.26.0"
+        "1.28.0"
     ]
 }

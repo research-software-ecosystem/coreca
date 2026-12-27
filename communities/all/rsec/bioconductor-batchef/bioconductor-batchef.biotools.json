@@ -58,7 +58,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:53:16.101425Z",
+    "lastUpdate": "2026-11-29T01:39:25.402757Z",
     "license": "GPL-3.0-or-later",
     "name": "BatChef",
     "operatingSystem": [
@@ -77,6 +77,6 @@
         "Library"
     ],
     "version": [
-        "1.0.2"
+        "1.2.0"
     ]
 }

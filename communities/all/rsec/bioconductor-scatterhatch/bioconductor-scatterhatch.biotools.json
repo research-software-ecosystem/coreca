@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-08-30T02:50:55.958671Z",
+    "lastUpdate": "2026-11-29T02:32:45.882666Z",
     "license": "MIT",
     "name": "scatterHatch",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.18.0"
+        "1.20.0"
     ]
 }

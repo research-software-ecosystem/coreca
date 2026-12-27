@@ -196,6 +196,13 @@
             ]
         },
         {
+            "name": "Sabuj Bhowmick",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Contributor"
+            ]
+        },
+        {
             "name": "Sam Hillman",
             "typeEntity": "Person",
             "typeRole": [
@@ -265,7 +272,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:24:00.071670Z",
+    "lastUpdate": "2026-11-29T02:06:21.260558Z",
     "license": "Artistic-2.0",
     "name": "mia",
     "operatingSystem": [
@@ -284,6 +291,6 @@
         "Library"
     ],
     "version": [
-        "1.20.0"
+        "1.22.1"
     ]
 }

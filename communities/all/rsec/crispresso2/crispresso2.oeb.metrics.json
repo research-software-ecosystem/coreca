@@ -22,8 +22,12 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 300,
+                            "cit_count": 305,
                             "citations": [
+                                {
+                                    "count": 1,
+                                    "year": 2027
+                                },
                                 {
                                     "count": 2,
                                     "year": 2016
@@ -33,7 +37,7 @@
                                     "year": 2024
                                 },
                                 {
-                                    "count": 20,
+                                    "count": 21,
                                     "year": 2026
                                 },
                                 {
@@ -45,7 +49,7 @@
                                     "year": 2017
                                 },
                                 {
-                                    "count": 27,
+                                    "count": 28,
                                     "year": 2025
                                 },
                                 {
@@ -53,7 +57,7 @@
                                     "year": 2022
                                 },
                                 {
-                                    "count": 36,
+                                    "count": 37,
                                     "year": 2021
                                 },
                                 {
@@ -65,7 +69,7 @@
                                     "year": 2020
                                 },
                                 {
-                                    "count": 45,
+                                    "count": 46,
                                     "year": 2019
                                 }
                             ],
@@ -91,14 +95,14 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1178,
+                            "cit_count": 1204,
                             "citations": [
                                 {
                                     "count": 4,
                                     "year": 2027
                                 },
                                 {
-                                    "count": 14,
+                                    "count": 15,
                                     "year": 2019
                                 },
                                 {
@@ -106,11 +110,11 @@
                                     "year": 2020
                                 },
                                 {
-                                    "count": 105,
+                                    "count": 107,
                                     "year": 2021
                                 },
                                 {
-                                    "count": 142,
+                                    "count": 144,
                                     "year": 2022
                                 },
                                 {
@@ -118,23 +122,36 @@
                                     "year": 2023
                                 },
                                 {
-                                    "count": 207,
+                                    "count": 209,
                                     "year": 2024
                                 },
                                 {
-                                    "count": 213,
+                                    "count": 229,
                                     "year": 2026
                                 },
                                 {
-                                    "count": 251,
+                                    "count": 254,
                                     "year": 2025
                                 }
                             ],
                             "doi": "10.1038/s41587-019-0032-3",
                             "pmcid": "PMC6533916",
                             "pmid": "30809026",
-                            "ref_count": 0,
-                            "refs": [],
+                            "ref_count": 8,
+                            "refs": [
+                                {
+                                    "count": 1,
+                                    "year": 2018
+                                },
+                                {
+                                    "count": 2,
+                                    "year": 2017
+                                },
+                                {
+                                    "count": 5,
+                                    "year": 2016
+                                }
+                            ],
                             "title": "CRISPResso2 provides accurate and rapid genome editing sequence analysis.",
                             "year": 2019
                         }
@@ -178,8 +195,12 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 300,
+                            "cit_count": 305,
                             "citations": [
+                                {
+                                    "count": 1,
+                                    "year": 2027
+                                },
                                 {
                                     "count": 2,
                                     "year": 2016
@@ -189,7 +210,7 @@
                                     "year": 2024
                                 },
                                 {
-                                    "count": 20,
+                                    "count": 21,
                                     "year": 2026
                                 },
                                 {
@@ -201,7 +222,7 @@
                                     "year": 2017
                                 },
                                 {
-                                    "count": 27,
+                                    "count": 28,
                                     "year": 2025
                                 },
                                 {
@@ -209,7 +230,7 @@
                                     "year": 2022
                                 },
                                 {
-                                    "count": 36,
+                                    "count": 37,
                                     "year": 2021
                                 },
                                 {
@@ -221,7 +242,7 @@
                                     "year": 2020
                                 },
                                 {
-                                    "count": 45,
+                                    "count": 46,
                                     "year": 2019
                                 }
                             ],
@@ -247,14 +268,14 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1178,
+                            "cit_count": 1204,
                             "citations": [
                                 {
                                     "count": 4,
                                     "year": 2027
                                 },
                                 {
-                                    "count": 14,
+                                    "count": 15,
                                     "year": 2019
                                 },
                                 {
@@ -262,11 +283,11 @@
                                     "year": 2020
                                 },
                                 {
-                                    "count": 105,
+                                    "count": 107,
                                     "year": 2021
                                 },
                                 {
-                                    "count": 142,
+                                    "count": 144,
                                     "year": 2022
                                 },
                                 {
@@ -274,23 +295,36 @@
                                     "year": 2023
                                 },
                                 {
-                                    "count": 207,
+                                    "count": 209,
                                     "year": 2024
                                 },
                                 {
-                                    "count": 213,
+                                    "count": 229,
                                     "year": 2026
                                 },
                                 {
-                                    "count": 251,
+                                    "count": 254,
                                     "year": 2025
                                 }
                             ],
                             "doi": "10.1038/s41587-019-0032-3",
                             "pmcid": "PMC6533916",
                             "pmid": "30809026",
-                            "ref_count": 0,
-                            "refs": [],
+                            "ref_count": 8,
+                            "refs": [
+                                {
+                                    "count": 1,
+                                    "year": 2018
+                                },
+                                {
+                                    "count": 2,
+                                    "year": 2017
+                                },
+                                {
+                                    "count": 5,
+                                    "year": 2016
+                                }
+                            ],
                             "title": "CRISPResso2 provides accurate and rapid genome editing sequence analysis.",
                             "year": 2019
                         }
@@ -455,7 +489,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 64,
+                            "cit_count": 66,
                             "citations": [
                                 {
                                     "count": 1,
@@ -478,7 +512,7 @@
                                     "year": 2025
                                 },
                                 {
-                                    "count": 7,
+                                    "count": 9,
                                     "year": 2026
                                 },
                                 {
@@ -576,7 +610,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 64,
+                            "cit_count": 66,
                             "citations": [
                                 {
                                     "count": 1,
@@ -599,7 +633,7 @@
                                     "year": 2025
                                 },
                                 {
-                                    "count": 7,
+                                    "count": 9,
                                     "year": 2026
                                 },
                                 {

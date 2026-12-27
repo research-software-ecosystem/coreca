@@ -28,23 +28,27 @@
             "type": [
                 "User manual"
             ],
-            "url": "https://bioconductor.org/packages/struct"
+            "url": "https://bioconductor.org/packages/structToolbox"
         }
     ],
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/struct_1.24.0.tar.gz"
+            "url": "https://computational-metabolomics.github.io/structToolbox/"
+        },
+        {
+            "type": "Source code",
+            "url": "https://github.com/computational-metabolomics/structToolbox"
         }
     ],
     "editPermission": {
         "type": "private"
     },
-    "homepage": "https://bioconductor.org/packages/struct",
+    "homepage": "https://bioconductor.org/packages/structToolbox",
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-23T09:02:01.230132Z",
+    "lastUpdate": "2026-12-20T01:17:26.258625Z",
     "license": "GPL-3.0",
     "name": "struct",
     "operatingSystem": [
@@ -69,7 +73,7 @@
                         "name": "Weber RJM"
                     }
                 ],
-                "citationCount": 23,
+                "citationCount": 24,
                 "date": "2021-04-01T00:00:00Z",
                 "journal": "Bioinformatics (Oxford, England)",
                 "title": "struct: an R/Bioconductor-based framework for standardized metabolomics data analysis and beyond."
@@ -83,6 +87,6 @@
         "Library"
     ],
     "version": [
-        "1.24.0"
+        "1.26.0"
     ]
 }

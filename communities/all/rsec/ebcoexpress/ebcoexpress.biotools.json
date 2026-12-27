@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/EBcoexpress_1.56.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/EBcoexpress_1.58.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -50,7 +50,7 @@
             ],
             "operation": [
                 {
-                    "term": "Gene expression correlation",
+                    "term": "Expression correlation analysis",
                     "uri": "http://edamontology.org/operation_3463"
                 }
             ],
@@ -122,7 +122,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:42:51.796410Z",
+    "lastUpdate": "2026-11-29T03:10:59.148077Z",
     "license": "GPL-2.0-or-later",
     "name": "EBcoexpress",
     "operatingSystem": [
@@ -156,6 +156,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.56.0"
+        "1.58.0"
     ]
 }

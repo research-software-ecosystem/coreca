@@ -41,7 +41,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/HubPub_1.20.2.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/HubPub_1.22.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:21:59.772820Z",
+    "lastUpdate": "2026-11-29T01:57:20.415929Z",
     "license": "Artistic-2.0",
     "name": "HubPub",
     "operatingSystem": [
@@ -70,6 +70,6 @@
         "Library"
     ],
     "version": [
-        "1.20.2"
+        "1.22.0"
     ]
 }

@@ -27,7 +27,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/HVP_1.2.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/HVP_1.4.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -37,7 +37,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:22:03.269536Z",
+    "lastUpdate": "2026-11-29T01:57:24.705608Z",
     "license": "MIT",
     "name": "HVP",
     "operatingSystem": [
@@ -56,6 +56,6 @@
         "Library"
     ],
     "version": [
-        "1.2.0"
+        "1.4.0"
     ]
 }

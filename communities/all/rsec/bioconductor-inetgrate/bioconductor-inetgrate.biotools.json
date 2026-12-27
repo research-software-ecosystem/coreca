@@ -48,7 +48,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/iNETgrate_1.10.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/iNETgrate_1.12.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -58,7 +58,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-22T21:25:59.974598Z",
+    "lastUpdate": "2026-11-29T01:58:24.035605Z",
     "license": "GPL-3.0",
     "name": "iNETgrate",
     "operatingSystem": [
@@ -72,6 +72,6 @@
         "Library"
     ],
     "version": [
-        "1.10.0"
+        "1.12.0"
     ]
 }

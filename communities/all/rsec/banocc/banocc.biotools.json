@@ -35,7 +35,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/banocc_1.36.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/banocc_1.38.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -55,7 +55,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:32:00.298622Z",
+    "lastUpdate": "2026-11-29T01:32:40.489767Z",
     "license": "MIT",
     "link": [
         {
@@ -94,6 +94,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.36.0"
+        "1.38.0"
     ]
 }

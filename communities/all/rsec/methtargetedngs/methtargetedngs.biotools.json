@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MethTargetedNGS_1.44.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MethTargetedNGS_1.46.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -70,7 +70,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:55:29.153961Z",
+    "lastUpdate": "2026-11-29T03:42:40.559822Z",
     "license": "Artistic-2.0",
     "name": "MethTargetedNGS",
     "operatingSystem": [
@@ -100,6 +100,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.44.0"
+        "1.46.0"
     ]
 }

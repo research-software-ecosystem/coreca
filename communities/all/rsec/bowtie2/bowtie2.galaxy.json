@@ -19,6 +19,9 @@
     "Homepage": "http://bowtie-bio.sourceforge.net/bowtie2",
     "Latest_suite_conda_package_version": "2.5.5",
     "Number_of_tools_on_ChemFlow": 0,
+    "Number_of_tools_on_Codon_Harmonizer": 0,
+    "Number_of_tools_on_Galaxy@AuBi": 1,
+    "Number_of_tools_on_Galaxy@Pasteur": 1,
     "Number_of_tools_on_GalaxyTrakr": 1,
     "Number_of_tools_on_HCEMM_Galaxy": 1,
     "Number_of_tools_on_HyPhy_HIV_NGS_Tools": 0,
@@ -26,6 +29,7 @@
     "Number_of_tools_on_ImmPort_Galaxy": 0,
     "Number_of_tools_on_InteractoMIX": 0,
     "Number_of_tools_on_Lebanese_University_Galaxy": 0,
+    "Number_of_tools_on_MISSISSIPPI": 1,
     "Number_of_tools_on_Mandoiu_Lab": 0,
     "Number_of_tools_on_Oqtans": 1,
     "Number_of_tools_on_Palfinder": 0,
@@ -34,7 +38,7 @@
     "Number_of_tools_on_UseGalaxy.ca": 1,
     "Number_of_tools_on_UseGalaxy.cz": 1,
     "Number_of_tools_on_UseGalaxy.eu": 1,
-    "Number_of_tools_on_UseGalaxy.fr": 1,
+    "Number_of_tools_on_UseGalaxy.fr": 0,
     "Number_of_tools_on_UseGalaxy.no": 1,
     "Number_of_tools_on_UseGalaxy.org.au": 1,
     "Number_of_tools_on_UseGalaxy.org_(Main)": 1,
@@ -55,15 +59,15 @@
     ],
     "Related_Workflows": [
         {
-            "create_time": "2026-11-04",
-            "latest_version": "2",
-            "link": "https://workflowhub.eu/workflows/2352?version=2",
+            "create_time": "2026-11-22",
+            "latest_version": "3",
+            "link": "https://workflowhub.eu/workflows/2352?version=3",
             "name": "single-sample-binning/main"
         },
         {
-            "create_time": "2026-11-04",
-            "latest_version": "2",
-            "link": "https://workflowhub.eu/workflows/2338?version=2",
+            "create_time": "2026-11-22",
+            "latest_version": "3",
+            "link": "https://workflowhub.eu/workflows/2338?version=3",
             "name": "multi-sample-binning/main"
         },
         {
@@ -281,6 +285,42 @@
             "latest_version": "2",
             "link": "https://usegalaxy.fr/published/workflow?id=ca0bd0e42cb774f9",
             "name": "COVID-19: variation analysis on WGS SE data 0.1.2"
+        },
+        {
+            "create_time": "2026-11-28",
+            "latest_version": "3",
+            "link": "https://usegalaxy.eu/published/workflow?id=3b420eef8948fd07",
+            "name": "NGS0001 pipeline \u2013 Bowtie2"
+        },
+        {
+            "create_time": "2024-10-18",
+            "latest_version": "17",
+            "link": "https://usegalaxy.eu/published/workflow?id=43098b8afe78b071",
+            "name": "MAGs taxonomic binning evaluation"
+        },
+        {
+            "create_time": "2025-02-24",
+            "latest_version": "16",
+            "link": "https://usegalaxy.eu/published/workflow?id=ce5c9287a67e6085",
+            "name": "FAIRyMAGs binning evaluation"
+        },
+        {
+            "create_time": "2025-08-26",
+            "latest_version": "13",
+            "link": "https://usegalaxy.eu/published/workflow?id=00f15824c7a9b196",
+            "name": "FAIRyMAGs taxonomic binning evaluation "
+        },
+        {
+            "create_time": "2026-11-24",
+            "latest_version": "1",
+            "link": "https://usegalaxy.eu/published/workflow?id=99c262a186fd44f6",
+            "name": "CONVEX#"
+        },
+        {
+            "create_time": "2026-11-24",
+            "latest_version": "1",
+            "link": "https://usegalaxy.eu/published/workflow?id=c016d8bdad8ab121",
+            "name": "CONVEX"
         },
         {
             "create_time": "2026-10-22",
@@ -521,18 +561,6 @@
             "latest_version": "1",
             "link": "https://usegalaxy.eu/published/workflow?id=69be516a48761365",
             "name": "Assigmnent(4hrs)_SARS-CoV-2_unicycler assembly_Swikriti"
-        },
-        {
-            "create_time": "2025-08-26",
-            "latest_version": "12",
-            "link": "https://usegalaxy.eu/published/workflow?id=00f15824c7a9b196",
-            "name": "FAIRyMAGs taxonomic binning evaluation "
-        },
-        {
-            "create_time": "2025-02-24",
-            "latest_version": "15",
-            "link": "https://usegalaxy.eu/published/workflow?id=ce5c9287a67e6085",
-            "name": "FAIRyMAGs binning evaluation"
         },
         {
             "create_time": "2025-07-31",
@@ -977,12 +1005,6 @@
             "latest_version": "37",
             "link": "https://usegalaxy.eu/published/workflow?id=7ecd92cb382d8168",
             "name": "MAGs individual workflow v1.9"
-        },
-        {
-            "create_time": "2024-10-18",
-            "latest_version": "16",
-            "link": "https://usegalaxy.eu/published/workflow?id=43098b8afe78b071",
-            "name": "MAGs taxonomic binning evaluation"
         },
         {
             "create_time": "2025-01-22",
@@ -1435,6 +1457,12 @@
             "name": "VC-GATK-Pipeline"
         },
         {
+            "create_time": "2026-10-22",
+            "latest_version": "1",
+            "link": "https://usegalaxy.org/published/workflow?id=401245f46c4ee23b",
+            "name": "ChIP-seq Analysis: Single-End Read Processing (release v1.4)"
+        },
+        {
             "create_time": "2026-10-29",
             "latest_version": "8",
             "link": "https://usegalaxy.org/published/workflow?id=db9897ff70515f49",
@@ -1469,12 +1497,6 @@
             "latest_version": "21",
             "link": "https://usegalaxy.org/published/workflow?id=fd30cdfe7e38b508",
             "name": "CRISPR-screens NGS Analysis"
-        },
-        {
-            "create_time": "2026-10-22",
-            "latest_version": "1",
-            "link": "https://usegalaxy.org/published/workflow?id=401245f46c4ee23b",
-            "name": "ChIP-seq Analysis: Single-End Read Processing (release v1.4)"
         },
         {
             "create_time": "2026-10-22",
@@ -4417,6 +4439,12 @@
             "name": "Unnamed workflow"
         },
         {
+            "create_time": "2026-11-24",
+            "latest_version": "20",
+            "link": "https://usegalaxy.org.au/published/workflow?id=8aa3604e0d28a41f",
+            "name": "Microbial Enrichment Plus - RDH version 1"
+        },
+        {
             "create_time": "2026-10-22",
             "latest_version": "1",
             "link": "https://usegalaxy.org.au/published/workflow?id=daa753fe63ad95c0",
@@ -4890,7 +4918,7 @@
     "Suite_runs_(last_5_years)_(usegalaxy.org.au)": 66910,
     "Suite_runs_(last_5_years)_on_main_servers": 1094612,
     "Suite_runs_(usegalaxy.eu)": 533359,
-    "Suite_runs_(usegalaxy.eu)_via_API": 845620,
+    "Suite_runs_(usegalaxy.eu)_via_API": 867321,
     "Suite_runs_(usegalaxy.fr)": 28955,
     "Suite_runs_(usegalaxy.org)": 1027362,
     "Suite_runs_(usegalaxy.org.au)": 84030,

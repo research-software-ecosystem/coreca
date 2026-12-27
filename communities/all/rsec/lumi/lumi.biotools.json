@@ -31,7 +31,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/lumi_2.64.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/lumi_2.66.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -41,7 +41,7 @@
         {
             "operation": [
                 {
-                    "term": "Gene expression analysis",
+                    "term": "Expression analysis",
                     "uri": "http://edamontology.org/operation_2495"
                 }
             ]
@@ -51,7 +51,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-30T22:19:19.702776Z",
+    "lastUpdate": "2026-11-29T03:38:38.688022Z",
     "license": "LGPL-2.0-or-later",
     "name": "lumi",
     "operatingSystem": [
@@ -80,6 +80,6 @@
     ],
     "validated": 1,
     "version": [
-        "2.64.0"
+        "2.66.0"
     ]
 }

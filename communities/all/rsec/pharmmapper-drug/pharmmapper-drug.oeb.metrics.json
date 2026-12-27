@@ -20,7 +20,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 785,
+                            "cit_count": 800,
                             "citations": [
                                 {
                                     "count": 1,
@@ -59,12 +59,12 @@
                                     "year": 2024
                                 },
                                 {
-                                    "count": 139,
-                                    "year": 2026
-                                },
-                                {
                                     "count": 147,
                                     "year": 2025
+                                },
+                                {
+                                    "count": 154,
+                                    "year": 2026
                                 }
                             ],
                             "doi": "10.1093/nar/gkx374",
@@ -176,7 +176,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 785,
+                            "cit_count": 800,
                             "citations": [
                                 {
                                     "count": 1,
@@ -215,12 +215,12 @@
                                     "year": 2024
                                 },
                                 {
-                                    "count": 139,
-                                    "year": 2026
-                                },
-                                {
                                     "count": 147,
                                     "year": 2025
+                                },
+                                {
+                                    "count": 154,
+                                    "year": 2026
                                 }
                             ],
                             "doi": "10.1093/nar/gkx374",

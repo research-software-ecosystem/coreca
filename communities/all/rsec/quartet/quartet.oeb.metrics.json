@@ -22,7 +22,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 284,
+                            "cit_count": 306,
                             "citations": [
                                 {
                                     "count": 6,
@@ -33,12 +33,12 @@
                                     "year": 2024
                                 },
                                 {
-                                    "count": 110,
-                                    "year": 2026
-                                },
-                                {
                                     "count": 118,
                                     "year": 2025
+                                },
+                                {
+                                    "count": 132,
+                                    "year": 2026
                                 }
                             ],
                             "doi": "10.1093/hr/uhad127",

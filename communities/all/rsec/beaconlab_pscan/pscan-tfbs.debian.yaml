@@ -17,7 +17,7 @@ bib:
 - key: doi
   value: 10.1093/nar/gkp464
 popcon:
-- insts: 128
-  olde: 26
-  recent: 24
-  vote: 78
+- insts: 130
+  olde: 30
+  recent: 20
+  vote: 80

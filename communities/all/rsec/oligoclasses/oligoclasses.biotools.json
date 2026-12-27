@@ -22,7 +22,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/oligoClasses_1.74.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/oligoClasses_1.76.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -46,7 +46,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T16:01:31.474459Z",
+    "lastUpdate": "2026-11-29T03:50:43.798853Z",
     "license": "GPL-2.0-or-later",
     "name": "oligoClasses",
     "operatingSystem": [
@@ -76,6 +76,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.74.0"
+        "1.76.0"
     ]
 }

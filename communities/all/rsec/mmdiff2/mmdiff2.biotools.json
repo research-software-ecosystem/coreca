@@ -34,7 +34,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MMDiff2_1.40.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/MMDiff2_1.42.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -54,7 +54,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T06:56:54.510467Z",
+    "lastUpdate": "2026-11-29T03:45:51.390213Z",
     "license": "Artistic-2.0",
     "name": "MMDiff2",
     "operatingSystem": [
@@ -88,6 +88,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.40.0"
+        "1.42.0"
     ]
 }

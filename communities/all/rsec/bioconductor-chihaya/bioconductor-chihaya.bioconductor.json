@@ -1,7 +1,7 @@
 {
     "Author": "Aaron Lun [cre, aut]",
     "BugReports": "https://github.com/ArtifactDB/chihaya-R/issues",
-    "Date/Publication": "2026-04-28",
+    "Date/Publication": "2026-12-10",
     "Depends": [
         "DelayedArray"
     ],
@@ -10,6 +10,7 @@
         "HDF5Array",
         "Matrix",
         "Rcpp",
+        "S4Arrays",
         "methods",
         "rhdf5"
     ],
@@ -18,11 +19,11 @@
         "Rcpp",
         "Rhdf5lib"
     ],
-    "MD5sum": "f560aac2fcbfbf634e46d0e30d02b3f8",
+    "MD5sum": "cd133bd788ae2d30a06a9eee10d2ad9a",
     "Maintainer": "Aaron Lun <infinite.monkeys.with.keyboards@gmail.com>",
     "NeedsCompilation": "yes",
     "Package": "chihaya",
-    "Rank": 1485,
+    "Rank": 1553,
     "Rfiles": [
         "vignettes/chihaya/inst/doc/userguide.R"
     ],
@@ -39,7 +40,7 @@
     "SystemRequirements": "C++17, GNU make",
     "Title": "Save Delayed Operations to a HDF5 File",
     "URL": "https://github.com/ArtifactDB/chihaya-R",
-    "Version": "1.12.0",
+    "Version": "1.14.1",
     "VignetteBuilder": "knitr",
     "biocViews": [
         "DataImport",
@@ -47,17 +48,17 @@
         "Software"
     ],
     "dependencyCount": "30",
-    "git_branch": "RELEASE_3_23",
-    "git_last_commit": "3a931db",
-    "git_last_commit_date": "2026-04-28",
+    "git_branch": "RELEASE_3_24",
+    "git_last_commit": "1607548",
+    "git_last_commit_date": "2026-12-09",
     "git_url": "https://git.bioconductor.org/packages/chihaya",
     "hasINSTALL": false,
     "hasLICENSE": false,
     "hasNEWS": false,
     "hasREADME": false,
-    "mac.binary.big-sur-x86_64.ver": "bin/macosx/big-sur-x86_64/contrib/4.6/chihaya_1.12.0.tgz",
-    "mac.binary.sonoma-arm64.ver": "bin/macosx/sonoma-arm64/contrib/4.6/chihaya_1.12.0.tgz",
-    "source.ver": "src/contrib/chihaya_1.12.0.tar.gz",
+    "mac.binary.big-sur-x86_64.ver": "bin/macosx/big-sur-x86_64/contrib/4.6/chihaya_1.14.1.tgz",
+    "mac.binary.sonoma-arm64.ver": "bin/macosx/sonoma-arm64/contrib/4.6/chihaya_1.14.1.tgz",
+    "source.ver": "src/contrib/chihaya_1.14.1.tar.gz",
     "suggestsMe": [
         "alabaster.matrix"
     ],
@@ -67,5 +68,5 @@
     "vignettes": [
         "vignettes/chihaya/inst/doc/userguide.html"
     ],
-    "win.binary.ver": "bin/windows/contrib/4.6/chihaya_1.12.0.zip"
+    "win.binary.ver": "bin/windows/contrib/4.6/chihaya_1.14.1.zip"
 }

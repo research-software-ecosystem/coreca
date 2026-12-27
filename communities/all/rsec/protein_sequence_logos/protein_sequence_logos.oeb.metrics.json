@@ -19,7 +19,7 @@
                 {
                     "entries": [
                         {
-                            "cit_count": 1787,
+                            "cit_count": 1793,
                             "citations": [
                                 {
                                     "count": 1,
@@ -90,10 +90,6 @@
                                     "year": 2006
                                 },
                                 {
-                                    "count": 65,
-                                    "year": 2026
-                                },
-                                {
                                     "count": 67,
                                     "year": 2016
                                 },
@@ -102,12 +98,12 @@
                                     "year": 2007
                                 },
                                 {
-                                    "count": 70,
-                                    "year": 2014
+                                    "count": 69,
+                                    "year": 2026
                                 },
                                 {
                                     "count": 70,
-                                    "year": 2025
+                                    "year": 2014
                                 },
                                 {
                                     "count": 71,
@@ -118,6 +114,10 @@
                                     "year": 2024
                                 },
                                 {
+                                    "count": 71,
+                                    "year": 2025
+                                },
+                                {
                                     "count": 74,
                                     "year": 2021
                                 },
@@ -126,7 +126,7 @@
                                     "year": 2010
                                 },
                                 {
-                                    "count": 78,
+                                    "count": 79,
                                     "year": 2020
                                 },
                                 {

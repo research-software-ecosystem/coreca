@@ -43,7 +43,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/sva_3.60.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/sva_3.62.1.tar.gz"
         }
     ],
     "editPermission": {
@@ -103,7 +103,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T16:04:27.175861Z",
+    "lastUpdate": "2026-12-13T02:10:58.242944Z",
     "license": "Artistic-2.0",
     "name": "sva",
     "operatingSystem": [
@@ -129,6 +129,6 @@
     ],
     "validated": 1,
     "version": [
-        "3.60.0"
+        "3.62.1"
     ]
 }

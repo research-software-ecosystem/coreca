@@ -25,7 +25,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/flowPlots_1.60.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/flowPlots_1.62.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -113,7 +113,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-10-02T15:58:11.222596Z",
+    "lastUpdate": "2026-11-29T03:18:16.392292Z",
     "license": "Artistic-2.0",
     "name": "flowPlots",
     "operatingSystem": [
@@ -151,6 +151,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.60.0"
+        "1.62.0"
     ]
 }

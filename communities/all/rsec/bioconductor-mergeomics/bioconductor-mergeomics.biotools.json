@@ -37,7 +37,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/Mergeomics_1.40.0.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/Mergeomics_1.42.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -47,7 +47,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-09-01T07:23:36.181822Z",
+    "lastUpdate": "2026-11-29T02:03:38.649636Z",
     "license": "GPL-2.0-or-later",
     "name": "Mergeomics",
     "operatingSystem": [
@@ -66,6 +66,6 @@
         "Library"
     ],
     "version": [
-        "1.40.0"
+        "1.42.0"
     ]
 }

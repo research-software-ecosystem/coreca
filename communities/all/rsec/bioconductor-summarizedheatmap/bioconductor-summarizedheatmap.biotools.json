@@ -1,0 +1,61 @@
+{
+    "additionDate": "2026-11-29T04:39:07.613196Z",
+    "biotoolsCURIE": "biotools:bioconductor-summarizedheatmap",
+    "biotoolsID": "bioconductor-summarizedheatmap",
+    "collectionID": [
+        "BioConductor"
+    ],
+    "credit": [
+        {
+            "name": "Bradley Blaser",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer",
+                "Maintainer"
+            ]
+        }
+    ],
+    "description": "Represents a heatmap as a SummarizedExperiment-derived object, holding a single assay together with its row and column annotations and any hierarchical clustering. Assay values, annotations, display order, and dendrograms stay synchronized as the object is subsetted or reclustered, so a heatmap's components cannot drift out of step with each other. Each visual component (the main heatmap, annotation strips, dendrograms) is returned as an ordinary ggplot2 plot, and these can be composed, laid out, and customized using patchwork.",
+    "documentation": [
+        {
+            "type": [
+                "User manual"
+            ],
+            "url": "https://bioconductor.org/packages/SummarizedHeatmap"
+        }
+    ],
+    "download": [
+        {
+            "type": "Source code",
+            "url": "https://github.com/blaserlab/SummarizedHeatmap"
+        }
+    ],
+    "editPermission": {
+        "type": "private"
+    },
+    "homepage": "https://bioconductor.org/packages/SummarizedHeatmap",
+    "language": [
+        "R"
+    ],
+    "lastUpdate": "2026-11-29T04:39:07.615044Z",
+    "license": "MIT",
+    "name": "SummarizedHeatmap",
+    "operatingSystem": [
+        "Linux",
+        "Mac",
+        "Windows"
+    ],
+    "owner": "gh2biotools",
+    "publication": [
+        {
+            "doi": "10.18129/B9.bioc.SummarizedHeatmap"
+        }
+    ],
+    "toolType": [
+        "Command-line tool",
+        "Library"
+    ],
+    "version": [
+        "1.0.0"
+    ]
+}

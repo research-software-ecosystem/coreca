@@ -111,7 +111,7 @@
         }
     ],
     "homepage": "https://bioconductor.org/packages/GenomicAlignments",
-    "lastUpdate": "2026-11-23T09:06:44.772369Z",
+    "lastUpdate": "2026-12-13T01:59:51.992515Z",
     "license": "Artistic-2.0",
     "name": "GenomicRanges",
     "operatingSystem": [
@@ -176,6 +176,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.48.0"
+        "1.50.0"
     ]
 }
